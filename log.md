@@ -273,3 +273,8 @@
 - 2026-11-28 08:15–08:35Z: YouTube 3/3 used: water teaser https://www.youtube.com/watch?v=8Be8N8fwYOo (10:00, completed; publishAt had been lost again, reset), 28-b paracaídas https://www.youtube.com/watch?v=H1zQmNIwOg0 (12:00, completed) + TikTok 12:00 scheduled (postId f4a761ee-af56-41ce-bacb-bfd2de005a12), Sun L1 https://www.youtube.com/watch?v=YzhKC8UtGOY (16:00, completed, postId 85c73036-dc16-4b22-8d97-f3efd33bf316). Sun teaser YouTube draft (0c31df36…/e6f6a6c6…) now links the Sun L1, publishAt 2026-11-29 10:00. Yesterday's posts all verified completed (TikTok a/b/c 11-27).
 - 2026-11-28 13:30Z: 2026-11-29 topics: a = novia "solo a por leche" (súper; fact: carrito de la compra 1937, Oklahoma), b = mito del chicle 7 años, L1 = "¿Qué pasaría si cayeras por un AGUJERO que atraviesa la TIERRA? (paso a paso)" (new topic; gravity train ~40 min, >28.000 km/h, Kola 12,2 km), c = its teaser. 29-b and 29-c built and QA'd. 29-c SCHEDULED TikTok 2026-11-29 18:00 (postId 708c073f-039c-4784-8d55-3913e8bd6eca); its YouTube publicationId 75adab9b-6b4f-4715-8549-f630b1904998 kept for 2026-11-30 10:00 (L1LINK). 29-a rebuilding (reworded fact line after ASR), then 29-L1.
 - 2026-11-28 13:50Z: 29-a (súper) rebuilt + QA OK, SCHEDULED TikTok 2026-11-29 10:00 (postId 75b630ae-09aa-447a-a3b2-efebee8a2589). 29-L1 (agujero) building.
+
+## 2026-11-28 (noche) — L1 agujero listo
+- videos/2026-11-29-L1.mp4 (4:51), QA: hoja de fotogramas OK, ASR por escena OK, pico −1.1 dB, miniatura OK.
+- Corregido: s4 ("la tía" → "el planeta") y artefacto TTS "¿Cuánto?" en s0 silenciado (4.45–5.30 s).
+- Descripción con capítulos y fuentes en build/2026-11-29-L1.desc.txt. Se sube el 29 a las 16:00 (cuota YouTube).
