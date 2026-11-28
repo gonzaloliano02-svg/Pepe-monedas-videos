@@ -46,7 +46,7 @@
  "scenes": [
   {
    "type": "cartoon",
-   "narration": "¿Qué pasaría si cavaras un agujero que atraviesa la Tierra de lado a lado… y saltaras dentro? Hoy lo vemos paso a paso: cuánto tardarías, a qué velocidad irías, qué encontrarías en el centro… y dónde saldrías.",
+   "narration": "¿Qué pasaría si cavaras un agujero que atraviesa la Tierra de lado a lado… y saltaras dentro? Hoy lo vemos paso a paso. Cuánto tardarías, a qué velocidad irías, qué hay en el centro… y dónde saldrías.",
    "text": "Un agujero *de lado a lado*",
    "bg": "earth",
    "actors": [
@@ -203,7 +203,7 @@
   },
   {
    "type": "stat",
-   "narration": "Para empezar, el agujero tendría que medir unos doce mil setecientos kilómetros. Es el diámetro de la Tierra. Más que ir de Madrid a Pekín.",
+   "narration": "Para empezar, el agujero tendría que medir unos doce mil setecientos kilómetros. Es lo que mide el planeta de lado a lado. Más que ir de Madrid a Pekín.",
    "value": 12742,
    "suffix": "",
    "label": "km de lado a lado",
