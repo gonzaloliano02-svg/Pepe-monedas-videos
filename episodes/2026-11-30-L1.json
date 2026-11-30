@@ -257,7 +257,7 @@
   },
   {
    "type": "cartoon",
-   "narration": "El segundo gran depósito está en Groenlandia, la isla enorme que hay cerca del Polo Norte. Y luego quedan los glaciares de montaña, como los de los Alpes o los Andes, que son muchísimo más pequeños.",
+   "narration": "El segundo gran depósito está en Groenlandia, la isla enorme que hay cerca del Polo Norte. Y luego queda el hielo de las montañas, como el de los Alpes o los Andes, que es muchísimo más pequeño.",
    "text": "Groenlandia",
    "bg": "land:mountains",
    "actors": [
@@ -1009,7 +1009,7 @@
   },
   {
    "type": "cartoon",
-   "narration": "¿Que se derrita todo de golpe? No. Para que desaparezca todo el hielo de la Antártida harían falta varios miles de años, incluso con un planeta mucho más caliente.",
+   "narration": "¿Se derretiría todo de golpe? Para nada. Para que desaparezca todo el hielo de la Antártida harían falta varios miles de años, incluso con un planeta mucho más caliente.",
    "text": "*Miles* de años",
    "bg": "land:ice",
    "actors": [
