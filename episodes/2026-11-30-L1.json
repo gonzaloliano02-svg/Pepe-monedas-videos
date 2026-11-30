@@ -1,0 +1,1190 @@
+{
+ "id": "2026-11-30-L1",
+ "format": "story",
+ "title": "¿Qué pasaría si se DERRITIERA todo el HIELO del mundo? (paso a paso)",
+ "tags": [
+  "que pasaria si se derritiera el hielo",
+  "nivel del mar",
+  "antartida",
+  "deshielo",
+  "cambio climatico",
+  "que pasaria si",
+  "ciencia",
+  "curiosidades",
+  "animacion"
+ ],
+ "description": "CHAPTERS",
+ "thumbnail": {
+  "text": "¿Y si se derrite *TODO* el hielo?",
+  "kicker": "+70 metros de mar",
+  "emoji": "🧊",
+  "env": "day",
+  "bg": "land:ice",
+  "fx": [],
+  "actors": [
+   {
+    "kind": "stick",
+    "x": 74,
+    "y": 92,
+    "pose": "scared",
+    "expr": "scared",
+    "name": "TÚ",
+    "color": "#FFD60A",
+    "size": 500,
+    "delay": -2
+   },
+   {
+    "kind": "emoji",
+    "x": 88,
+    "y": 24,
+    "emoji": "🧊",
+    "size": 220,
+    "delay": -2
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "cartoon",
+   "narration": "¿Qué pasaría si se derritiera todo el hielo del mundo? Hoy lo vemos paso a paso: cuánto subiría el mar, qué ciudades desaparecerían, qué pasaría en España… y si esto puede ocurrir de verdad.",
+   "text": "Todo el *hielo*",
+   "bg": "land:ice",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 40,
+     "emoji": "🧊",
+     "size": 220,
+     "anim": "pulse"
+    },
+    {
+     "kind": "emoji",
+     "x": 72,
+     "y": 30,
+     "emoji": "☀️",
+     "size": 120,
+     "anim": "pop",
+     "delay": 2.0
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 18,
+     "y": 92,
+     "pose": "point",
+     "expr": "wow",
+     "size": 250
+    }
+   ],
+   "camera": {
+    "zoom": [
+     1,
+     1.12
+    ]
+   },
+   "seed": "ice1"
+  },
+  {
+   "type": "lp",
+   "narration": "Spoiler: el mar subiría unos setenta metros. Como un edificio de veinte pisos de agua encima de la costa.",
+   "lp": {
+    "set": "beach",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true,
+      "brows": 0.6
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "counter",
+      "text": "+70 m",
+      "at": 1.0
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.8,
+      6.4
+     ],
+     "to": [
+      0,
+      1.8,
+      5.4
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   },
+   "seed": "ice2"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Y el mapa del mundo cambiaría tanto que no reconocerías muchos países. Vamos por partes.",
+   "text": "Mapa *nuevo*",
+   "bg": "earth",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 45,
+     "emoji": "🌍",
+     "size": 220,
+     "anim": "spin"
+    },
+    {
+     "kind": "emoji",
+     "x": 80,
+     "y": 25,
+     "emoji": "🗺️",
+     "size": 130,
+     "anim": "pop",
+     "delay": 1.2
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 18,
+     "y": 92,
+     "pose": "think",
+     "expr": "wow",
+     "size": 230
+    }
+   ],
+   "seed": "ice3"
+  },
+  {
+   "type": "title",
+   "narration": "Capítulo uno. ¿Cuánto hielo hay?",
+   "kicker": "Capítulo 1",
+   "text": "¿Cuánto *hielo* hay?",
+   "bg": "land:ice",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 80,
+     "emoji": "🧊",
+     "size": 150,
+     "anim": "pulse"
+    }
+   ],
+   "seed": "ice4"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Casi todo el hielo del planeta, alrededor del noventa por ciento, está en un solo sitio: la Antártida. Un continente entero tapado por una capa de hielo.",
+   "text": "La *Antártida*",
+   "bg": "land:ice",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 45,
+     "emoji": "🐧",
+     "size": 180,
+     "anim": "pop",
+     "delay": 0.4
+    },
+    {
+     "kind": "arrow",
+     "x": 80,
+     "y": 25,
+     "to": [
+      60,
+      45
+     ],
+     "text": "≈ 90 %",
+     "color": "#FFD60A",
+     "delay": 1.6
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 20,
+     "y": 92,
+     "pose": "look",
+     "expr": "wow",
+     "size": 240
+    }
+   ],
+   "seed": "ice5"
+  },
+  {
+   "type": "stat",
+   "narration": "Y no es una capa fina. En algunos puntos el hielo de la Antártida tiene más de cuatro kilómetros de grosor. Podrías enterrar montañas enteras.",
+   "value": 4,
+   "suffix": " km",
+   "label": "de hielo en algunos puntos",
+   "bg": "land:ice",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 12,
+     "y": 85,
+     "emoji": "🏔️",
+     "size": 130,
+     "anim": "pulse"
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 88,
+     "y": 96,
+     "pose": "scared",
+     "expr": "scared",
+     "size": 220,
+     "flip": true
+    }
+   ],
+   "decimals": 0,
+   "seed": "ice6"
+  },
+  {
+   "type": "cartoon",
+   "narration": "El segundo gran depósito es Groenlandia. Y luego están los glaciares de las montañas, como los de los Alpes o los Andes, que son muchísimo más pequeños.",
+   "text": "Groenlandia",
+   "bg": "land:mountains",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 30,
+     "y": 45,
+     "emoji": "🇬🇱",
+     "size": 140,
+     "anim": "pop",
+     "delay": 0.4
+    },
+    {
+     "kind": "emoji",
+     "x": 70,
+     "y": 45,
+     "emoji": "⛰️",
+     "size": 150,
+     "anim": "pop",
+     "delay": 2.4
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 50,
+     "y": 95,
+     "pose": "think",
+     "expr": "calm",
+     "size": 210
+    }
+   ],
+   "seed": "ice7"
+  },
+  {
+   "type": "lp",
+   "narration": "Si se derritiera solo el hielo de la Antártida, el mar subiría unos cincuenta y ocho metros. Groenlandia añadiría unos siete más.",
+   "lp": {
+    "set": "beach",
+    "cast": [],
+    "objects": [
+     {
+      "kind": "house",
+      "from": [
+       -1.8,
+       0,
+       -1.5
+      ],
+      "scale": 1.0
+     },
+     {
+      "kind": "house",
+      "from": [
+       1.8,
+       0,
+       -1.5
+      ],
+      "scale": 1.0
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "gauge",
+      "from": 0,
+      "to": 65,
+      "unit": "m",
+      "at": 0.3,
+      "end": 5.0,
+      "y": 230
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.9,
+      6.6
+     ],
+     "to": [
+      0,
+      1.9,
+      5.6
+     ],
+     "look": [
+      0,
+      1.6,
+      0
+     ]
+    }
+   },
+   "seed": "ice8"
+  },
+  {
+   "type": "title",
+   "narration": "Capítulo dos. El truco del vaso de agua.",
+   "kicker": "Capítulo 2",
+   "text": "El *vaso* de agua",
+   "bg": "chalk",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 80,
+     "emoji": "🥤",
+     "size": 150,
+     "anim": "pulse"
+    }
+   ],
+   "seed": "ice9"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Aquí viene algo que casi nadie sabe. El hielo del Polo Norte, el del Ártico, flota sobre el mar. Y si se derrite, el nivel del mar casi no cambia.",
+   "text": "El *Ártico*",
+   "bg": "land:sea",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 40,
+     "emoji": "🧊",
+     "size": 170,
+     "anim": "float"
+    },
+    {
+     "kind": "emoji",
+     "x": 75,
+     "y": 30,
+     "emoji": "🐻",
+     "size": 130,
+     "anim": "pop",
+     "delay": 2.0
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 20,
+     "y": 92,
+     "pose": "shrug",
+     "expr": "wow",
+     "size": 230
+    }
+   ],
+   "seed": "ice10"
+  },
+  {
+   "type": "lp",
+   "narration": "Haz la prueba en casa: pon hielo en un vaso lleno de agua. Cuando se derrite, el vaso no se desborda.",
+   "lp": {
+    "set": "kitchen",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0.8,
+       0
+      ],
+      "rot": -0.35,
+      "talk": true,
+      "brows": 0.6
+     }
+    ],
+    "objects": [
+     {
+      "kind": "bottle",
+      "from": [
+       -0.5,
+       1.05,
+       0.9
+      ],
+      "scale": 0.6,
+      "appear": 0.3
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "badge",
+      "text": "NO SE DESBORDA",
+      "at": 2.4,
+      "y": 300
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.8,
+      6.0
+     ],
+     "to": [
+      0,
+      1.8,
+      5.2
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   },
+   "seed": "ice11"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Lo que sube el mar es el hielo que está sobre tierra firme, como el de la Antártida o Groenlandia. Ese hielo, al fundirse, es agua nueva que llega al océano.",
+   "text": "Hielo en *tierra*",
+   "bg": "land:ice",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 35,
+     "y": 45,
+     "emoji": "🏔️",
+     "size": 160,
+     "anim": "pop",
+     "delay": 0.3
+    },
+    {
+     "kind": "arrow",
+     "x": 50,
+     "y": 50,
+     "to": [
+      75,
+      60
+     ],
+     "text": "al mar",
+     "color": "#FFD60A",
+     "delay": 1.6
+    },
+    {
+     "kind": "emoji",
+     "x": 80,
+     "y": 60,
+     "emoji": "🌊",
+     "size": 140,
+     "anim": "pop",
+     "delay": 2.4
+    }
+   ],
+   "seed": "ice12"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Y hay un truco más: el agua, cuando se calienta, ocupa un poco más. Así que un océano más caliente también sube él solito.",
+   "text": "Agua *caliente*",
+   "bg": "land:sea",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 45,
+     "emoji": "🌡️",
+     "size": 170,
+     "anim": "shake",
+     "delay": 0.8
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 80,
+     "y": 95,
+     "pose": "think",
+     "expr": "wow",
+     "size": 210,
+     "flip": true
+    }
+   ],
+   "seed": "ice13"
+  },
+  {
+   "type": "title",
+   "narration": "Capítulo tres. El mar sube.",
+   "kicker": "Capítulo 3",
+   "text": "El mar *sube*",
+   "bg": "land:sea",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 80,
+     "emoji": "🌊",
+     "size": 150,
+     "anim": "pulse"
+    }
+   ],
+   "seed": "ice14"
+  },
+  {
+   "type": "lp",
+   "narration": "Setenta metros de mar más arriba. Todas las playas que conoces, desaparecidas.",
+   "lp": {
+    "set": "beach",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "scared": 1.5,
+      "brows": 0.8
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "stamp",
+      "text": "SIN PLAYA",
+      "at": 2.0
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.8,
+      6.2
+     ],
+     "to": [
+      0,
+      1.8,
+      5.4
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   },
+   "seed": "ice15"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Países Bajos, que ya tiene buena parte de su tierra por debajo del nivel del mar, quedaría casi entero bajo el agua. Ámsterdam incluida.",
+   "text": "*Ámsterdam*",
+   "bg": "land:city",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 40,
+     "emoji": "🇳🇱",
+     "size": 160,
+     "anim": "pop",
+     "delay": 0.4
+    },
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 40,
+     "emoji": "🌊",
+     "size": 230,
+     "anim": "pop",
+     "delay": 2.5
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 85,
+     "y": 95,
+     "pose": "facepalm",
+     "expr": "sad",
+     "size": 210,
+     "flip": true
+    }
+   ],
+   "seed": "ice16"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Venecia, Shanghái, Bangladés, casi toda Florida… Cientos de millones de personas viven hoy en zonas que se quedarían bajo el mar.",
+   "text": "Venecia y *Florida*",
+   "bg": "earth",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 45,
+     "emoji": "🌍",
+     "size": 200,
+     "anim": "pulse"
+    },
+    {
+     "kind": "emoji",
+     "x": 25,
+     "y": 25,
+     "emoji": "🏙️",
+     "size": 110,
+     "anim": "pop",
+     "delay": 1.2
+    },
+    {
+     "kind": "emoji",
+     "x": 75,
+     "y": 25,
+     "emoji": "🏝️",
+     "size": 110,
+     "anim": "pop",
+     "delay": 2.4
+    }
+   ],
+   "seed": "ice17"
+  },
+  {
+   "type": "lp",
+   "narration": "Y las ciudades de costa se convertirían en ciudades submarinas.",
+   "lp": {
+    "set": "street",
+    "cast": [],
+    "objects": [
+     {
+      "kind": "house",
+      "from": [
+       -1.8,
+       0,
+       -1.5
+      ],
+      "scale": 1.0
+     },
+     {
+      "kind": "car",
+      "from": [
+       -3,
+       0,
+       0.5
+      ],
+      "to": [
+       3,
+       0,
+       0.5
+      ],
+      "move": [
+       0.2,
+       3.0
+      ],
+      "scale": 0.8
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "stamp",
+      "text": "¡AGUA!",
+      "at": 2.0
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.8,
+      6.4
+     ],
+     "to": [
+      0,
+      1.8,
+      5.6
+     ],
+     "look": [
+      0,
+      1.4,
+      0
+     ]
+    }
+   },
+   "seed": "ice18"
+  },
+  {
+   "type": "title",
+   "narration": "Capítulo cuatro. ¿Y España?",
+   "kicker": "Capítulo 4",
+   "text": "¿Y *España*?",
+   "bg": "land:sea",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 80,
+     "emoji": "🇪🇸",
+     "size": 150,
+     "anim": "pulse"
+    }
+   ],
+   "seed": "ice19"
+  },
+  {
+   "type": "cartoon",
+   "narration": "En España, buena parte de Valencia, el delta del Ebro y las marismas del Guadalquivir quedarían bajo el agua. Hasta Sevilla, que está a pocos metros sobre el mar.",
+   "text": "La *costa*",
+   "bg": "land:sea",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 30,
+     "y": 40,
+     "emoji": "🍊",
+     "size": 140,
+     "anim": "pop",
+     "delay": 0.4
+    },
+    {
+     "kind": "emoji",
+     "x": 55,
+     "y": 40,
+     "emoji": "🌾",
+     "size": 140,
+     "anim": "pop",
+     "delay": 2.0
+    },
+    {
+     "kind": "emoji",
+     "x": 78,
+     "y": 40,
+     "emoji": "💃",
+     "size": 140,
+     "anim": "pop",
+     "delay": 4.0
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 85,
+     "y": 95,
+     "pose": "scared",
+     "expr": "scared",
+     "size": 200,
+     "flip": true
+    }
+   ],
+   "seed": "ice20"
+  },
+  {
+   "type": "cartoon",
+   "narration": "¿Y Madrid? Tranquilo. Está a unos seiscientos cincuenta metros de altura. Seguiría en seco… aunque la playa quedaría un poco más cerca.",
+   "text": "Madrid *a salvo*",
+   "bg": "land:mountains",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 40,
+     "emoji": "🏛️",
+     "size": 160,
+     "anim": "pop",
+     "delay": 0.3
+    },
+    {
+     "kind": "arrow",
+     "x": 80,
+     "y": 80,
+     "to": [
+      80,
+      30
+     ],
+     "text": "650 m",
+     "color": "#FFD60A",
+     "delay": 1.6
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 20,
+     "y": 92,
+     "pose": "cheer",
+     "expr": "happy",
+     "size": 230
+    }
+   ],
+   "seed": "ice21"
+  },
+  {
+   "type": "lp",
+   "narration": "¿Y tu casa? Si vives cerca de la costa y a menos de setenta metros de altura… mejor ve comprando un barco.",
+   "lp": {
+    "set": "beach",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true,
+      "wave": [
+       3.0,
+       4.6
+      ]
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "choice",
+      "a": "SÍ",
+      "b": "NO",
+      "at": 1.0
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.8,
+      6.0
+     ],
+     "to": [
+      0,
+      1.8,
+      5.2
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   },
+   "seed": "ice22"
+  },
+  {
+   "type": "title",
+   "narration": "Capítulo cinco. Lo que le pasaría al planeta.",
+   "kicker": "Capítulo 5",
+   "text": "El *planeta*",
+   "bg": "earth",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 80,
+     "emoji": "🌍",
+     "size": 150,
+     "anim": "pulse"
+    }
+   ],
+   "seed": "ice23"
+  },
+  {
+   "type": "cartoon",
+   "narration": "El hielo es blanco y funciona como un espejo: devuelve al espacio buena parte de la luz del Sol. Sin hielo, el suelo y el mar oscuros absorben más calor… y el planeta se calienta todavía más.",
+   "text": "El *espejo*",
+   "bg": "space",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 30,
+     "y": 35,
+     "emoji": "☀️",
+     "size": 150,
+     "anim": "pulse"
+    },
+    {
+     "kind": "emoji",
+     "x": 65,
+     "y": 55,
+     "emoji": "✨",
+     "size": 150,
+     "anim": "pop",
+     "delay": 1.5
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 85,
+     "y": 95,
+     "pose": "think",
+     "expr": "wow",
+     "size": 210,
+     "flip": true
+    }
+   ],
+   "seed": "ice24"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Además, tanta agua dulce entrando al océano podría frenar las grandes corrientes marinas, que reparten el calor por el planeta. El tiempo cambiaría en muchas zonas.",
+   "text": "Corrientes",
+   "bg": "land:sea",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 45,
+     "emoji": "🌀",
+     "size": 180,
+     "anim": "spin"
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 20,
+     "y": 92,
+     "pose": "scared",
+     "expr": "scared",
+     "size": 220
+    }
+   ],
+   "seed": "ice25"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Y animales como el oso polar, que caza desde el hielo del mar, se quedarían sin su casa.",
+   "text": "Sin *hielo*",
+   "bg": "land:ice",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 45,
+     "emoji": "🐻",
+     "size": 190,
+     "anim": "pop",
+     "delay": 0.4
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 80,
+     "y": 95,
+     "pose": "facepalm",
+     "expr": "sad",
+     "size": 210,
+     "flip": true
+    }
+   ],
+   "seed": "ice26"
+  },
+  {
+   "type": "title",
+   "narration": "Capítulo seis. ¿Puede pasar de verdad?",
+   "kicker": "Capítulo 6",
+   "text": "¿Puede *pasar*?",
+   "bg": "land:storm",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 80,
+     "emoji": "🤔",
+     "size": 150,
+     "anim": "pulse"
+    }
+   ],
+   "seed": "ice27"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Que se derrita todo de golpe, no. Fundir la Antártida entera llevaría varios miles de años, incluso con un planeta mucho más caliente.",
+   "text": "*Miles* de años",
+   "bg": "land:ice",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 40,
+     "emoji": "⏳",
+     "size": 170,
+     "anim": "pulse"
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 20,
+     "y": 92,
+     "pose": "shrug",
+     "expr": "calm",
+     "size": 230
+    }
+   ],
+   "seed": "ice28"
+  },
+  {
+   "type": "lp",
+   "narration": "Pero el mar ya está subiendo. Desde mil novecientos ha subido unos veinte centímetros. Y ahora sube unos cuatro milímetros cada año.",
+   "lp": {
+    "set": "beach",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true,
+      "brows": -0.4
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "counter",
+      "text": "+20 cm",
+      "at": 0.3
+     },
+     {
+      "kind": "stamp",
+      "text": "4 mm/AÑO",
+      "at": 3.6
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.8,
+      6.0
+     ],
+     "to": [
+      0,
+      1.8,
+      5.2
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   },
+   "seed": "ice29"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Y al revés también ha pasado. Hace unos veinte mil años, en la última glaciación, el mar estaba unos ciento veinte metros más bajo. Se podía ir andando de Francia a Gran Bretaña.",
+   "text": "Al *revés*",
+   "bg": "land:mountains",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 30,
+     "y": 40,
+     "emoji": "🇫🇷",
+     "size": 130,
+     "anim": "pop",
+     "delay": 0.6
+    },
+    {
+     "kind": "emoji",
+     "x": 70,
+     "y": 40,
+     "emoji": "🇬🇧",
+     "size": 130,
+     "anim": "pop",
+     "delay": 2.6
+    },
+    {
+     "kind": "arrow",
+     "x": 35,
+     "y": 45,
+     "to": [
+      65,
+      45
+     ],
+     "text": "a pie",
+     "color": "#FFD60A",
+     "delay": 3.4
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 50,
+     "y": 95,
+     "pose": "look",
+     "expr": "wow",
+     "size": 200
+    }
+   ],
+   "seed": "ice30"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Resumen: unos setenta metros más de mar, la mayoría por culpa de la Antártida. Adiós a Ámsterdam, Venecia y buena parte de nuestra costa. Pero para llegar ahí harían falta miles de años.",
+   "text": "Resumen",
+   "bg": "earth",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 45,
+     "emoji": "🌍",
+     "size": 220,
+     "anim": "pulse"
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 20,
+     "y": 92,
+     "pose": "cheer",
+     "expr": "happy",
+     "size": 230
+    }
+   ],
+   "seed": "ice31"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Y ahora dime en los comentarios: ¿tu casa se salvaría? Si te ha gustado, suscríbete: cada día te cuento qué pasaría si… Nos vemos en el siguiente.",
+   "text": "¿Y *tú*?",
+   "bg": "land:sea",
+   "actors": [
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 50,
+     "y": 92,
+     "pose": "wave",
+     "expr": "happy",
+     "size": 280
+    },
+    {
+     "kind": "emoji",
+     "x": 80,
+     "y": 30,
+     "emoji": "🧊",
+     "size": 140,
+     "anim": "pulse"
+    }
+   ],
+   "seed": "ice32"
+  }
+ ]
+}

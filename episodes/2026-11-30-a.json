@@ -1,0 +1,553 @@
+{
+ "format": "story",
+ "vertical": true,
+ "tempo": 1.15,
+ "scenePad": 0.15,
+ "id": "2026-11-30-a",
+ "title": "Mi NOVIA y yo intentamos elegir UNA PELI 📺 (40 minutos después…)",
+ "description": "Mi novia y yo intentamos elegir una peli… 40 minutos después seguimos igual. 📺😤\n\nDato real: el primer mando a distancia inalámbrico para la tele, el Flash-Matic de Zenith, salió en 1955. Lo inventó el ingeniero Eugene Polley.\n\nEtiqueta a quien te hace esto 👇\n\nVídeo creado con ayuda de IA.",
+ "tags": [
+  "humor",
+  "parejas",
+  "novios",
+  "peliculas",
+  "humor español",
+  "animacion",
+  "shorts"
+ ],
+ "scenes": [
+  {
+   "type": "lp",
+   "narration": "Mi novia y yo vamos a ver una peli. Fácil, ¿no?",
+   "lp": {
+    "set": "room",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       -0.8,
+       0
+      ],
+      "rot": 0.35,
+      "talk": true
+     },
+     {
+      "who": "novia",
+      "pos": [
+       0.8,
+       0
+      ],
+      "rot": -0.35,
+      "brows": 0.3
+     }
+    ],
+    "objects": [
+     {
+      "kind": "tv",
+      "from": [
+       0,
+       1.0,
+       -1.2
+      ],
+      "scale": 1.0
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "counter",
+      "text": "21:00",
+      "at": 0.3
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.2
+     ],
+     "to": [
+      0,
+      1.7,
+      5.4
+     ],
+     "look": [
+      0,
+      1.8,
+      0
+     ]
+    }
+   },
+   "hook": "¿Qué *VEMOS*? 📺",
+   "hookDur": 1.5
+  },
+  {
+   "type": "lp",
+   "narration": "Le digo: una de acción. Y me dice: no, esa no.",
+   "lp": {
+    "set": "room",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       -0.8,
+       0
+      ],
+      "rot": 0.35,
+      "talk": [
+       [
+        0,
+        1.2
+       ]
+      ]
+     },
+     {
+      "who": "novia",
+      "pos": [
+       0.8,
+       0
+      ],
+      "rot": -0.35,
+      "talk": [
+       [
+        1.4,
+        2.8
+       ]
+      ],
+      "brows": -0.6
+     }
+    ],
+    "objects": [
+     {
+      "kind": "tv",
+      "from": [
+       0,
+       1.0,
+       -1.2
+      ],
+      "scale": 1.0
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "stamp",
+      "text": "¡ESA NO!",
+      "at": 1.6
+     }
+    ],
+    "cam": {
+     "from": [
+      0.3,
+      1.7,
+      6.0
+     ],
+     "to": [
+      0.3,
+      1.7,
+      5.2
+     ],
+     "look": [
+      0,
+      1.8,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Vale, una comedia. Tampoco.",
+   "lp": {
+    "set": "room",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       -0.8,
+       0
+      ],
+      "rot": 0.35,
+      "talk": [
+       [
+        0,
+        0.9
+       ]
+      ]
+     },
+     {
+      "who": "novia",
+      "pos": [
+       0.8,
+       0
+      ],
+      "rot": -0.35,
+      "talk": [
+       [
+        1.0,
+        1.8
+       ]
+      ],
+      "brows": -0.6
+     }
+    ],
+    "objects": [
+     {
+      "kind": "tv",
+      "from": [
+       0,
+       1.0,
+       -1.2
+      ],
+      "scale": 1.0
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "stamp",
+      "text": "TAMPOCO",
+      "at": 1.0
+     }
+    ],
+    "cam": {
+     "from": [
+      -0.3,
+      1.7,
+      5.8
+     ],
+     "to": [
+      -0.3,
+      1.7,
+      5.0
+     ],
+     "look": [
+      0,
+      1.8,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Le digo: pues elige tú. Y me dice: me da igual, la que tú quieras.",
+   "lp": {
+    "set": "kitchen",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       -0.8,
+       0
+      ],
+      "rot": 0.35,
+      "talk": [
+       [
+        0,
+        1.2
+       ]
+      ],
+      "scared": 2.0
+     },
+     {
+      "who": "novia",
+      "pos": [
+       0.8,
+       0
+      ],
+      "rot": -0.35,
+      "talk": [
+       [
+        1.4,
+        3.6
+       ]
+      ]
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "badge",
+      "text": "ME DA IGUAL",
+      "at": 1.6,
+      "y": 330
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.0
+     ],
+     "to": [
+      0,
+      1.7,
+      5.3
+     ],
+     "look": [
+      0,
+      1.8,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Cuarenta minutos después, seguimos viendo tráilers.",
+   "lp": {
+    "set": "room",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "scared": 0.4,
+      "brows": 0.8
+     }
+    ],
+    "objects": [
+     {
+      "kind": "tv",
+      "from": [
+       0,
+       1.0,
+       -1.2
+      ],
+      "scale": 1.0
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "counter",
+      "text": "21:40",
+      "at": 0.2
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      5.6
+     ],
+     "to": [
+      0,
+      1.7,
+      4.8
+     ],
+     "look": [
+      0,
+      1.6,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Y ojo, dato real: el primer mando a distancia sin cables para la tele salió en mil novecientos cincuenta y cinco.",
+   "lp": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true,
+      "brows": 0.6
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "badge",
+      "text": "DATO REAL",
+      "at": 0.4,
+      "y": 260
+     },
+     {
+      "kind": "label",
+      "text": "AÑO 1955",
+      "at": 2.4,
+      "y": 420
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.0
+     ],
+     "to": [
+      0,
+      1.7,
+      5.2
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Setenta años de mandos… y seguimos sin saber qué ver.",
+   "lp": {
+    "set": "room",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       -0.8,
+       0
+      ],
+      "rot": 0.35,
+      "talk": true
+     },
+     {
+      "who": "novia",
+      "pos": [
+       0.8,
+       0
+      ],
+      "rot": -0.35
+     }
+    ],
+    "objects": [
+     {
+      "kind": "tv",
+      "from": [
+       0,
+       1.0,
+       -1.2
+      ],
+      "scale": 1.0
+     }
+    ],
+    "overlays": [],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.2
+     ],
+     "to": [
+      0,
+      1.7,
+      5.4
+     ],
+     "look": [
+      0,
+      1.8,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Al final elige ella. La de acción. La que dije yo al principio.",
+   "lp": {
+    "set": "room",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       -0.8,
+       0
+      ],
+      "rot": 0.35,
+      "scared": 1.6,
+      "brows": 0.8
+     },
+     {
+      "who": "novia",
+      "pos": [
+       0.8,
+       0
+      ],
+      "rot": -0.35,
+      "talk": [
+       [
+        0,
+        1.4
+       ]
+      ],
+      "jump": 0.4
+     }
+    ],
+    "objects": [
+     {
+      "kind": "tv",
+      "from": [
+       0,
+       1.0,
+       -1.2
+      ],
+      "scale": 1.0
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "stamp",
+      "text": "¡LA MÍA!",
+      "at": 2.0
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      5.8
+     ],
+     "to": [
+      0,
+      1.7,
+      5.0
+     ],
+     "look": [
+      0,
+      1.8,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Y se queda dormida a los diez minutos. Etiqueta a quien te hace esto.",
+   "lp": {
+    "set": "bed",
+    "cast": [
+     {
+      "who": "novia",
+      "lie": "right"
+     },
+     {
+      "who": "pepe",
+      "lie": "left",
+      "scared": 0.3,
+      "talk": [
+       [
+        1.8,
+        4.0
+       ]
+      ]
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "counter",
+      "text": "MIN 10",
+      "at": 0.3
+     }
+    ]
+   }
+  }
+ ]
+}

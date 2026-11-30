@@ -1,0 +1,483 @@
+{
+ "format": "story",
+ "vertical": true,
+ "tempo": 1.15,
+ "scenePad": 0.15,
+ "id": "2026-11-30-b",
+ "title": "¿Se puede ABRIR la puerta de un AVIÓN en pleno vuelo? ✈️",
+ "description": "¿Se puede abrir la puerta de un avión en pleno vuelo? ✈️\n\nA altura de crucero, no: la cabina va presurizada y el aire de dentro empuja la puerta contra el marco. Sobre una puerta de pasajeros eso son varias toneladas (del orden de 10 toneladas en un avión de línea). Además, la mayoría de puertas se abren primero hacia dentro. En tierra o muy cerca del suelo la diferencia de presión es pequeña, por eso hay casos de puertas abiertas al aterrizar.\n\n¿Qué más quieres saber de los aviones? 👇\n\nVídeo creado con ayuda de IA.",
+ "tags": [
+  "aviones",
+  "curiosidades",
+  "fisica",
+  "que pasaria si",
+  "ciencia",
+  "shorts"
+ ],
+ "scenes": [
+  {
+   "type": "lp",
+   "narration": "¿Qué pasa si intentas abrir la puerta de un avión en pleno vuelo?",
+   "lp": {
+    "set": "space",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "scared": 1.0,
+      "brows": 0.8
+     }
+    ],
+    "objects": [
+     {
+      "kind": "cube",
+      "from": [
+       -3.5,
+       3.6,
+       -1
+      ],
+      "to": [
+       3.5,
+       3.6,
+       -1
+      ],
+      "move": [
+       0,
+       3.5
+      ],
+      "scale": 0.6,
+      "color": "#ffffff"
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "counter",
+      "text": "10.000 m",
+      "at": 0.2
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.0
+     ],
+     "to": [
+      0,
+      1.7,
+      5.0
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   },
+   "hook": "¿Abrir la *PUERTA* en pleno vuelo? ✈️",
+   "hookDur": 1.6
+  },
+  {
+   "type": "lp",
+   "narration": "¿Te succiona hacia el vacío? ¿O no se mueve nada?",
+   "lp": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true,
+      "brows": 0.6
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "choice",
+      "a": "VACÍO",
+      "b": "NADA",
+      "at": 0.3
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.0
+     ],
+     "to": [
+      0,
+      1.7,
+      5.2
+     ],
+     "look": [
+      0,
+      1.8,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Ni se mueve. Y no es porque esté cerrada con llave.",
+   "lp": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "jump": 0.3
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "choice",
+      "a": "VACÍO",
+      "b": "NADA",
+      "at": 0,
+      "pick": "b",
+      "pickAt": 0.3
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      5.6
+     ],
+     "to": [
+      0,
+      1.7,
+      4.8
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "A diez mil metros, dentro del avión el aire va a presión, y fuera casi no hay.",
+   "lp": {
+    "set": "space",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true,
+      "brows": 0.4
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "label",
+      "text": "DENTRO > FUERA",
+      "at": 1.0,
+      "y": 420
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.0
+     ],
+     "to": [
+      0,
+      1.7,
+      5.2
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Así que el aire de dentro aplasta la puerta contra el marco.",
+   "lp": {
+    "set": "street",
+    "cast": [],
+    "objects": [
+     {
+      "kind": "box",
+      "from": [
+       -2.5,
+       0.6,
+       0
+      ],
+      "to": [
+       0.2,
+       0.6,
+       0
+      ],
+      "move": [
+       0.2,
+       2.5
+      ],
+      "scale": 1.0
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "stamp",
+      "text": "¡PLAF!",
+      "at": 2.4
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.6,
+      6.0
+     ],
+     "to": [
+      0,
+      1.6,
+      5.2
+     ],
+     "look": [
+      0,
+      1.0,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "En una puerta de un avión de pasajeros, eso son unas diez toneladas empujando.",
+   "lp": {
+    "set": "street",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       -1.0,
+       0
+      ],
+      "scared": 1.2
+     }
+    ],
+    "objects": [
+     {
+      "kind": "car",
+      "from": [
+       1.2,
+       3.5,
+       0
+      ],
+      "to": [
+       1.2,
+       0,
+       0
+      ],
+      "move": [
+       0.3,
+       1.8
+      ],
+      "scale": 0.8
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "badge",
+      "text": "10 TONELADAS",
+      "at": 1.6,
+      "y": 300
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      3.0,
+      7.5
+     ],
+     "to": [
+      0,
+      2.4,
+      6.5
+     ],
+     "look": [
+      0,
+      1.4,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Como si intentaras levantar varios coches con una mano.",
+   "lp": {
+    "set": "street",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "scared": 0.5,
+      "brows": 0.8
+     }
+    ],
+    "objects": [
+     {
+      "kind": "car",
+      "from": [
+       -1.6,
+       0,
+       -1.5
+      ],
+      "scale": 0.8
+     },
+     {
+      "kind": "car",
+      "from": [
+       1.6,
+       0,
+       -1.5
+      ],
+      "scale": 0.8
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "stamp",
+      "text": "IMPOSIBLE",
+      "at": 1.6
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.4
+     ],
+     "to": [
+      0,
+      1.7,
+      5.6
+     ],
+     "look": [
+      0,
+      1.4,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Además, casi todas estas puertas primero se abren hacia dentro. Es justo hacia donde empuja el aire.",
+   "lp": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "badge",
+      "text": "DATO REAL",
+      "at": 0.4,
+      "y": 260
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.0
+     ],
+     "to": [
+      0,
+      1.7,
+      5.2
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Eso sí: cerca del suelo la presión casi se iguala, y ahí sí se puede. Por eso solo se abren en tierra. ¿Lo sabías?",
+   "lp": {
+    "set": "desert",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true,
+      "wave": [
+       3.0,
+       4.4
+      ]
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "choice",
+      "a": "SÍ",
+      "b": "NO",
+      "at": 3.4
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.2
+     ],
+     "to": [
+      0,
+      1.7,
+      5.4
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   }
+  }
+ ]
+}

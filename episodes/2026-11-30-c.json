@@ -1,0 +1,333 @@
+{
+ "format": "story",
+ "vertical": true,
+ "tempo": 1.15,
+ "scenePad": 0.15,
+ "id": "2026-11-30-c",
+ "title": "Si se derritiera TODO el hielo, el mar subiría 70 METROS 🌊",
+ "description": "Si se derritiera todo el hielo de la Tierra, el nivel del mar subiría unos 70 metros (USGS). La mayor parte está en la Antártida. Ámsterdam, Venecia o buena parte de Valencia quedarían bajo el agua. Tranquilo: harían falta miles de años.\n\nVídeo completo paso a paso 👉 L1LINK\n\nCifras aproximadas. Vídeo creado con ayuda de IA.\n\n#shorts #hielo #clima #ciencia #curiosidades",
+ "tags": [
+  "hielo",
+  "nivel del mar",
+  "antartida",
+  "ciencia",
+  "que pasaria si",
+  "shorts"
+ ],
+ "scenes": [
+  {
+   "type": "lp",
+   "narration": "Si se derritiera todo el hielo de la Tierra, el mar subiría unos setenta metros.",
+   "lp": {
+    "set": "beach",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "scared": 1.0,
+      "brows": 0.8
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "counter",
+      "text": "+70 m",
+      "at": 0.2
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.0
+     ],
+     "to": [
+      0,
+      1.7,
+      5.0
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   },
+   "hook": "¿Y si se derrite *TODO* el hielo? 🧊",
+   "hookDur": 1.6
+  },
+  {
+   "type": "lp",
+   "narration": "Eso es como un edificio de veinte pisos de agua de golpe sobre la costa.",
+   "lp": {
+    "set": "street",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "scared": 0.5
+     }
+    ],
+    "objects": [
+     {
+      "kind": "house",
+      "from": [
+       -1.8,
+       0,
+       -1.5
+      ],
+      "scale": 1.0
+     },
+     {
+      "kind": "house",
+      "from": [
+       1.8,
+       0,
+       -1.5
+      ],
+      "scale": 1.0
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "gauge",
+      "from": 0,
+      "to": 70,
+      "unit": "m",
+      "at": 0.3,
+      "end": 3.2,
+      "y": 230
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.9,
+      6.6
+     ],
+     "to": [
+      0,
+      1.9,
+      5.6
+     ],
+     "look": [
+      0,
+      1.6,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Casi todo ese hielo está en la Antártida.",
+   "lp": {
+    "set": "night",
+    "cast": [],
+    "objects": [
+     {
+      "kind": "earth",
+      "from": [
+       0,
+       1.8,
+       0
+      ],
+      "scale": 1.4,
+      "spin": 0.3
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "badge",
+      "text": "ANTÁRTIDA",
+      "at": 0.8,
+      "y": 280
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.2,
+      7.5
+     ],
+     "to": [
+      0,
+      2.0,
+      6.5
+     ],
+     "look": [
+      0,
+      2.0,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Ámsterdam, Venecia o buena parte de Valencia, bajo el agua.",
+   "lp": {
+    "set": "beach",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "scared": 2.0,
+      "brows": 0.8
+     }
+    ],
+    "objects": [
+     {
+      "kind": "house",
+      "from": [
+       -2.0,
+       -1.5,
+       -2
+      ],
+      "to": [
+       -2.0,
+       -3.5,
+       -2
+      ],
+      "move": [
+       0.3,
+       3.0
+      ],
+      "scale": 1.0
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "stamp",
+      "text": "¡HUNDIDA!",
+      "at": 1.8
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.2
+     ],
+     "to": [
+      0,
+      1.7,
+      5.4
+     ],
+     "look": [
+      0,
+      1.6,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Tranquilo: harían falta miles de años. Pero el mar ya está subiendo.",
+   "lp": {
+    "set": "field",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true,
+      "brows": -0.4
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "badge",
+      "text": "MILES DE AÑOS",
+      "at": 0.8,
+      "y": 300
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.0
+     ],
+     "to": [
+      0,
+      1.7,
+      5.2
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Te lo cuento paso a paso en el vídeo completo del canal. ¿Tu casa se salva?",
+   "lp": {
+    "set": "beach",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       -0.8,
+       0
+      ],
+      "rot": 0.3,
+      "talk": true
+     },
+     {
+      "who": "novia",
+      "pos": [
+       0.8,
+       0
+      ],
+      "rot": -0.3,
+      "scared": 2.2
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "choice",
+      "a": "SÍ",
+      "b": "NO",
+      "at": 2.2
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.0
+     ],
+     "to": [
+      0,
+      1.7,
+      5.3
+     ],
+     "look": [
+      0,
+      1.8,
+      0
+     ]
+    }
+   }
+  }
+ ]
+}
