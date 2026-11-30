@@ -216,7 +216,7 @@
   },
   {
    "type": "lp",
-   "narration": "Y a la hora de siempre te ruge la tripa. Es una hormona, la grelina, que te avisa: ¡que es la hora de comer!",
+   "narration": "Y a la hora de siempre te ruge la tripa. Es una hormona que fabrica tu estómago, que te avisa: ¡que es la hora de comer!",
    "lp": {
     "set": "kitchen",
     "cast": [
@@ -898,7 +898,7 @@
   },
   {
    "type": "cartoon",
-   "narration": "Y aquí viene lo inesperado. Después de mucho tiempo sin comer, darse un atracón de golpe puede ser peligroso. Los médicos lo llaman síndrome de realimentación.",
+   "narration": "Y aquí viene lo inesperado. Después de mucho tiempo sin comer, darse un atracón de golpe puede ser peligroso. El cuerpo se desajusta y los médicos lo vigilan con mucho cuidado.",
    "text": "Con *cuidado*",
    "bg": "chalk",
    "actors": [

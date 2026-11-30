@@ -383,6 +383,14 @@ def render_chunked(comp: str, props: Path, out: Path, frames: int, gl: list, eid
     """Render a long video in pieces that survive restarts (finished pieces are skipped), then join them."""
     cdir = ROOT / "build" / "chunks" / eid
     cdir.mkdir(parents=True, exist_ok=True)
+    # Finished pieces are only valid for the props they were rendered from: drop them if the script changed.
+    import hashlib
+    sha = hashlib.sha256(props.read_bytes()).hexdigest()
+    stamp = cdir / "props.sha"
+    if not stamp.exists() or stamp.read_text().strip() != sha:
+        for f in list(cdir.glob("*.mp4")) + [cdir / "audio.wav"]:
+            f.unlink(missing_ok=True)
+        stamp.write_text(sha)
     parts = []
     for i, a in enumerate(range(0, frames, CHUNK)):
         b = min(a + CHUNK, frames) - 1
