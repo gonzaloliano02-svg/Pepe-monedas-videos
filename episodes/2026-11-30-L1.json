@@ -257,7 +257,7 @@
   },
   {
    "type": "cartoon",
-   "narration": "El segundo gran depósito está en Groenlandia, la isla enorme que hay cerca del Polo Norte. Y luego queda el hielo de las montañas, como el de los Alpes o los Andes, que es muchísimo más pequeño.",
+   "narration": "El segundo gran depósito está en Groenlandia, la isla enorme que hay cerca del Polo Norte. Y después vienen las montañas heladas, como los Alpes o los Andes, con muchísimo menos hielo.",
    "text": "Groenlandia",
    "bg": "land:mountains",
    "actors": [
@@ -294,7 +294,7 @@
   },
   {
    "type": "lp",
-   "narration": "Si se derritiera solo el hielo de la Antártida, el mar subiría unos cincuenta y ocho metros. Groenlandia añadiría unos siete más.",
+   "narration": "Si se derritiera solo el hielo de la Antártida, el mar subiría unos cincuenta y ocho metros. Y si se fundiera también Groenlandia, serían unos siete metros más.",
    "lp": {
     "set": "beach",
     "cast": [],
@@ -745,7 +745,7 @@
   },
   {
    "type": "cartoon",
-   "narration": "En España, buena parte de Valencia, el delta del Ebro y las marismas del Guadalquivir quedarían bajo el agua. Hasta Sevilla, que está a pocos metros sobre el mar.",
+   "narration": "En España, buena parte de Valencia, la desembocadura del Ebro y las marismas del Guadalquivir quedarían bajo el agua. Hasta Sevilla, que está a pocos metros sobre el mar.",
    "text": "La *costa*",
    "bg": "land:sea",
    "actors": [

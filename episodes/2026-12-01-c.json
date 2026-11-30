@@ -105,7 +105,7 @@
   },
   {
    "type": "lp",
-   "narration": "Con médicos vigilándole, solo tomó agua, té, café y vitaminas.",
+   "narration": "Bajo control médico, solo tomó agua, té, café y vitaminas.",
    "lp": {
     "set": "kitchen",
     "cast": [
