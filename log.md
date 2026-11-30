@@ -287,3 +287,4 @@
 - Cuota del 30 (desde 08:00Z): 1) teaser agujero 39cyjII0yc0 (17:00, enlaza -Lr0PrvhNiU), 2) 30-b, 3) 30-L1.
 - Temas: a = novia y elegir peli (humor de pareja, el formato a que mejor encaja; dato mando Flash-Matic 1955), b = ¿se puede abrir la puerta de un avión en vuelo? (formato "¿qué pasaría si…?" con objeto que se mueve y cifra real, ~10 t sobre la puerta), c + L1 = ¿y si se derrite todo el hielo? (+70 m USGS; búsqueda alta, no tratado en el canal).
 - QA: ASR por escena; reescritas 3 frases dudosas (a7 «escoge», b1 «¿Te chupa hacia fuera?», c0 «se fundiera»). L1: arreglado solapamiento +20 cm / 4 mm/AÑO y emoji 🐻‍❄️ que no se veía.
+- Publicado 30: TikTok a (peli) programado 10:15; b (puerta avión) YT uCrvTh7V3Ds 14:00 + TikTok 14:00 programado; c (hielo) TikTok 18:00 programado, YT pendiente para 12-01 10:00 (postId ccc9bca8-e8f3-4936-8fc5-a580478828ec, pub YT 39e4aaa7-436c-43e7-9abd-a582012f7faa, L1LINK). Teaser agujero YT 39cyjII0yc0 17:00.

@@ -73,3 +73,10 @@ only animal sizes. Mix formats every day.
 - **Precio real de...** (what something really costs to make or run)
 - **Si tuviera tu tamaño** (animal/insect abilities scaled to a human)
 - **Cuánto cabe en...** (people/objects that fit in a famous place)
+
+## Revisión semanal 2026-11-30 (Windsor, últimos 7 días)
+- Shorts low-poly (desde 11-23) ≫ antiguos: lp "¿qué pasaría si…?" b → ascensor 1.048 vistas (45 % engaged), rayo/coche 1.014 (52 %), tren 1.141 (58 %), moneda 858 (43 %); teasers lp → roca/Hiroshima 1.224 (50 %), Luna 1.002 (54 %), volcán/España 834 (57 %). Shorts antiguos (no lp): 1–30 vistas.
+- Ganador claro: pregunta física cotidiana con peligro ("si… ¿te salvas / mata / caes?") + objeto que se mueve + respuesta con choice/stamp. Mantener b en este formato todos los días.
+- a (humor de pareja) aún sin datos suficientes en YouTube (solo TikTok): seguir midiendo TikTok.
+- Long-form: casi 0 vistas (1–21). El tráfico viene de Shorts; enlazar SIEMPRE el teaser c al L1 y poner pantallas finales. Seguir con títulos de búsqueda "¿Qué pasaría si…? (paso a paso)".
+- Sin gasto de créditos esta semana (outliers de pago omitidos por la norma del dueño de no gastar créditos).
