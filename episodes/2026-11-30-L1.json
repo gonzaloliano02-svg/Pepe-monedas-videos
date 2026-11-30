@@ -46,7 +46,7 @@
  "scenes": [
   {
    "type": "cartoon",
-   "narration": "¿Qué pasaría si se derritiera todo el hielo del mundo? Hoy lo vemos paso a paso: cuánto subiría el mar, qué ciudades desaparecerían, qué pasaría en España… y si esto puede ocurrir de verdad.",
+   "narration": "¿Qué pasaría si todo el hielo del mundo se fundiera? Hoy lo vemos paso a paso: cuánto subiría el mar, qué ciudades desaparecerían, qué pasaría en España… y si esto puede ocurrir de verdad.",
    "text": "Todo el *hielo*",
    "bg": "land:ice",
    "actors": [
@@ -257,7 +257,7 @@
   },
   {
    "type": "cartoon",
-   "narration": "El segundo gran depósito es Groenlandia. Y luego están los glaciares de las montañas, como los de los Alpes o los Andes, que son muchísimo más pequeños.",
+   "narration": "El segundo gran depósito está en Groenlandia, la isla enorme que hay cerca del Polo Norte. Y luego quedan los glaciares de montaña, como los de los Alpes o los Andes, que son muchísimo más pequeños.",
    "text": "Groenlandia",
    "bg": "land:mountains",
    "actors": [
@@ -501,7 +501,7 @@
   },
   {
    "type": "cartoon",
-   "narration": "Y hay un truco más: el agua, cuando se calienta, ocupa un poco más. Así que un océano más caliente también sube él solito.",
+   "narration": "Y hay un truco más: el agua, cuando se calienta, ocupa un poco más. Así que un mar más caliente también sube él solito.",
    "text": "Agua *caliente*",
    "bg": "land:sea",
    "actors": [
@@ -1009,7 +1009,7 @@
   },
   {
    "type": "cartoon",
-   "narration": "Que se derrita todo de golpe, no. Fundir la Antártida entera llevaría varios miles de años, incluso con un planeta mucho más caliente.",
+   "narration": "¿Que se derrita todo de golpe? No. Para que desaparezca todo el hielo de la Antártida harían falta varios miles de años, incluso con un planeta mucho más caliente.",
    "text": "*Miles* de años",
    "bg": "land:ice",
    "actors": [
