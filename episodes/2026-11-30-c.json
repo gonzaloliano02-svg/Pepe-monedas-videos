@@ -17,7 +17,7 @@
  "scenes": [
   {
    "type": "lp",
-   "narration": "Si se derritiera todo el hielo de la Tierra, el mar subiría unos setenta metros.",
+   "narration": "Si todo el hielo de la Tierra se fundiera, el mar subiría unos setenta metros.",
    "lp": {
     "set": "beach",
     "cast": [

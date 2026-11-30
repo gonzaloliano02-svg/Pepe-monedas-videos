@@ -278,3 +278,12 @@
 - videos/2026-11-29-L1.mp4 (4:51), QA: hoja de fotogramas OK, ASR por escena OK, pico −1.1 dB, miniatura OK.
 - Corregido: s4 ("la tía" → "el planeta") y artefacto TTS "¿Cuánto?" en s0 silenciado (4.45–5.30 s).
 - Descripción con capítulos y fuentes en build/2026-11-29-L1.desc.txt. Se sube el 29 a las 16:00 (cuota YouTube).
+
+## 2026-11-29 — día perdido
+- Reinicios del worker: la tarea del 29 se cortó antes de publicar nada en YouTube. TikTok a (súper) 10:00 ✅ y c (agujero) 18:00 ✅ salieron solos (programados).
+- Recuperado el 30 a las 07:00Z usando la cuota del día Pacífico 29 (0/3 usada): teaser Sol f83HpJjaUtw (10:00), chicle t49UPW-7tyc (YT 12:00 + TikTok 12:00 programado), L1 agujero -Lr0PrvhNiU (16:00, miniatura).
+
+## 2026-11-30
+- Cuota del 30 (desde 08:00Z): 1) teaser agujero 39cyjII0yc0 (17:00, enlaza -Lr0PrvhNiU), 2) 30-b, 3) 30-L1.
+- Temas: a = novia y elegir peli (humor de pareja, el formato a que mejor encaja; dato mando Flash-Matic 1955), b = ¿se puede abrir la puerta de un avión en vuelo? (formato "¿qué pasaría si…?" con objeto que se mueve y cifra real, ~10 t sobre la puerta), c + L1 = ¿y si se derrite todo el hielo? (+70 m USGS; búsqueda alta, no tratado en el canal).
+- QA: ASR por escena; reescritas 3 frases dudosas (a7 «escoge», b1 «¿Te chupa hacia fuera?», c0 «se fundiera»). L1: arreglado solapamiento +20 cm / 4 mm/AÑO y emoji 🐻‍❄️ que no se veía.
