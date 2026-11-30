@@ -1,0 +1,323 @@
+{
+ "format": "story",
+ "vertical": true,
+ "tempo": 1.15,
+ "scenePad": 0.15,
+ "id": "2026-12-01-c",
+ "title": "Este hombre estuvo 382 DÍAS sin comer (y es verdad) 🍽️",
+ "description": "Angus Barbieri, Escocia, 1965–1966: estuvo 382 días sin comer bajo control médico. Tomaba agua, té, café y vitaminas, y pasó de unos 207 kg a unos 82 kg. Está en el libro Guinness. Una persona normal NO aguantaría algo así: no lo intentes.\n\nVídeo completo día a día 👉 L1LINK\n\nNo es consejo médico. Vídeo creado con ayuda de IA.\n\n#shorts #cuerpohumano #ciencia #curiosidades",
+ "tags": [
+  "ayuno",
+  "cuerpo humano",
+  "record guinness",
+  "ciencia",
+  "curiosidades",
+  "shorts"
+ ],
+ "scenes": [
+  {
+   "type": "lp",
+   "narration": "Este hombre estuvo trescientos ochenta y dos días sin comer. Y es verdad.",
+   "lp": {
+    "set": "kitchen",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "scared": 1.0,
+      "brows": 0.8
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "counter",
+      "text": "382 DÍAS",
+      "at": 0.2
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.0
+     ],
+     "to": [
+      0,
+      1.7,
+      5.0
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   },
+   "hook": "*382 DÍAS* sin comer 🍽️",
+   "hookDur": 1.6
+  },
+  {
+   "type": "lp",
+   "narration": "Escocia, mil novecientos sesenta y cinco. Pesaba más de doscientos kilos.",
+   "lp": {
+    "set": "street",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "scale": 1.35,
+      "talk": true
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "counter",
+      "text": "207 KG",
+      "at": 1.6
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.4
+     ],
+     "to": [
+      0,
+      1.7,
+      5.6
+     ],
+     "look": [
+      0,
+      1.8,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Con médicos vigilándole, solo tomó agua, té, café y vitaminas.",
+   "lp": {
+    "set": "kitchen",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true
+     }
+    ],
+    "objects": [
+     {
+      "kind": "bottle",
+      "from": [
+       -0.7,
+       1.05,
+       0.9
+      ],
+      "scale": 0.5,
+      "appear": 0.4
+     },
+     {
+      "kind": "cake",
+      "from": [
+       0.7,
+       1.05,
+       0.9
+      ],
+      "scale": 0.5,
+      "appear": 0.2,
+      "to": [
+       0.7,
+       -2,
+       0.9
+      ],
+      "move": [
+       1.2,
+       2.4
+      ]
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "stamp",
+      "text": "NI UNA",
+      "at": 2.4
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.0
+     ],
+     "to": [
+      0,
+      1.7,
+      5.2
+     ],
+     "look": [
+      0,
+      1.8,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Un año y diecisiete días después, pesaba ochenta y dos kilos.",
+   "lp": {
+    "set": "street",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "scale": 0.95,
+      "jump": 1.0,
+      "wave": [
+       1.6,
+       3.0
+      ]
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "badge",
+      "text": "82 KG",
+      "at": 0.6,
+      "y": 300
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.0
+     ],
+     "to": [
+      0,
+      1.7,
+      5.2
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Ojo: él tenía muchísimas reservas. Una persona normal no aguantaría ni de lejos. No lo intentes.",
+   "lp": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true,
+      "brows": -0.6
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "stamp",
+      "text": "¡NO!",
+      "at": 2.6
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.0
+     ],
+     "to": [
+      0,
+      1.7,
+      5.2
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Te cuento día a día lo que le pasa a tu cuerpo sin comer en el vídeo completo del canal. ¿Cuánto aguantarías tú?",
+   "lp": {
+    "set": "kitchen",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       -0.8,
+       0
+      ],
+      "rot": 0.3,
+      "talk": true
+     },
+     {
+      "who": "novia",
+      "pos": [
+       0.8,
+       0
+      ],
+      "rot": -0.3,
+      "scared": 2.4
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "choice",
+      "a": "1 DÍA",
+      "b": "3 DÍAS",
+      "at": 3.0
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.0
+     ],
+     "to": [
+      0,
+      1.7,
+      5.3
+     ],
+     "look": [
+      0,
+      1.8,
+      0
+     ]
+    }
+   }
+  }
+ ]
+}
