@@ -1,0 +1,1020 @@
+{
+ "id": "2026-12-01-L1",
+ "format": "story",
+ "title": "¿Qué le pasa a tu CUERPO si dejas de COMER? (día a día)",
+ "tags": [
+  "que pasa si dejas de comer",
+  "ayuno",
+  "cuerpo humano",
+  "cetosis",
+  "que pasaria si",
+  "ciencia",
+  "curiosidades",
+  "animacion"
+ ],
+ "description": "CHAPTERS",
+ "thumbnail": {
+  "text": "¿Y si dejas de *COMER*?",
+  "kicker": "Día a día",
+  "emoji": "🍽️",
+  "env": "day",
+  "bg": "chalk",
+  "fx": [],
+  "actors": [
+   {
+    "kind": "stick",
+    "x": 74,
+    "y": 92,
+    "pose": "facepalm",
+    "expr": "dizzy",
+    "name": "TÚ",
+    "color": "#FFD60A",
+    "size": 500,
+    "delay": -2
+   },
+   {
+    "kind": "emoji",
+    "x": 88,
+    "y": 24,
+    "emoji": "🍽️",
+    "size": 220,
+    "delay": -2
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "cartoon",
+   "narration": "¿Qué le pasa a tu cuerpo si dejas de comer? Hoy lo vemos día a día: las primeras horas, el primer día, la primera semana… hasta dónde llega el cuerpo humano, y por qué volver a comer también tiene su peligro.",
+   "text": "Sin *comer*",
+   "bg": "chalk",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 42,
+     "emoji": "🍽️",
+     "size": 220,
+     "anim": "pulse"
+    },
+    {
+     "kind": "emoji",
+     "x": 75,
+     "y": 30,
+     "emoji": "⏳",
+     "size": 120,
+     "anim": "pop",
+     "delay": 2.0
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 18,
+     "y": 92,
+     "pose": "point",
+     "expr": "wow",
+     "size": 250
+    }
+   ],
+   "camera": {
+    "zoom": [
+     1,
+     1.12
+    ]
+   },
+   "seed": "food1"
+  },
+  {
+   "type": "lp",
+   "narration": "Spoiler: tu cuerpo tiene un plan de emergencia buenísimo. Puede aguantar semanas. Pero cada día que pasa, paga un precio.",
+   "lp": {
+    "set": "kitchen",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true,
+      "brows": 0.6
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "counter",
+      "text": "SEMANAS",
+      "at": 1.2
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.8,
+      6.2
+     ],
+     "to": [
+      0,
+      1.8,
+      5.4
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   },
+   "seed": "food2"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Imagina que solo bebes agua. Nada de comida. Ojo: esto no es un reto ni un consejo. Es para entender cómo funciona tu cuerpo por dentro.",
+   "text": "Solo *agua*",
+   "bg": "land:city",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 45,
+     "emoji": "💧",
+     "size": 180,
+     "anim": "pulse"
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 80,
+     "y": 95,
+     "pose": "think",
+     "expr": "calm",
+     "size": 220,
+     "flip": true
+    }
+   ],
+   "seed": "food3"
+  },
+  {
+   "type": "title",
+   "narration": "Capítulo uno. Las primeras horas.",
+   "kicker": "Capítulo 1",
+   "text": "Las primeras *horas*",
+   "bg": "chalk",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 80,
+     "emoji": "⏰",
+     "size": 150,
+     "anim": "pulse"
+    }
+   ],
+   "seed": "food4"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Al principio no pasa casi nada. Tu cuerpo sigue usando el azúcar de lo último que comiste, que va por la sangre.",
+   "text": "Gasolina *rápida*",
+   "bg": "chalk",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 40,
+     "y": 45,
+     "emoji": "🍞",
+     "size": 150,
+     "anim": "pop",
+     "delay": 0.4
+    },
+    {
+     "kind": "arrow",
+     "x": 55,
+     "y": 45,
+     "to": [
+      75,
+      45
+     ],
+     "text": "azúcar",
+     "color": "#FFD60A",
+     "delay": 1.4
+    },
+    {
+     "kind": "emoji",
+     "x": 82,
+     "y": 45,
+     "emoji": "🩸",
+     "size": 130,
+     "anim": "pop",
+     "delay": 2.0
+    }
+   ],
+   "seed": "food5"
+  },
+  {
+   "type": "lp",
+   "narration": "Y a la hora de siempre te ruge la tripa. Es una hormona, la grelina, que te avisa: ¡que es la hora de comer!",
+   "lp": {
+    "set": "kitchen",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "scared": 0.8,
+      "brows": 0.8
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "stamp",
+      "text": "¡GRRR!",
+      "at": 1.6
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.8,
+      5.8
+     ],
+     "to": [
+      0,
+      1.8,
+      5.0
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   },
+   "seed": "food6"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Cuando ese azúcar se acaba, tu cuerpo abre su primer almacén: el hígado, que guarda azúcar de reserva. Pero es pequeño.",
+   "text": "El *almacén*",
+   "bg": "chalk",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 45,
+     "y": 45,
+     "emoji": "📦",
+     "size": 170,
+     "anim": "pop",
+     "delay": 0.4
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 80,
+     "y": 95,
+     "pose": "look",
+     "expr": "wow",
+     "size": 210,
+     "flip": true
+    }
+   ],
+   "seed": "food7"
+  },
+  {
+   "type": "title",
+   "narration": "Capítulo dos. El primer día.",
+   "kicker": "Capítulo 2",
+   "text": "El primer *día*",
+   "bg": "land:city",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 80,
+     "emoji": "📅",
+     "size": 150,
+     "anim": "pulse"
+    }
+   ],
+   "seed": "food8"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Más o menos en un día, ese almacén del hígado está casi vacío. Y tu cerebro, que es muy goloso, sigue pidiendo azúcar.",
+   "text": "Se *vacía*",
+   "bg": "chalk",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 35,
+     "y": 45,
+     "emoji": "📦",
+     "size": 150,
+     "anim": "shake",
+     "delay": 0.6
+    },
+    {
+     "kind": "emoji",
+     "x": 70,
+     "y": 45,
+     "emoji": "🧠",
+     "size": 160,
+     "anim": "pulse",
+     "delay": 1.8
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 85,
+     "y": 95,
+     "pose": "scared",
+     "expr": "scared",
+     "size": 200,
+     "flip": true
+    }
+   ],
+   "seed": "food9"
+  },
+  {
+   "type": "lp",
+   "narration": "Así que llega el mal humor, el cansancio y el dolor de cabeza.",
+   "lp": {
+    "set": "room",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       -0.8,
+       0
+      ],
+      "rot": 0.35,
+      "brows": -0.8,
+      "talk": true
+     },
+     {
+      "who": "novia",
+      "pos": [
+       0.8,
+       0
+      ],
+      "rot": -0.35,
+      "scared": 1.6
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "badge",
+      "text": "MAL HUMOR",
+      "at": 1.4,
+      "y": 300
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.8,
+      6.0
+     ],
+     "to": [
+      0,
+      1.8,
+      5.2
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   },
+   "seed": "food10"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Entonces el cuerpo hace un truco: empieza a fabricar azúcar él solo, con trocitos de grasa y de músculo.",
+   "text": "Fabrica *azúcar*",
+   "bg": "chalk",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 30,
+     "y": 45,
+     "emoji": "🥩",
+     "size": 140,
+     "anim": "pop",
+     "delay": 0.4
+    },
+    {
+     "kind": "emoji",
+     "x": 55,
+     "y": 45,
+     "emoji": "⚙️",
+     "size": 150,
+     "anim": "spin",
+     "delay": 1.4
+    },
+    {
+     "kind": "emoji",
+     "x": 78,
+     "y": 45,
+     "emoji": "🍬",
+     "size": 140,
+     "anim": "pop",
+     "delay": 2.6
+    }
+   ],
+   "seed": "food11"
+  },
+  {
+   "type": "title",
+   "narration": "Capítulo tres. Los días dos y tres.",
+   "kicker": "Capítulo 3",
+   "text": "Días *2 y 3*",
+   "bg": "land:mountains",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 80,
+     "emoji": "🔥",
+     "size": 150,
+     "anim": "pulse"
+    }
+   ],
+   "seed": "food12"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Hacia el segundo o tercer día, el cuerpo cambia de modo. El hígado empieza a convertir grasa en un combustible especial: los cuerpos cetónicos.",
+   "text": "Modo *grasa*",
+   "bg": "chalk",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 40,
+     "y": 45,
+     "emoji": "🧈",
+     "size": 150,
+     "anim": "pop",
+     "delay": 0.4
+    },
+    {
+     "kind": "arrow",
+     "x": 55,
+     "y": 45,
+     "to": [
+      75,
+      45
+     ],
+     "text": "cetonas",
+     "color": "#FFD60A",
+     "delay": 1.6
+    },
+    {
+     "kind": "emoji",
+     "x": 82,
+     "y": 45,
+     "emoji": "⛽",
+     "size": 140,
+     "anim": "pop",
+     "delay": 2.4
+    }
+   ],
+   "seed": "food13"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Y tu cerebro, poco a poco, aprende a usarlos. Así el cuerpo gasta menos músculo para fabricar azúcar. Es un modo ahorro de supervivencia.",
+   "text": "Cerebro *nuevo*",
+   "bg": "chalk",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 42,
+     "emoji": "🧠",
+     "size": 190,
+     "anim": "pulse"
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 85,
+     "y": 95,
+     "pose": "cheer",
+     "expr": "wow",
+     "size": 210,
+     "flip": true
+    }
+   ],
+   "seed": "food14"
+  },
+  {
+   "type": "stat",
+   "narration": "¿Y cuánta energía guardas en la grasa? Una persona normal de setenta kilos lleva más de cien mil calorías de reserva. Muchísimo más que en el hígado.",
+   "value": 100000,
+   "suffix": "",
+   "label": "calorías en tu grasa",
+   "bg": "land:city",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 12,
+     "y": 85,
+     "emoji": "🔋",
+     "size": 130,
+     "anim": "pulse"
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 88,
+     "y": 96,
+     "pose": "look",
+     "expr": "wow",
+     "size": 220,
+     "flip": true
+    }
+   ],
+   "decimals": 0,
+   "seed": "food15"
+  },
+  {
+   "type": "title",
+   "narration": "Capítulo cuatro. La primera semana.",
+   "kicker": "Capítulo 4",
+   "text": "La primera *semana*",
+   "bg": "land:storm",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 80,
+     "emoji": "📉",
+     "size": 150,
+     "anim": "pulse"
+    }
+   ],
+   "seed": "food16"
+  },
+  {
+   "type": "lp",
+   "narration": "En la primera semana la báscula baja mucho. Pero ojo: buena parte de lo que pierdes al principio es agua, no grasa.",
+   "lp": {
+    "set": "room",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "scale": 0.95,
+      "talk": true,
+      "brows": 0.4
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "stamp",
+      "text": "ES AGUA",
+      "at": 2.6
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.8,
+      6.0
+     ],
+     "to": [
+      0,
+      1.8,
+      5.2
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   },
+   "seed": "food17"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Tienes frío, te mareas al levantarte, el corazón va más despacio. El cuerpo baja el gasto todo lo que puede para ahorrar.",
+   "text": "Frío y *mareos*",
+   "bg": "land:storm",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 35,
+     "y": 45,
+     "emoji": "🥶",
+     "size": 150,
+     "anim": "shake",
+     "delay": 0.4
+    },
+    {
+     "kind": "emoji",
+     "x": 65,
+     "y": 45,
+     "emoji": "💫",
+     "size": 150,
+     "anim": "spin",
+     "delay": 1.6
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 85,
+     "y": 95,
+     "pose": "facepalm",
+     "expr": "dizzy",
+     "size": 210,
+     "flip": true
+    }
+   ],
+   "seed": "food18"
+  },
+  {
+   "type": "title",
+   "narration": "Capítulo cinco. Semanas sin comer.",
+   "kicker": "Capítulo 5",
+   "text": "Semanas",
+   "bg": "land:volcano",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 80,
+     "emoji": "⚠️",
+     "size": 150,
+     "anim": "shake"
+    }
+   ],
+   "seed": "food19"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Cuando pasan las semanas, el cuerpo vuelve a tirar más del músculo. Y el corazón también es un músculo.",
+   "text": "El *músculo*",
+   "bg": "land:volcano",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 40,
+     "y": 45,
+     "emoji": "💪",
+     "size": 150,
+     "anim": "pop",
+     "delay": 0.4
+    },
+    {
+     "kind": "emoji",
+     "x": 65,
+     "y": 45,
+     "emoji": "❤️",
+     "size": 150,
+     "anim": "pulse",
+     "delay": 1.6
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 85,
+     "y": 95,
+     "pose": "scared",
+     "expr": "scared",
+     "size": 210,
+     "flip": true
+    }
+   ],
+   "seed": "food20"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Cuánto se aguanta depende de las reservas de cada uno. En las huelgas de hambre de Irlanda de mil novecientos ochenta y uno, los presos murieron entre los cuarenta y seis y los setenta y tres días.",
+   "text": "El *límite*",
+   "bg": "land:storm",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 40,
+     "emoji": "⏳",
+     "size": 170,
+     "anim": "pulse"
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 20,
+     "y": 92,
+     "pose": "facepalm",
+     "expr": "sad",
+     "size": 230
+    }
+   ],
+   "seed": "food21"
+  },
+  {
+   "type": "title",
+   "narration": "Capítulo seis. El récord.",
+   "kicker": "Capítulo 6",
+   "text": "El *récord*",
+   "bg": "land:city",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 80,
+     "emoji": "🏆",
+     "size": 150,
+     "anim": "pulse"
+    }
+   ],
+   "seed": "food22"
+  },
+  {
+   "type": "lp",
+   "narration": "Y luego está Angus Barbieri. Escocia, mil novecientos sesenta y cinco. Pesaba más de doscientos kilos.",
+   "lp": {
+    "set": "street",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "scale": 1.15,
+      "talk": true
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "stamp",
+      "text": "207 KG",
+      "at": 1.6
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.8,
+      6.6
+     ],
+     "to": [
+      0,
+      1.8,
+      5.8
+     ],
+     "look": [
+      0,
+      1.8,
+      0
+     ]
+    }
+   },
+   "seed": "food23"
+  },
+  {
+   "type": "lp",
+   "narration": "Con médicos vigilándole, estuvo trescientos ochenta y dos días sin comer. Solo agua, té, café y vitaminas.",
+   "lp": {
+    "set": "kitchen",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true
+     }
+    ],
+    "objects": [
+     {
+      "kind": "bottle",
+      "from": [
+       -0.7,
+       1.05,
+       0.9
+      ],
+      "scale": 0.5,
+      "appear": 0.4
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "counter",
+      "text": "382 DÍAS",
+      "at": 0.3
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.8,
+      6.0
+     ],
+     "to": [
+      0,
+      1.8,
+      5.2
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   },
+   "seed": "food24"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Al final pesaba unos ochenta y dos kilos. Está en el libro Guinness. Pero él tenía muchísimas reservas y control médico cada día. Una persona normal no aguantaría ni de lejos.",
+   "text": "82 *kilos*",
+   "bg": "land:city",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 40,
+     "emoji": "📖",
+     "size": 160,
+     "anim": "pop",
+     "delay": 0.4
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 20,
+     "y": 92,
+     "pose": "shrug",
+     "expr": "wow",
+     "size": 230
+    }
+   ],
+   "seed": "food25"
+  },
+  {
+   "type": "title",
+   "narration": "Capítulo siete. Volver a comer.",
+   "kicker": "Capítulo 7",
+   "text": "Volver a *comer*",
+   "bg": "chalk",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 80,
+     "emoji": "🍽️",
+     "size": 150,
+     "anim": "pulse"
+    }
+   ],
+   "seed": "food26"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Y aquí viene lo inesperado. Después de mucho tiempo sin comer, darse un atracón de golpe puede ser peligroso. Los médicos lo llaman síndrome de realimentación.",
+   "text": "Con *cuidado*",
+   "bg": "chalk",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 40,
+     "y": 45,
+     "emoji": "🍔",
+     "size": 150,
+     "anim": "pop",
+     "delay": 0.4
+    },
+    {
+     "kind": "emoji",
+     "x": 70,
+     "y": 45,
+     "emoji": "⚠️",
+     "size": 150,
+     "anim": "shake",
+     "delay": 1.8
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 85,
+     "y": 95,
+     "pose": "scared",
+     "expr": "scared",
+     "size": 200,
+     "flip": true
+    }
+   ],
+   "seed": "food27"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Por eso se vuelve a comer poco a poco y con un médico al lado, vigilando las sales de la sangre.",
+   "text": "Poco a *poco*",
+   "bg": "chalk",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 45,
+     "emoji": "🥣",
+     "size": 170,
+     "anim": "pop",
+     "delay": 0.4
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 20,
+     "y": 92,
+     "pose": "look",
+     "expr": "calm",
+     "size": 230
+    }
+   ],
+   "seed": "food28"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Resumen: el primer día gastas el azúcar de reserva, a los dos o tres días pasas al modo grasa, en la primera semana pierdes mucha agua, y con las semanas el cuerpo empieza a comerse a sí mismo. Mejor no probarlo.",
+   "text": "Resumen",
+   "bg": "land:city",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 42,
+     "emoji": "🍽️",
+     "size": 200,
+     "anim": "pulse"
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 20,
+     "y": 92,
+     "pose": "cheer",
+     "expr": "happy",
+     "size": 230
+    }
+   ],
+   "seed": "food29"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Y ahora dime en los comentarios: ¿cuántas horas has aguantado tú sin comer? Si te ha gustado, suscríbete: cada día te cuento qué pasaría si… Nos vemos en el siguiente.",
+   "text": "¿Y *tú*?",
+   "bg": "land:city",
+   "actors": [
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 50,
+     "y": 92,
+     "pose": "wave",
+     "expr": "happy",
+     "size": 280
+    },
+    {
+     "kind": "emoji",
+     "x": 80,
+     "y": 30,
+     "emoji": "🍕",
+     "size": 140,
+     "anim": "pulse"
+    }
+   ],
+   "seed": "food30"
+  }
+ ]
+}
