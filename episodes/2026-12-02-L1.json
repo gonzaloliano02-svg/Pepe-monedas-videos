@@ -1,0 +1,1223 @@
+{
+ "id": "2026-12-02-L1",
+ "format": "story",
+ "title": "¿Qué pasaría si la TIERRA dejara de GIRAR? (paso a paso)",
+ "tags": [
+  "que pasaria si la tierra dejara de girar",
+  "tierra",
+  "rotacion de la tierra",
+  "que pasaria si",
+  "ciencia",
+  "curiosidades",
+  "animacion"
+ ],
+ "description": "CHAPTERS",
+ "thumbnail": {
+  "text": "¿Y si la Tierra se *PARA*?",
+  "kicker": "Paso a paso",
+  "emoji": "🌍",
+  "env": "night",
+  "bg": "space",
+  "fx": [],
+  "actors": [
+   {
+    "kind": "stick",
+    "x": 74,
+    "y": 92,
+    "pose": "scared",
+    "expr": "scared",
+    "name": "TÚ",
+    "color": "#FFD60A",
+    "size": 500,
+    "delay": -2
+   },
+   {
+    "kind": "emoji",
+    "x": 86,
+    "y": 24,
+    "emoji": "🌍",
+    "size": 220,
+    "delay": -2
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "cartoon",
+   "narration": "¿Qué pasaría si la Tierra dejara de girar? Hoy lo vemos paso a paso: a qué velocidad vas ahora mismo sin darte cuenta, qué pasaría si se parara de golpe, qué pasaría si frenara poco a poco… y si esto puede pasar de verdad.",
+   "text": "La Tierra *frena*",
+   "bg": "space",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 42,
+     "emoji": "🌍",
+     "size": 230,
+     "anim": "spin"
+    },
+    {
+     "kind": "emoji",
+     "x": 78,
+     "y": 28,
+     "emoji": "🛑",
+     "size": 120,
+     "anim": "pop",
+     "delay": 2.4
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 18,
+     "y": 92,
+     "pose": "point",
+     "expr": "wow",
+     "size": 250
+    }
+   ],
+   "camera": {
+    "zoom": [
+     1,
+     1.12
+    ]
+   },
+   "seed": "spin1"
+  },
+  {
+   "type": "lp",
+   "narration": "Spoiler: si se parara de golpe, sería el frenazo más bestia de la historia. Y tú irías sin cinturón.",
+   "lp": {
+    "set": "street",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true,
+      "scared": 2.4,
+      "brows": 0.8
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "stamp",
+      "text": "¡FRENAZO!",
+      "at": 2.6
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.8,
+      6.2
+     ],
+     "to": [
+      0,
+      1.8,
+      5.4
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   },
+   "seed": "spin2"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Pero para entenderlo, primero hay que saber una cosa que casi nadie piensa: ahora mismo te estás moviendo muchísimo.",
+   "text": "Sin *cinturón*",
+   "bg": "land:city",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 42,
+     "emoji": "💺",
+     "size": 170,
+     "anim": "pulse"
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 80,
+     "y": 95,
+     "pose": "think",
+     "expr": "calm",
+     "size": 220,
+     "flip": true
+    }
+   ],
+   "seed": "spin3"
+  },
+  {
+   "type": "title",
+   "narration": "Capítulo uno. ¿A qué velocidad vas ahora mismo?",
+   "kicker": "Capítulo 1",
+   "text": "¿A qué *velocidad* vas?",
+   "bg": "space",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 80,
+     "emoji": "🏎️",
+     "size": 150,
+     "anim": "pulse"
+    }
+   ],
+   "seed": "spin4"
+  },
+  {
+   "type": "cartoon",
+   "narration": "La Tierra da una vuelta entera sobre sí misma cada día. Por eso sale y se pone el sol.",
+   "text": "Una vuelta al *día*",
+   "bg": "space",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 42,
+     "emoji": "🌍",
+     "size": 200,
+     "anim": "spin"
+    },
+    {
+     "kind": "emoji",
+     "x": 80,
+     "y": 30,
+     "emoji": "☀️",
+     "size": 140,
+     "anim": "pulse",
+     "delay": 1.4
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 18,
+     "y": 92,
+     "pose": "look",
+     "expr": "wow",
+     "size": 230
+    }
+   ],
+   "seed": "spin5"
+  },
+  {
+   "type": "stat",
+   "narration": "Y la Tierra es enorme: el ecuador mide unos cuarenta mil kilómetros. Si das esa vuelta en un día, en el ecuador vas a unos mil seiscientos setenta kilómetros por hora.",
+   "value": 1670,
+   "suffix": "",
+   "label": "km/h en el ecuador",
+   "bg": "land:sea",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 12,
+     "y": 85,
+     "emoji": "🌐",
+     "size": 130,
+     "anim": "pulse"
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 88,
+     "y": 96,
+     "pose": "scared",
+     "expr": "wow",
+     "size": 220,
+     "flip": true
+    }
+   ],
+   "decimals": 0,
+   "seed": "spin6"
+  },
+  {
+   "type": "lp",
+   "narration": "Más rápido que un avión. Más rápido que el sonido. Y tú, tan tranquilo en el sofá.",
+   "lp": {
+    "set": "room",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true,
+      "brows": 0.6
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "gauge",
+      "from": 0,
+      "to": 1670,
+      "unit": "km/h",
+      "at": 0.3,
+      "end": 3.2
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.8,
+      6.2
+     ],
+     "to": [
+      0,
+      1.8,
+      5.4
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   },
+   "seed": "spin7"
+  },
+  {
+   "type": "cartoon",
+   "narration": "En España, como estamos más al norte, la vuelta es más corta. Aun así vas a más de mil kilómetros por hora.",
+   "text": "En *España*",
+   "bg": "land:mountains",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 40,
+     "y": 45,
+     "emoji": "🇪🇸",
+     "size": 150,
+     "anim": "pop",
+     "delay": 0.4
+    },
+    {
+     "kind": "arrow",
+     "x": 55,
+     "y": 45,
+     "to": [
+      78,
+      45
+     ],
+     "text": "+1.000 km/h",
+     "color": "#FFD60A",
+     "delay": 1.4
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 85,
+     "y": 95,
+     "pose": "look",
+     "expr": "wow",
+     "size": 210,
+     "flip": true
+    }
+   ],
+   "seed": "spin8"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Y en los polos, casi nada: allí solo das una vueltecita sobre ti mismo. Acuérdate de esto, porque luego es importante.",
+   "text": "Los *polos*",
+   "bg": "land:ice",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 45,
+     "y": 45,
+     "emoji": "🐧",
+     "size": 160,
+     "anim": "pop",
+     "delay": 0.4
+    },
+    {
+     "kind": "emoji",
+     "x": 70,
+     "y": 40,
+     "emoji": "🔄",
+     "size": 130,
+     "anim": "spin",
+     "delay": 1.4
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 85,
+     "y": 95,
+     "pose": "point",
+     "expr": "calm",
+     "size": 210,
+     "flip": true
+    }
+   ],
+   "seed": "spin9"
+  },
+  {
+   "type": "cartoon",
+   "narration": "¿Y por qué no lo notas? Porque todo va contigo a la misma velocidad: el suelo, las casas, el aire. Como en un avión: vas a novecientos por hora y puedes servirte un café.",
+   "text": "¿Por qué no lo *notas*?",
+   "bg": "land:city",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 40,
+     "y": 45,
+     "emoji": "✈️",
+     "size": 150,
+     "anim": "pop",
+     "delay": 0.4
+    },
+    {
+     "kind": "emoji",
+     "x": 65,
+     "y": 45,
+     "emoji": "☕",
+     "size": 140,
+     "anim": "pop",
+     "delay": 1.8
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 85,
+     "y": 95,
+     "pose": "shrug",
+     "expr": "calm",
+     "size": 210,
+     "flip": true
+    }
+   ],
+   "seed": "spin10"
+  },
+  {
+   "type": "title",
+   "narration": "Capítulo dos. El frenazo.",
+   "kicker": "Capítulo 2",
+   "text": "El *frenazo*",
+   "bg": "land:storm",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 80,
+     "emoji": "🛑",
+     "size": 150,
+     "anim": "shake"
+    }
+   ],
+   "seed": "spin11"
+  },
+  {
+   "type": "lp",
+   "narration": "Ahora imagina que el suelo se para de golpe. Pero tú no. Ni los coches, ni las casas, ni el aire.",
+   "lp": {
+    "set": "street",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "to": [
+       4,
+       0
+      ],
+      "move": [
+       2.6,
+       3.8
+      ],
+      "scared": 0.8
+     }
+    ],
+    "objects": [
+     {
+      "kind": "car",
+      "from": [
+       -3,
+       0,
+       1.2
+      ],
+      "to": [
+       6,
+       0,
+       1.2
+      ],
+      "move": [
+       2.4,
+       3.6
+      ],
+      "scale": 0.9
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "stamp",
+      "text": "¡ZAS!",
+      "at": 2.8
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.8,
+      6.4
+     ],
+     "to": [
+      0,
+      1.8,
+      5.8
+     ],
+     "look": [
+      0,
+      1.8,
+      0
+     ]
+    }
+   },
+   "seed": "spin12"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Todo lo que no está bien sujeto al suelo seguiría hacia el este a cientos de kilómetros por hora. Personas, coches, árboles, el agua de los lagos.",
+   "text": "Hacia el *este*",
+   "bg": "land:storm",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 30,
+     "y": 45,
+     "emoji": "🚗",
+     "size": 140,
+     "anim": "shake",
+     "delay": 0.4
+    },
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 45,
+     "emoji": "🌳",
+     "size": 140,
+     "anim": "shake",
+     "delay": 1.2
+    },
+    {
+     "kind": "arrow",
+     "x": 60,
+     "y": 45,
+     "to": [
+      85,
+      45
+     ],
+     "text": "este",
+     "color": "#FFD60A",
+     "delay": 1.8
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 15,
+     "y": 92,
+     "pose": "scared",
+     "expr": "scared",
+     "size": 200
+    }
+   ],
+   "seed": "spin13"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Y el aire también. Habría vientos de más de mil kilómetros por hora, mucho más fuertes que el peor huracán que se ha medido nunca.",
+   "text": "Viento *bestial*",
+   "bg": "land:storm",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 45,
+     "y": 42,
+     "emoji": "🌪️",
+     "size": 190,
+     "anim": "spin"
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 85,
+     "y": 95,
+     "pose": "facepalm",
+     "expr": "dizzy",
+     "size": 210,
+     "flip": true
+    }
+   ],
+   "seed": "spin14"
+  },
+  {
+   "type": "cartoon",
+   "narration": "El agua de los océanos también seguiría moviéndose. Olas gigantes entrando en todas las costas a la vez.",
+   "text": "El *mar*",
+   "bg": "land:sea",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 45,
+     "y": 45,
+     "emoji": "🌊",
+     "size": 190,
+     "anim": "pulse"
+    },
+    {
+     "kind": "emoji",
+     "x": 75,
+     "y": 35,
+     "emoji": "🏖️",
+     "size": 120,
+     "anim": "shake",
+     "delay": 1.6
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 15,
+     "y": 92,
+     "pose": "scared",
+     "expr": "scared",
+     "size": 200
+    }
+   ],
+   "seed": "spin15"
+  },
+  {
+   "type": "lp",
+   "narration": "¿El sitio más seguro? Justo en los polos, donde ya ibas casi parado.",
+   "lp": {
+    "set": "space",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true,
+      "wave": [
+       1.8,
+       3.0
+      ]
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "badge",
+      "text": "POLO = A SALVO",
+      "at": 1.6,
+      "y": 170
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.8,
+      6.2
+     ],
+     "to": [
+      0,
+      1.8,
+      5.4
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   },
+   "seed": "spin16"
+  },
+  {
+   "type": "title",
+   "narration": "Capítulo tres. ¿Y si frenara despacio?",
+   "kicker": "Capítulo 3",
+   "text": "Si frenara *despacio*",
+   "bg": "space",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 80,
+     "emoji": "🐢",
+     "size": 150,
+     "anim": "pulse"
+    }
+   ],
+   "seed": "spin17"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Vale, ahora imagina que la Tierra frena muy poco a poco, durante muchos años. Sin frenazo, sin vientos locos. ¿Ya está todo bien? Pues no.",
+   "text": "Sin *frenazo*",
+   "bg": "space",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 42,
+     "emoji": "🌍",
+     "size": 200,
+     "anim": "spin"
+    },
+    {
+     "kind": "emoji",
+     "x": 80,
+     "y": 28,
+     "emoji": "🐢",
+     "size": 130,
+     "anim": "pop",
+     "delay": 1.6
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 18,
+     "y": 92,
+     "pose": "think",
+     "expr": "calm",
+     "size": 230
+    }
+   ],
+   "seed": "spin18"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Como gira, la Tierra no es una bola perfecta: está un poco más ancha por el ecuador. Del centro al ecuador hay unos veintiún kilómetros más que del centro a los polos.",
+   "text": "Una Tierra *gordita*",
+   "bg": "space",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 45,
+     "emoji": "🍊",
+     "size": 200,
+     "anim": "pulse"
+    },
+    {
+     "kind": "arrow",
+     "x": 25,
+     "y": 45,
+     "to": [
+      75,
+      45
+     ],
+     "text": "+21 km",
+     "color": "#FFD60A",
+     "delay": 1.4
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 85,
+     "y": 95,
+     "pose": "look",
+     "expr": "wow",
+     "size": 210,
+     "flip": true
+    }
+   ],
+   "seed": "spin19"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Si deja de girar, esa barriga ya no se sostiene igual, y el agua de los océanos se iría poco a poco hacia los polos.",
+   "text": "El agua se *mueve*",
+   "bg": "land:sea",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 70,
+     "emoji": "🌊",
+     "size": 160,
+     "anim": "pulse"
+    },
+    {
+     "kind": "arrow",
+     "x": 50,
+     "y": 60,
+     "to": [
+      50,
+      25
+     ],
+     "text": "a los polos",
+     "color": "#FFD60A",
+     "delay": 1.4
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 85,
+     "y": 95,
+     "pose": "scared",
+     "expr": "wow",
+     "size": 210,
+     "flip": true
+    }
+   ],
+   "seed": "spin20"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Según un modelo hecho por expertos en mapas, quedarían dos grandes océanos, uno en cada polo, y en medio un continente gigante que rodearía todo el planeta.",
+   "text": "Mapa *nuevo*",
+   "bg": "space",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 42,
+     "emoji": "🗺️",
+     "size": 200,
+     "anim": "pop",
+     "delay": 0.4
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 18,
+     "y": 92,
+     "pose": "point",
+     "expr": "wow",
+     "size": 230
+    }
+   ],
+   "seed": "spin21"
+  },
+  {
+   "type": "lp",
+   "narration": "Buena parte de Europa quedaría bajo ese océano del norte. Y en el ecuador, tierra seca donde hoy hay mar.",
+   "lp": {
+    "set": "beach",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "scared": 1.6,
+      "brows": 0.8
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "stamp",
+      "text": "¡AGUA!",
+      "at": 2.0
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.8,
+      6.2
+     ],
+     "to": [
+      0,
+      1.8,
+      5.4
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   },
+   "seed": "spin22"
+  },
+  {
+   "type": "title",
+   "narration": "Capítulo cuatro. Un día que dura un año.",
+   "kicker": "Capítulo 4",
+   "text": "Un día de un *año*",
+   "bg": "land:desert",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 80,
+     "emoji": "📅",
+     "size": 150,
+     "anim": "pulse"
+    }
+   ],
+   "seed": "spin23"
+  },
+  {
+   "type": "cartoon",
+   "narration": "La Tierra seguiría dando vueltas alrededor del sol. Así que un día entero duraría un año: unos seis meses de sol y otros seis de noche.",
+   "text": "Seis meses de *sol*",
+   "bg": "land:desert",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 35,
+     "y": 40,
+     "emoji": "☀️",
+     "size": 170,
+     "anim": "pulse"
+    },
+    {
+     "kind": "emoji",
+     "x": 65,
+     "y": 40,
+     "emoji": "🌙",
+     "size": 150,
+     "anim": "pop",
+     "delay": 2.0
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 85,
+     "y": 95,
+     "pose": "look",
+     "expr": "wow",
+     "size": 210,
+     "flip": true
+    }
+   ],
+   "seed": "spin24"
+  },
+  {
+   "type": "cartoon",
+   "narration": "En el lado de día, meses de calor sin parar. En el lado de noche, meses de frío extremo. Y entre los dos, vientos enormes.",
+   "text": "Horno y *congelador*",
+   "bg": "land:volcano",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 30,
+     "y": 45,
+     "emoji": "🔥",
+     "size": 150,
+     "anim": "pulse",
+     "delay": 0.4
+    },
+    {
+     "kind": "emoji",
+     "x": 70,
+     "y": 45,
+     "emoji": "🥶",
+     "size": 150,
+     "anim": "shake",
+     "delay": 1.6
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 50,
+     "y": 95,
+     "pose": "facepalm",
+     "expr": "dizzy",
+     "size": 210
+    }
+   ],
+   "seed": "spin25"
+  },
+  {
+   "type": "lp",
+   "narration": "Y un detalle curioso: en el ecuador pesarías un poquito más. Muy poco, un tres por mil.",
+   "lp": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true,
+      "brows": 0.4
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "badge",
+      "text": "+0,3 %",
+      "at": 2.0,
+      "y": 170
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.8,
+      6.0
+     ],
+     "to": [
+      0,
+      1.8,
+      5.2
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   },
+   "seed": "spin26"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Los huracanes giran por culpa de la rotación de la Tierra. Sin ella, las tormentas ya no se moverían como ahora.",
+   "text": "Huracanes *distintos*",
+   "bg": "land:storm",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 45,
+     "y": 42,
+     "emoji": "🌀",
+     "size": 190,
+     "anim": "spin"
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 85,
+     "y": 95,
+     "pose": "think",
+     "expr": "calm",
+     "size": 210,
+     "flip": true
+    }
+   ],
+   "seed": "spin27"
+  },
+  {
+   "type": "title",
+   "narration": "Capítulo cinco. ¿Puede pasar de verdad?",
+   "kicker": "Capítulo 5",
+   "text": "¿Puede *pasar*?",
+   "bg": "space",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 80,
+     "emoji": "🤔",
+     "size": 150,
+     "anim": "pulse"
+    }
+   ],
+   "seed": "spin28"
+  },
+  {
+   "type": "lp",
+   "narration": "¿Se puede parar la Tierra de golpe? Para nada. No hay nada que pueda frenar un planeta así de rápido.",
+   "lp": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true,
+      "brows": -0.4
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "choice",
+      "a": "SÍ",
+      "b": "NO",
+      "at": 0,
+      "pick": "b",
+      "pickAt": 1.4,
+      "y": 150
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.8,
+      5.8
+     ],
+     "to": [
+      0,
+      1.8,
+      5.0
+     ],
+     "look": [
+      0,
+      2.1,
+      0
+     ]
+    }
+   },
+   "seed": "spin29"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Pero ojo: sí está frenando, poquísimo. La Luna tira de los mares y le quita un poco de velocidad. Cada siglo, el día dura un par de milésimas de segundo más.",
+   "text": "Frena… un *poquito*",
+   "bg": "space",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 30,
+     "y": 40,
+     "emoji": "🌕",
+     "size": 150,
+     "anim": "pulse",
+     "delay": 0.4
+    },
+    {
+     "kind": "emoji",
+     "x": 60,
+     "y": 45,
+     "emoji": "🌍",
+     "size": 170,
+     "anim": "spin"
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 85,
+     "y": 95,
+     "pose": "look",
+     "expr": "wow",
+     "size": 210,
+     "flip": true
+    }
+   ],
+   "seed": "spin30"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Por eso hace unos seiscientos millones de años, un día duraba unas veintidós horas. Los días eran más cortos.",
+   "text": "Días *cortos*",
+   "bg": "land:forest",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 45,
+     "y": 42,
+     "emoji": "⏰",
+     "size": 180,
+     "anim": "pulse"
+    },
+    {
+     "kind": "emoji",
+     "x": 72,
+     "y": 35,
+     "emoji": "🐚",
+     "size": 130,
+     "anim": "pop",
+     "delay": 1.6
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 15,
+     "y": 92,
+     "pose": "point",
+     "expr": "wow",
+     "size": 210
+    }
+   ],
+   "seed": "spin31"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Resumen: ahora mismo vas a más de mil kilómetros por hora. Si la Tierra se parara de golpe, todo saldría volando hacia el este. Si frenara despacio, el mar se iría a los polos y los días durarían un año. Pero tranquilo: no va a pasar.",
+   "text": "Resumen",
+   "bg": "space",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 42,
+     "emoji": "🌍",
+     "size": 200,
+     "anim": "spin"
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 20,
+     "y": 92,
+     "pose": "cheer",
+     "expr": "happy",
+     "size": 230
+    }
+   ],
+   "seed": "spin32"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Y ahora dime en los comentarios: si pasara, ¿te irías al polo o te quedarías en casa? Si te ha gustado, suscríbete: cada día te cuento qué pasaría si… Nos vemos en el siguiente.",
+   "text": "¿Y *tú*?",
+   "bg": "land:city",
+   "actors": [
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 50,
+     "y": 92,
+     "pose": "wave",
+     "expr": "happy",
+     "size": 280
+    },
+    {
+     "kind": "emoji",
+     "x": 80,
+     "y": 30,
+     "emoji": "🐧",
+     "size": 140,
+     "anim": "pulse"
+    }
+   ],
+   "seed": "spin33"
+  }
+ ]
+}

@@ -1,0 +1,322 @@
+{
+ "format": "story",
+ "vertical": true,
+ "tempo": 1.15,
+ "scenePad": 0.15,
+ "id": "2026-12-02-c",
+ "title": "Si la TIERRA dejara de girar, saldrías volando a más de 1.600 km/h 🌍",
+ "description": "Si la Tierra se parara de golpe, todo lo que no está sujeto al suelo seguiría moviéndose: en el ecuador, a unos 1.670 km/h (la Tierra gira una vez cada 24 horas y el ecuador mide unos 40.000 km). Tranquilo: no puede pasar de golpe.\n\nVídeo completo paso a paso 👉 L1LINK\n\nEscenario hipotético. Vídeo creado con ayuda de IA.\n\n#shorts #tierra #ciencia #curiosidades #quepasariasi",
+ "tags": [
+  "que pasaria si la tierra dejara de girar",
+  "tierra",
+  "ciencia",
+  "curiosidades",
+  "que pasaria si",
+  "shorts"
+ ],
+ "scenes": [
+  {
+   "type": "lp",
+   "narration": "Si la Tierra dejara de girar de golpe, saldrías volando.",
+   "lp": {
+    "set": "space",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "scared": 1.0,
+      "brows": 0.8
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "counter",
+      "text": "STOP",
+      "at": 0.2
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.0
+     ],
+     "to": [
+      0,
+      1.7,
+      5.0
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   },
+   "hook": "Si la *TIERRA* se para… 🌍",
+   "hookDur": 1.6
+  },
+  {
+   "type": "lp",
+   "narration": "Ahora mismo, aunque estés quieto, vas a más de mil kilómetros por hora.",
+   "lp": {
+    "set": "street",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true,
+      "brows": 0.6
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "gauge",
+      "from": 0,
+      "to": 1670,
+      "unit": "km/h",
+      "at": 0.3,
+      "end": 3.0,
+      "y": 230
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.2
+     ],
+     "to": [
+      0,
+      1.7,
+      5.4
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Porque la Tierra da una vuelta entera cada día. Y en el ecuador, eso son unos mil seiscientos setenta kilómetros por hora.",
+   "lp": {
+    "set": "space",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "badge",
+      "text": "1.670 KM/H",
+      "at": 2.4,
+      "y": 300
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.2
+     ],
+     "to": [
+      0,
+      1.7,
+      5.4
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Si el suelo frenara de golpe, tú no. Ni los coches, ni las casas, ni el aire.",
+   "lp": {
+    "set": "street",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "to": [
+       3,
+       0
+      ],
+      "move": [
+       1.2,
+       2.4
+      ],
+      "scared": 0.8
+     }
+    ],
+    "objects": [
+     {
+      "kind": "car",
+      "from": [
+       -3,
+       0,
+       1.2
+      ],
+      "to": [
+       5,
+       0,
+       1.2
+      ],
+      "move": [
+       1.0,
+       2.2
+      ],
+      "scale": 0.9
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "stamp",
+      "text": "¡ZAS!",
+      "at": 1.6
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.2
+     ],
+     "to": [
+      0,
+      1.7,
+      5.6
+     ],
+     "look": [
+      0,
+      1.8,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Tranquilo: no puede pasar de golpe.",
+   "lp": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true,
+      "brows": -0.4
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "choice",
+      "a": "SÍ",
+      "b": "NO",
+      "at": 0,
+      "pick": "b",
+      "pickAt": 0.6
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      5.8
+     ],
+     "to": [
+      0,
+      1.7,
+      5.0
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "En el vídeo completo del canal te cuento paso a paso qué pasaría. ¿Dónde estarías más a salvo?",
+   "lp": {
+    "set": "space",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       -0.8,
+       0
+      ],
+      "rot": 0.3,
+      "talk": true
+     },
+     {
+      "who": "novia",
+      "pos": [
+       0.8,
+       0
+      ],
+      "rot": -0.3,
+      "scared": 2.4
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "choice",
+      "a": "POLO",
+      "b": "ESPAÑA",
+      "at": 3.0
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.0
+     ],
+     "to": [
+      0,
+      1.7,
+      5.3
+     ],
+     "look": [
+      0,
+      1.8,
+      0
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,355 @@
+{
+ "format": "story",
+ "vertical": true,
+ "tempo": 1.15,
+ "scenePad": 0.15,
+ "id": "2026-12-02-a",
+ "title": "Mi NOVIA me roba TODA la MANTA a las 3 de la mañana 🛌🥶",
+ "description": "Me acuesto con media manta… y a las 3 de la mañana mi novia es un burrito y yo un cubito de hielo. 🛌🥶\n\nDato real: mientras duermes cambias de postura muchas veces cada noche, y casi nunca te enteras.\n\nEtiqueta a quien te roba la manta 👇\n\nVídeo creado con ayuda de IA.",
+ "tags": [
+  "humor",
+  "parejas",
+  "novios",
+  "humor español",
+  "animacion",
+  "shorts"
+ ],
+ "scenes": [
+  {
+   "type": "lp",
+   "narration": "Nos acostamos. Media manta para cada uno. Todo justo.",
+   "lp": {
+    "set": "bed",
+    "cast": [
+     {
+      "who": "pepe",
+      "lie": "left",
+      "talk": true
+     },
+     {
+      "who": "novia",
+      "lie": "right"
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "counter",
+      "text": "23:30",
+      "at": 0.3
+     }
+    ]
+   },
+   "hook": "Me roba *TODA* la manta 🛌",
+   "hookDur": 1.6
+  },
+  {
+   "type": "lp",
+   "narration": "Tres de la mañana. Me despierto congelado.",
+   "lp": {
+    "set": "bed",
+    "cast": [
+     {
+      "who": "pepe",
+      "lie": "left",
+      "brows": 1.0,
+      "scared": 0.6
+     },
+     {
+      "who": "novia",
+      "lie": "right"
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "counter",
+      "text": "03:00",
+      "at": 0.2
+     }
+    ]
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Ella es un burrito. Yo, un cubito de hielo.",
+   "lp": {
+    "set": "bed",
+    "cast": [
+     {
+      "who": "pepe",
+      "lie": "left",
+      "brows": 0.8,
+      "talk": true
+     },
+     {
+      "who": "novia",
+      "lie": "right"
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "stamp",
+      "text": "¡BURRITO!",
+      "at": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Tiro un poquito de la manta… y me suelta: ¿qué haces? Estoy durmiendo.",
+   "lp": {
+    "set": "bed",
+    "cast": [
+     {
+      "who": "pepe",
+      "lie": "left",
+      "brows": 0.6
+     },
+     {
+      "who": "novia",
+      "lie": "right",
+      "talk": [
+       [
+        1.6,
+        3.4
+       ]
+      ],
+      "brows": -0.8
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "stamp",
+      "text": "¿PERDONA?",
+      "at": 3.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Y ojo, dato real: mientras duermes cambias de postura muchas veces cada noche, y casi nunca te enteras.",
+   "lp": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true,
+      "brows": 0.6
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "badge",
+      "text": "DATO REAL",
+      "at": 0.4,
+      "y": 260
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.0
+     ],
+     "to": [
+      0,
+      1.7,
+      5.2
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "O sea, que cada vuelta que da, se lleva otro trozo.",
+   "lp": {
+    "set": "room",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true,
+      "wave": [
+       1.2,
+       2.6
+      ]
+     }
+    ],
+    "objects": [
+     {
+      "kind": "box",
+      "from": [
+       -1.6,
+       0.6,
+       0
+      ],
+      "to": [
+       1.6,
+       0.6,
+       0
+      ],
+      "move": [
+       0.4,
+       2.2
+      ],
+      "scale": 0.7,
+      "color": "#e85d75",
+      "spin": 2
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "counter",
+      "text": "VUELTA 7",
+      "at": 0.3
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.2
+     ],
+     "to": [
+      0,
+      1.7,
+      5.4
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "A la mañana siguiente me dice: ¡qué bien he dormido!",
+   "lp": {
+    "set": "kitchen",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       -0.8,
+       0
+      ],
+      "rot": 0.35,
+      "scared": 1.6,
+      "brows": 0.8
+     },
+     {
+      "who": "novia",
+      "pos": [
+       0.8,
+       0
+      ],
+      "rot": -0.35,
+      "talk": true,
+      "jump": 1.0
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "stamp",
+      "text": "¡YA!",
+      "at": 2.2
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.0
+     ],
+     "to": [
+      0,
+      1.7,
+      5.2
+     ],
+     "look": [
+      0,
+      1.8,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "¿Y en tu casa, quién roba la manta? Etiquétale aquí abajo.",
+   "lp": {
+    "set": "kitchen",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       -0.9,
+       0
+      ],
+      "rot": 0.3,
+      "talk": true
+     },
+     {
+      "who": "novia",
+      "pos": [
+       0.9,
+       0
+      ],
+      "rot": -0.3,
+      "wave": [
+       0.3,
+       1.6
+      ]
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "choice",
+      "a": "YO",
+      "b": "PAREJA",
+      "at": 1.2
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.0
+     ],
+     "to": [
+      0,
+      1.7,
+      5.3
+     ],
+     "look": [
+      0,
+      1.8,
+      0
+     ]
+    }
+   }
+  }
+ ]
+}

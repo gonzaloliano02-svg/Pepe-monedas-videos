@@ -1,0 +1,468 @@
+{
+ "format": "story",
+ "vertical": true,
+ "tempo": 1.15,
+ "scenePad": 0.15,
+ "id": "2026-12-02-b",
+ "title": "Si tu COCHE cae al AGUA… ¿puedes abrir la PUERTA? 🚗🌊",
+ "description": "Si tu coche cae al agua… ¿puedes abrir la puerta? 🚗🌊\n\nCuando el agua sube por fuera, empuja la puerta con una fuerza de cientos de kilos y es casi imposible abrirla. Lo que recomiendan los expertos en seguridad: no pierdas tiempo, quítate el cinturón, baja o rompe la ventanilla cuanto antes (con un martillo rompecristales), saca primero a los niños y sal. La luna delantera suele ser laminada y no se rompe fácil: mejor una ventanilla lateral.\n\nVídeo creado con ayuda de IA.",
+ "tags": [
+  "coche",
+  "agua",
+  "supervivencia",
+  "curiosidades",
+  "seguridad",
+  "shorts"
+ ],
+ "scenes": [
+  {
+   "type": "lp",
+   "narration": "Si tu coche cae al agua, ¿puedes abrir la puerta?",
+   "lp": {
+    "set": "beach",
+    "cast": [],
+    "objects": [
+     {
+      "kind": "car",
+      "from": [
+       -3,
+       0.4,
+       1.5
+      ],
+      "to": [
+       0,
+       -0.4,
+       -2.5
+      ],
+      "move": [
+       0.2,
+       2.6
+      ],
+      "scale": 1.0
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "counter",
+      "text": "¿PUERTA?",
+      "at": 0.2
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.6,
+      7.5
+     ],
+     "to": [
+      0,
+      2.2,
+      6.5
+     ],
+     "look": [
+      0,
+      0.6,
+      -1
+     ]
+    }
+   },
+   "hook": "¿Abrir la *PUERTA* bajo el agua? 🚗",
+   "hookDur": 1.6
+  },
+  {
+   "type": "lp",
+   "narration": "¿Tú qué crees?",
+   "lp": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true,
+      "brows": 0.6
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "choice",
+      "a": "SÍ",
+      "b": "NO",
+      "at": 0.3
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.0
+     ],
+     "to": [
+      0,
+      1.7,
+      5.2
+     ],
+     "look": [
+      0,
+      1.8,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Cuando el agua sube por fuera, empuja la puerta con fuerza. Con cientos de kilos.",
+   "lp": {
+    "set": "beach",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "scared": 1.2,
+      "brows": 0.8
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "badge",
+      "text": "CIENTOS DE KG",
+      "at": 1.6,
+      "y": 300
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.0
+     ],
+     "to": [
+      0,
+      1.7,
+      5.2
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Abrir la puerta: casi imposible.",
+   "lp": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "jump": 0.3
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "choice",
+      "a": "SÍ",
+      "b": "NO",
+      "at": 0,
+      "pick": "b",
+      "pickAt": 0.4
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      5.6
+     ],
+     "to": [
+      0,
+      1.7,
+      4.8
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Y el coche se va hundiendo. Tienes muy poco tiempo.",
+   "lp": {
+    "set": "beach",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       1.1,
+       1.4
+      ],
+      "scared": 0.6,
+      "brows": 0.8,
+      "rot": -0.4
+     }
+    ],
+    "objects": [
+     {
+      "kind": "car",
+      "from": [
+       0,
+       0.2,
+       -1.0
+      ],
+      "to": [
+       0,
+       -0.6,
+       -1.0
+      ],
+      "move": [
+       0.2,
+       3.0
+      ],
+      "scale": 1.0,
+      "spin": 0.15
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "gauge",
+      "from": 0,
+      "to": 100,
+      "unit": "% agua",
+      "at": 0.2,
+      "end": 3.0,
+      "y": 230
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.4,
+      7.0
+     ],
+     "to": [
+      0,
+      2.2,
+      6.2
+     ],
+     "look": [
+      0,
+      0.9,
+      -0.5
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Lo que dicen los expertos: primero, fuera el cinturón.",
+   "lp": {
+    "set": "street",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true,
+      "wave": [
+       1.4,
+       2.6
+      ]
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "counter",
+      "text": "PASO 1",
+      "at": 0.2
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.0
+     ],
+     "to": [
+      0,
+      1.7,
+      5.2
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Segundo: baja o rompe la ventanilla de un lado, cuanto antes.",
+   "lp": {
+    "set": "street",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true,
+      "jump": 1.6
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "counter",
+      "text": "PASO 2",
+      "at": 0.2
+     },
+     {
+      "kind": "stamp",
+      "text": "¡CRAC!",
+      "at": 2.0
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.0
+     ],
+     "to": [
+      0,
+      1.7,
+      5.2
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Tercero: los niños primero, y fuera. ¡Sin esperar!",
+   "lp": {
+    "set": "beach",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "to": [
+       0.7,
+       0.5
+      ],
+      "move": [
+       0.8,
+       2.6
+      ],
+      "wave": [
+       0.2,
+       1.2
+      ]
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "counter",
+      "text": "PASO 3",
+      "at": 0.2
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.2
+     ],
+     "to": [
+      0,
+      1.7,
+      5.4
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Por eso hay gente que lleva un martillo rompecristales en el coche. ¿Lo sabías?",
+   "lp": {
+    "set": "street",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true,
+      "wave": [
+       2.6,
+       4.0
+      ]
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "badge",
+      "text": "DATO REAL",
+      "at": 0.4,
+      "y": 260
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.2
+     ],
+     "to": [
+      0,
+      1.7,
+      5.4
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   }
+  }
+ ]
+}
