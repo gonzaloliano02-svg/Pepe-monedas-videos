@@ -131,7 +131,7 @@
   },
   {
    "type": "cartoon",
-   "narration": "Pero para entenderlo, primero hay que saber una cosa que casi nadie piensa: ahora mismo te estás moviendo muchísimo.",
+   "narration": "Pero para entenderlo, primero hay que saber una cosa que casi nadie piensa: ahora mismo vas rapidísimo.",
    "text": "Sin *cinturón*",
    "bg": "land:city",
    "actors": [
@@ -573,7 +573,7 @@
   },
   {
    "type": "cartoon",
-   "narration": "El agua de los océanos también seguiría moviéndose. Olas gigantes entrando en todas las costas a la vez.",
+   "narration": "El agua de los océanos también seguiría moviéndose. Y llegarían olas enormes a todas las costas a la vez.",
    "text": "El *mar*",
    "bg": "land:sea",
    "actors": [
@@ -609,7 +609,7 @@
   },
   {
    "type": "lp",
-   "narration": "¿El sitio más seguro? Justo en los polos, donde ya ibas casi parado.",
+   "narration": "¿El sitio más seguro? Justo en los polos, donde ya casi no te movías.",
    "lp": {
     "set": "space",
     "cast": [
@@ -881,7 +881,7 @@
   },
   {
    "type": "cartoon",
-   "narration": "La Tierra seguiría dando vueltas alrededor del sol. Así que un día entero duraría un año: unos seis meses de sol y otros seis de noche.",
+   "narration": "La Tierra seguiría dando vueltas alrededor del sol. Por eso, un día entero duraría un año: unos seis meses de sol y otros seis de noche.",
    "text": "Seis meses de *sol*",
    "bg": "land:desert",
    "actors": [
@@ -1167,7 +1167,7 @@
   },
   {
    "type": "cartoon",
-   "narration": "Resumen: ahora mismo vas a más de mil kilómetros por hora. Si la Tierra se parara de golpe, todo saldría volando hacia el este. Si frenara despacio, el mar se iría a los polos y los días durarían un año. Pero tranquilo: no va a pasar.",
+   "narration": "Resumen: ahora mismo vas a más de mil kilómetros por hora. Si la Tierra se parara de golpe, todo saldría volando hacia el este. Si frenara despacio, el agua se iría a los polos y los días durarían un año. Pero tranquilo: no va a pasar.",
    "text": "Resumen",
    "bg": "space",
    "actors": [
