@@ -1,0 +1,1091 @@
+{
+ "id": "2026-12-03-L1",
+ "format": "story",
+ "title": "¿Qué pasaría si se apagara INTERNET en todo el mundo? (paso a paso)",
+ "tags": [
+  "que pasaria si se apagara internet",
+  "internet",
+  "apagon",
+  "cables submarinos",
+  "que pasaria si",
+  "tecnologia",
+  "curiosidades",
+  "animacion"
+ ],
+ "description": "CHAPTERS",
+ "thumbnail": {
+  "text": "¿Y si se apaga *INTERNET*?",
+  "kicker": "Paso a paso",
+  "emoji": "📵",
+  "env": "day",
+  "bg": "land:city",
+  "fx": [],
+  "actors": [
+   {
+    "kind": "stick",
+    "x": 74,
+    "y": 92,
+    "pose": "scared",
+    "expr": "scared",
+    "name": "TÚ",
+    "color": "#FFD60A",
+    "size": 500,
+    "delay": -2
+   },
+   {
+    "kind": "emoji",
+    "x": 86,
+    "y": 24,
+    "emoji": "📵",
+    "size": 220,
+    "delay": -2
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "cartoon",
+   "narration": "¿Qué pasaría si se apagara internet en todo el mundo? Hoy lo vemos paso a paso: qué deja de funcionar en el primer minuto, qué pasa el primer día, cómo sería una semana entera… y si esto puede pasar de verdad.",
+   "text": "Sin *internet*",
+   "bg": "land:city",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 42,
+     "emoji": "📵",
+     "size": 230,
+     "anim": "pulse"
+    },
+    {
+     "kind": "emoji",
+     "x": 78,
+     "y": 28,
+     "emoji": "🌐",
+     "size": 120,
+     "anim": "shake",
+     "delay": 2.4
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 18,
+     "y": 92,
+     "pose": "point",
+     "expr": "wow",
+     "size": 250
+    }
+   ],
+   "camera": {
+    "zoom": [
+     1,
+     1.12
+    ]
+   },
+   "seed": "net1"
+  },
+  {
+   "type": "lp",
+   "narration": "Spoiler: no sería solo quedarte sin redes sociales. Sería bastante peor. Y bastante más raro.",
+   "lp": {
+    "set": "room",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true,
+      "scared": 2.6,
+      "brows": 0.8
+     }
+    ],
+    "objects": [
+     {
+      "kind": "tv",
+      "from": [
+       0,
+       1.0,
+       -1.2
+      ],
+      "scale": 1.0
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "stamp",
+      "text": "¡PEOR!",
+      "at": 2.4
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.8,
+      6.2
+     ],
+     "to": [
+      0,
+      1.8,
+      5.4
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   },
+   "seed": "net2"
+  },
+  {
+   "type": "title",
+   "narration": "Capítulo uno. ¿Qué es internet, en realidad?",
+   "kicker": "Capítulo 1",
+   "text": "¿Qué es *internet*?",
+   "bg": "land:sea",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 80,
+     "emoji": "🌐",
+     "size": 150,
+     "anim": "pulse"
+    }
+   ],
+   "seed": "net3"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Mucha gente se imagina internet como algo en el aire, una nube. Pero en realidad son millones de ordenadores conectados por cables.",
+   "text": "No es una *nube*",
+   "bg": "land:city",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 35,
+     "y": 40,
+     "emoji": "☁️",
+     "size": 160,
+     "anim": "pop",
+     "delay": 0.4
+    },
+    {
+     "kind": "emoji",
+     "x": 65,
+     "y": 45,
+     "emoji": "🔌",
+     "size": 150,
+     "anim": "pop",
+     "delay": 1.8
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 85,
+     "y": 95,
+     "pose": "think",
+     "expr": "calm",
+     "size": 210,
+     "flip": true
+    }
+   ],
+   "seed": "net4"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Y lo más loco: casi todo internet entre continentes viaja por cables que van por el fondo del mar. Hay cientos, y algunos miden miles de kilómetros.",
+   "text": "Cables bajo el *mar*",
+   "bg": "land:sea",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 70,
+     "emoji": "🌊",
+     "size": 160,
+     "anim": "pulse"
+    },
+    {
+     "kind": "arrow",
+     "x": 20,
+     "y": 55,
+     "to": [
+      80,
+      55
+     ],
+     "text": "cable",
+     "color": "#FFD60A",
+     "delay": 1.4
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 85,
+     "y": 95,
+     "pose": "look",
+     "expr": "wow",
+     "size": 210,
+     "flip": true
+    }
+   ],
+   "seed": "net5"
+  },
+  {
+   "type": "stat",
+   "narration": "Hoy lo usan más de cinco mil millones de personas. Más de la mitad del planeta.",
+   "value": 5000,
+   "suffix": "",
+   "label": "millones de personas conectadas",
+   "bg": "land:city",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 12,
+     "y": 85,
+     "emoji": "📱",
+     "size": 130,
+     "anim": "pulse"
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 88,
+     "y": 96,
+     "pose": "look",
+     "expr": "wow",
+     "size": 220,
+     "flip": true
+    }
+   ],
+   "decimals": 0,
+   "seed": "net6"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Y ojo: internet no tiene un botón de apagado. No hay un sitio central. Es una red de redes, repartida por todo el mundo.",
+   "text": "Sin *interruptor*",
+   "bg": "space",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 42,
+     "emoji": "🕸️",
+     "size": 200,
+     "anim": "spin"
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 18,
+     "y": 92,
+     "pose": "shrug",
+     "expr": "calm",
+     "size": 230
+    }
+   ],
+   "seed": "net7"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Pero vamos a imaginar que, por lo que sea, mañana a las nueve de la mañana se apaga todo a la vez.",
+   "text": "Imagina que *sí*",
+   "bg": "land:city",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 42,
+     "emoji": "⏰",
+     "size": 190,
+     "anim": "shake"
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 85,
+     "y": 95,
+     "pose": "scared",
+     "expr": "scared",
+     "size": 210,
+     "flip": true
+    }
+   ],
+   "seed": "net8"
+  },
+  {
+   "type": "title",
+   "narration": "Capítulo dos. El primer minuto.",
+   "kicker": "Capítulo 2",
+   "text": "El primer *minuto*",
+   "bg": "land:storm",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 80,
+     "emoji": "⏱️",
+     "size": 150,
+     "anim": "pulse"
+    }
+   ],
+   "seed": "net9"
+  },
+  {
+   "type": "lp",
+   "narration": "Abres el móvil. Nada carga. Ni WhatsApp, ni vídeos, ni el correo.",
+   "lp": {
+    "set": "room",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true,
+      "brows": 0.8
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "counter",
+      "text": "SIN RED",
+      "at": 0.3
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.0,
+      6.6
+     ],
+     "to": [
+      0,
+      2.0,
+      5.8
+     ],
+     "look": [
+      0,
+      2.6,
+      0
+     ]
+    }
+   },
+   "seed": "net10"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Las llamadas de toda la vida podrían seguir funcionando en muchos sitios. Pero las videollamadas y los mensajes por internet, no.",
+   "text": "Las *llamadas*",
+   "bg": "land:city",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 35,
+     "y": 45,
+     "emoji": "📞",
+     "size": 150,
+     "anim": "pop",
+     "delay": 0.4
+    },
+    {
+     "kind": "emoji",
+     "x": 65,
+     "y": 45,
+     "emoji": "💬",
+     "size": 150,
+     "anim": "shake",
+     "delay": 1.6
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 85,
+     "y": 95,
+     "pose": "look",
+     "expr": "calm",
+     "size": 210,
+     "flip": true
+    }
+   ],
+   "seed": "net11"
+  },
+  {
+   "type": "cartoon",
+   "narration": "El GPS seguiría funcionando, porque viene de satélites. Pero muchas apps de mapas no podrían cargar el mapa ni el tráfico.",
+   "text": "El *GPS*",
+   "bg": "space",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 40,
+     "y": 40,
+     "emoji": "🛰️",
+     "size": 160,
+     "anim": "pop",
+     "delay": 0.4
+    },
+    {
+     "kind": "emoji",
+     "x": 70,
+     "y": 45,
+     "emoji": "🗺️",
+     "size": 150,
+     "anim": "shake",
+     "delay": 1.6
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 15,
+     "y": 92,
+     "pose": "think",
+     "expr": "calm",
+     "size": 210
+    }
+   ],
+   "seed": "net12"
+  },
+  {
+   "type": "cartoon",
+   "narration": "¿Y lo que sí funcionaría? La radio y la tele de antena. De repente, la radio a pilas de tu abuela vale oro.",
+   "text": "La *radio*",
+   "bg": "land:city",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 45,
+     "y": 42,
+     "emoji": "📻",
+     "size": 190,
+     "anim": "pulse"
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 85,
+     "y": 95,
+     "pose": "cheer",
+     "expr": "happy",
+     "size": 210,
+     "flip": true
+    }
+   ],
+   "seed": "net13"
+  },
+  {
+   "type": "title",
+   "narration": "Capítulo tres. El primer día.",
+   "kicker": "Capítulo 3",
+   "text": "El primer *día*",
+   "bg": "land:city",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 80,
+     "emoji": "📅",
+     "size": 150,
+     "anim": "pulse"
+    }
+   ],
+   "seed": "net14"
+  },
+  {
+   "type": "lp",
+   "narration": "Vas a pagar con la tarjeta… y el datáfono no conecta.",
+   "lp": {
+    "set": "kitchen",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true,
+      "brows": 0.8
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "stamp",
+      "text": "DENEGADA",
+      "at": 1.8
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.0,
+      6.6
+     ],
+     "to": [
+      0,
+      2.0,
+      5.8
+     ],
+     "look": [
+      0,
+      2.6,
+      0
+     ]
+    }
+   },
+   "seed": "net15"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Muchos datáfonos, cajeros y bancos dependen de la conexión. Así que el dinero en efectivo volvería a ser el rey. Si es que llevas.",
+   "text": "Solo *efectivo*",
+   "bg": "land:city",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 40,
+     "y": 42,
+     "emoji": "💶",
+     "size": 170,
+     "anim": "pop",
+     "delay": 0.4
+    },
+    {
+     "kind": "emoji",
+     "x": 70,
+     "y": 40,
+     "emoji": "🏧",
+     "size": 150,
+     "anim": "shake",
+     "delay": 1.6
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 15,
+     "y": 92,
+     "pose": "shrug",
+     "expr": "wow",
+     "size": 210
+    }
+   ],
+   "seed": "net16"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Oficinas, bancos, aerolíneas, hospitales… casi todo usa programas que hablan entre sí por internet. Muchísimo trabajo se quedaría parado.",
+   "text": "Trabajo *parado*",
+   "bg": "land:storm",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 30,
+     "y": 45,
+     "emoji": "🏢",
+     "size": 150,
+     "anim": "pop",
+     "delay": 0.4
+    },
+    {
+     "kind": "emoji",
+     "x": 55,
+     "y": 45,
+     "emoji": "✈️",
+     "size": 150,
+     "anim": "pop",
+     "delay": 1.2
+    },
+    {
+     "kind": "emoji",
+     "x": 78,
+     "y": 45,
+     "emoji": "🏥",
+     "size": 150,
+     "anim": "pop",
+     "delay": 2.0
+    }
+   ],
+   "seed": "net17"
+  },
+  {
+   "type": "lp",
+   "narration": "Y tú, por primera vez en años, hablando con tu familia en la cena. Sin móvil.",
+   "lp": {
+    "set": "kitchen",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       -0.8,
+       0
+      ],
+      "rot": 0.35,
+      "talk": true
+     },
+     {
+      "who": "novia",
+      "pos": [
+       0.8,
+       0
+      ],
+      "rot": -0.35,
+      "scared": 1.6
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "badge",
+      "text": "¿HOLA?",
+      "at": 2.4,
+      "y": 170
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.0,
+      6.6
+     ],
+     "to": [
+      0,
+      2.0,
+      5.8
+     ],
+     "look": [
+      0,
+      2.6,
+      0
+     ]
+    }
+   },
+   "seed": "net18"
+  },
+  {
+   "type": "title",
+   "narration": "Capítulo cuatro. Una semana sin internet.",
+   "kicker": "Capítulo 4",
+   "text": "Una *semana*",
+   "bg": "land:desert",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 80,
+     "emoji": "🗓️",
+     "size": 150,
+     "anim": "pulse"
+    }
+   ],
+   "seed": "net19"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Los supermercados piden la comida con sistemas informáticos. Sin ellos, reponer las estanterías sería mucho más lento. Podría faltar de todo.",
+   "text": "El *súper*",
+   "bg": "land:desert",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 40,
+     "y": 45,
+     "emoji": "🛒",
+     "size": 160,
+     "anim": "pop",
+     "delay": 0.4
+    },
+    {
+     "kind": "emoji",
+     "x": 70,
+     "y": 40,
+     "emoji": "📦",
+     "size": 150,
+     "anim": "shake",
+     "delay": 1.6
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 15,
+     "y": 92,
+     "pose": "scared",
+     "expr": "scared",
+     "size": 210
+    }
+   ],
+   "seed": "net20"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Volverían el papel, los mapas de carretera y las llamadas a los vecinos. Como hace treinta años, pero sin estar preparados.",
+   "text": "Volver al *papel*",
+   "bg": "land:forest",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 45,
+     "y": 42,
+     "emoji": "📄",
+     "size": 170,
+     "anim": "pop",
+     "delay": 0.4
+    },
+    {
+     "kind": "emoji",
+     "x": 70,
+     "y": 40,
+     "emoji": "🗺️",
+     "size": 140,
+     "anim": "pop",
+     "delay": 1.6
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 15,
+     "y": 92,
+     "pose": "think",
+     "expr": "calm",
+     "size": 210
+    }
+   ],
+   "seed": "net21"
+  },
+  {
+   "type": "title",
+   "narration": "Capítulo cinco. ¿Ha pasado algo así alguna vez?",
+   "kicker": "Capítulo 5",
+   "text": "¿Ya ha *pasado*?",
+   "bg": "space",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 80,
+     "emoji": "🤔",
+     "size": 150,
+     "anim": "pulse"
+    }
+   ],
+   "seed": "net22"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Algo parecido lo vivimos aquí. El veintiocho de abril de dos mil veinticinco, un apagón eléctrico dejó sin luz casi toda España y Portugal durante horas.",
+   "text": "España, *2025*",
+   "bg": "land:city",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 45,
+     "y": 42,
+     "emoji": "🔌",
+     "size": 180,
+     "anim": "shake"
+    },
+    {
+     "kind": "emoji",
+     "x": 75,
+     "y": 30,
+     "emoji": "🇪🇸",
+     "size": 130,
+     "anim": "pop",
+     "delay": 2.0
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 15,
+     "y": 92,
+     "pose": "scared",
+     "expr": "scared",
+     "size": 210
+    }
+   ],
+   "seed": "net23"
+  },
+  {
+   "type": "lp",
+   "narration": "Sin luz, internet y los pagos con tarjeta fallaron en muchos sitios. Y la gente tiró de efectivo y de radios a pilas.",
+   "lp": {
+    "set": "street",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true,
+      "brows": 0.6
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "badge",
+      "text": "28 ABRIL",
+      "at": 1.0,
+      "y": 170
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.0,
+      6.6
+     ],
+     "to": [
+      0,
+      2.0,
+      5.8
+     ],
+     "look": [
+      0,
+      2.6,
+      0
+     ]
+    }
+   },
+   "seed": "net24"
+  },
+  {
+   "type": "cartoon",
+   "narration": "En octubre de dos mil veintiuno, Facebook, Instagram y WhatsApp se cayeron en todo el mundo durante unas seis horas, por un error en su configuración.",
+   "text": "Seis horas sin *WhatsApp*",
+   "bg": "space",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 40,
+     "y": 42,
+     "emoji": "💬",
+     "size": 170,
+     "anim": "shake"
+    },
+    {
+     "kind": "emoji",
+     "x": 70,
+     "y": 40,
+     "emoji": "⏳",
+     "size": 140,
+     "anim": "pop",
+     "delay": 1.8
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 85,
+     "y": 95,
+     "pose": "facepalm",
+     "expr": "dizzy",
+     "size": 210,
+     "flip": true
+    }
+   ],
+   "seed": "net25"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Y en dos mil veintidós, la erupción de un volcán en Tonga cortó el cable submarino que conectaba la isla. Estuvieron unas cinco semanas casi sin internet.",
+   "text": "Una isla *aislada*",
+   "bg": "land:volcano",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 40,
+     "y": 45,
+     "emoji": "🌋",
+     "size": 170,
+     "anim": "pulse"
+    },
+    {
+     "kind": "emoji",
+     "x": 72,
+     "y": 45,
+     "emoji": "🏝️",
+     "size": 150,
+     "anim": "pop",
+     "delay": 1.8
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 15,
+     "y": 92,
+     "pose": "scared",
+     "expr": "wow",
+     "size": 210
+    }
+   ],
+   "seed": "net26"
+  },
+  {
+   "type": "title",
+   "narration": "Capítulo seis. ¿Puede pasar en todo el mundo?",
+   "kicker": "Capítulo 6",
+   "text": "¿Puede *pasar*?",
+   "bg": "space",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 80,
+     "emoji": "🌍",
+     "size": 150,
+     "anim": "spin"
+    }
+   ],
+   "seed": "net27"
+  },
+  {
+   "type": "lp",
+   "narration": "¿Se puede apagar internet en todo el mundo a la vez? Es muy difícil.",
+   "lp": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true,
+      "brows": -0.4
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "choice",
+      "a": "FÁCIL",
+      "b": "DIFÍCIL",
+      "at": 0,
+      "pick": "b",
+      "pickAt": 1.4,
+      "y": 150
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.0,
+      6.6
+     ],
+     "to": [
+      0,
+      2.0,
+      5.8
+     ],
+     "look": [
+      0,
+      2.6,
+      0
+     ]
+    }
+   },
+   "seed": "net28"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Internet se diseñó para tener muchos caminos. Si se corta uno, los datos buscan otro. Por eso lo normal son cortes en un país o en una empresa, no en todo el planeta.",
+   "text": "Muchos *caminos*",
+   "bg": "space",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 42,
+     "emoji": "🕸️",
+     "size": 200,
+     "anim": "spin"
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 18,
+     "y": 92,
+     "pose": "cheer",
+     "expr": "happy",
+     "size": 230
+    }
+   ],
+   "seed": "net29"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Resumen: en el primer minuto, adiós a los mensajes y a los vídeos. El primer día, problemas para pagar y para trabajar. En una semana, problemas para llenar el súper. Pero apagarlo todo a la vez es muy difícil.",
+   "text": "Resumen",
+   "bg": "land:city",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 42,
+     "emoji": "📵",
+     "size": 200,
+     "anim": "pulse"
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 20,
+     "y": 92,
+     "pose": "cheer",
+     "expr": "happy",
+     "size": 230
+    }
+   ],
+   "seed": "net30"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Y ahora dime en los comentarios: ¿cuánto aguantarías tú sin internet? Si te ha gustado, suscríbete: cada día te cuento qué pasaría si… Nos vemos en el siguiente.",
+   "text": "¿Y *tú*?",
+   "bg": "land:city",
+   "actors": [
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 50,
+     "y": 92,
+     "pose": "wave",
+     "expr": "happy",
+     "size": 280
+    },
+    {
+     "kind": "emoji",
+     "x": 80,
+     "y": 30,
+     "emoji": "📻",
+     "size": 140,
+     "anim": "pulse"
+    }
+   ],
+   "seed": "net31"
+  }
+ ]
+}
