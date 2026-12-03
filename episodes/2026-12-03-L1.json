@@ -87,7 +87,7 @@
   },
   {
    "type": "lp",
-   "narration": "Spoiler: no sería solo quedarte sin redes sociales. Sería bastante peor. Y mucho más loco.",
+   "narration": "Spoiler: no sería solo quedarte sin Instagram ni TikTok. Sería bastante peor. Y mucho más loco.",
    "lp": {
     "set": "room",
     "cast": [
@@ -269,7 +269,7 @@
   },
   {
    "type": "cartoon",
-   "narration": "Y ojo: internet no tiene un interruptor para apagarlo. No hay un sitio central. Es una red gigante, repartida por todo el mundo.",
+   "narration": "Y ojo: internet no tiene ningún interruptor. No hay un sitio central. Es una red gigante que cubre todo el planeta.",
    "text": "Sin *interruptor*",
    "bg": "space",
    "actors": [
@@ -733,7 +733,7 @@
   },
   {
    "type": "cartoon",
-   "narration": "Tocaría volver al papel, a los mapas de carretera y a llamar a los vecinos. Como hace treinta años, pero sin estar preparados.",
+   "narration": "Tocaría volver al papel, a los mapas de siempre y a llamar a los vecinos. Como hace treinta años, pero sin estar preparados.",
    "text": "Volver al *papel*",
    "bg": "land:forest",
    "actors": [
