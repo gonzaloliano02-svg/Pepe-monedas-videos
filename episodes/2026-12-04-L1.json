@@ -1,0 +1,989 @@
+{
+ "id": "2026-12-04-L1",
+ "format": "story",
+ "title": "¿Qué le pasa a tu CUERPO con el FRÍO extremo? (paso a paso)",
+ "tags": [
+  "que le pasa a tu cuerpo con el frio",
+  "hipotermia",
+  "frio extremo",
+  "cuerpo humano",
+  "agua helada",
+  "que pasaria si",
+  "ciencia",
+  "curiosidades",
+  "animacion"
+ ],
+ "description": "CHAPTERS",
+ "thumbnail": {
+  "text": "¿Y si te *CONGELAS*?",
+  "kicker": "Paso a paso",
+  "emoji": "🥶",
+  "env": "day",
+  "bg": "land:ice",
+  "fx": [],
+  "actors": [
+   {
+    "kind": "stick",
+    "x": 74,
+    "y": 92,
+    "pose": "scared",
+    "expr": "scared",
+    "name": "TÚ",
+    "color": "#FFD60A",
+    "size": 500,
+    "delay": -2
+   },
+   {
+    "kind": "emoji",
+    "x": 86,
+    "y": 24,
+    "emoji": "🥶",
+    "size": 220,
+    "delay": -2
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "cartoon",
+   "narration": "¿Qué le pasa a tu cuerpo con el frío extremo? Hoy lo vemos paso a paso: qué hace tu cuerpo en los primeros minutos, qué es la hipotermia, por qué el agua helada es tan peligrosa, qué mitos son mentira… y el récord de alguien que sobrevivió con el cuerpo a trece grados.",
+   "text": "Frío *extremo*",
+   "bg": "land:ice",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 42,
+     "emoji": "🥶",
+     "size": 230,
+     "anim": "shake"
+    },
+    {
+     "kind": "emoji",
+     "x": 78,
+     "y": 28,
+     "emoji": "❄️",
+     "size": 120,
+     "anim": "spin",
+     "delay": 2.4
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 18,
+     "y": 92,
+     "pose": "scared",
+     "expr": "scared",
+     "size": 250
+    }
+   ],
+   "camera": {
+    "zoom": [
+     1,
+     1.12
+    ]
+   },
+   "seed": "cold1"
+  },
+  {
+   "type": "lp",
+   "narration": "Spoiler: tu cuerpo tiene un plan de emergencia contra el frío. Pero tiene un límite. Y es más bajo de lo que crees.",
+   "lp": {
+    "set": "night",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true,
+      "scared": 2.6,
+      "brows": 0.8
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "stamp",
+      "text": "¡LÍMITE!",
+      "at": 2.6,
+      "y": 170
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.0,
+      6.6
+     ],
+     "to": [
+      0,
+      2.0,
+      5.8
+     ],
+     "look": [
+      0,
+      2.6,
+      0
+     ]
+    }
+   },
+   "seed": "cold2"
+  },
+  {
+   "type": "title",
+   "narration": "Capítulo uno. Tu termostato interior.",
+   "kicker": "Capítulo 1",
+   "text": "Tu *termostato*",
+   "bg": "land:ice",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 80,
+     "emoji": "🌡️",
+     "size": 150,
+     "anim": "pulse"
+    }
+   ],
+   "seed": "cold3"
+  },
+  {
+   "type": "stat",
+   "narration": "Tu cuerpo funciona a unos treinta y siete grados. Y se esfuerza muchísimo para no moverse de ahí, haga el tiempo que haga.",
+   "value": 37,
+   "suffix": "",
+   "label": "grados: tu temperatura normal",
+   "bg": "land:city",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 12,
+     "y": 85,
+     "emoji": "🌡️",
+     "size": 130,
+     "anim": "pulse"
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 88,
+     "y": 96,
+     "pose": "look",
+     "expr": "wow",
+     "size": 220,
+     "flip": true
+    }
+   ],
+   "decimals": 0,
+   "seed": "cold4"
+  },
+  {
+   "type": "cartoon",
+   "narration": "El encargado es una parte pequeña del cerebro, el hipotálamo. Funciona como el termostato de casa: si bajas de temperatura, enciende la calefacción.",
+   "text": "El *jefe*",
+   "bg": "chalk",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 45,
+     "y": 42,
+     "emoji": "🧠",
+     "size": 180,
+     "anim": "pulse"
+    },
+    {
+     "kind": "emoji",
+     "x": 75,
+     "y": 40,
+     "emoji": "🔥",
+     "size": 140,
+     "anim": "pop",
+     "delay": 1.8
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 15,
+     "y": 92,
+     "pose": "point",
+     "expr": "wow",
+     "size": 210
+    }
+   ],
+   "seed": "cold5"
+  },
+  {
+   "type": "title",
+   "narration": "Capítulo dos. Los primeros minutos de frío.",
+   "kicker": "Capítulo 2",
+   "text": "Los primeros *minutos*",
+   "bg": "land:ice",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 80,
+     "emoji": "⏱️",
+     "size": 150,
+     "anim": "pulse"
+    }
+   ],
+   "seed": "cold6"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Lo primero: se te pone la piel de gallina. Es un truco que nos queda de cuando teníamos más pelo, para hinchar el abrigo. Hoy sirve de poco.",
+   "text": "Piel de *gallina*",
+   "bg": "land:ice",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 45,
+     "y": 42,
+     "emoji": "🐔",
+     "size": 170,
+     "anim": "pop",
+     "delay": 0.4
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 80,
+     "y": 95,
+     "pose": "shrug",
+     "expr": "wow",
+     "size": 210,
+     "flip": true
+    }
+   ],
+   "seed": "cold7"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Después, tu cuerpo cierra el grifo de la sangre en las manos, los pies, la nariz y las orejas. Prefiere que se enfríen ellos antes que el corazón y el cerebro.",
+   "text": "Manos *blancas*",
+   "bg": "land:ice",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 35,
+     "y": 45,
+     "emoji": "✋",
+     "size": 150,
+     "anim": "shake",
+     "delay": 0.4
+    },
+    {
+     "kind": "emoji",
+     "x": 65,
+     "y": 45,
+     "emoji": "❤️",
+     "size": 150,
+     "anim": "pulse",
+     "delay": 1.6
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 85,
+     "y": 95,
+     "pose": "scared",
+     "expr": "scared",
+     "size": 210,
+     "flip": true
+    }
+   ],
+   "seed": "cold8"
+  },
+  {
+   "type": "lp",
+   "narration": "Y luego, los temblores. Tiritar es tu cuerpo quemando energía a toda prisa para fabricar calor.",
+   "lp": {
+    "set": "night",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "scared": 0.2,
+      "brows": 0.8
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "badge",
+      "text": "TIRITAR = CALOR",
+      "at": 1.6,
+      "y": 170
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.0,
+      6.6
+     ],
+     "to": [
+      0,
+      2.0,
+      5.8
+     ],
+     "look": [
+      0,
+      2.6,
+      0
+     ]
+    }
+   },
+   "seed": "cold9"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Además tienes un tipo de grasa especial, la grasa parda, que quema energía solo para dar calor. Los bebés tienen bastante; los adultos, un poco.",
+   "text": "Grasa *parda*",
+   "bg": "chalk",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 45,
+     "y": 42,
+     "emoji": "🔥",
+     "size": 170,
+     "anim": "pulse"
+    },
+    {
+     "kind": "emoji",
+     "x": 72,
+     "y": 35,
+     "emoji": "👶",
+     "size": 130,
+     "anim": "pop",
+     "delay": 1.8
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 15,
+     "y": 92,
+     "pose": "look",
+     "expr": "calm",
+     "size": 210
+    }
+   ],
+   "seed": "cold10"
+  },
+  {
+   "type": "title",
+   "narration": "Capítulo tres. La hipotermia.",
+   "kicker": "Capítulo 3",
+   "text": "La *hipotermia*",
+   "bg": "land:storm",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 80,
+     "emoji": "🥶",
+     "size": 150,
+     "anim": "shake"
+    }
+   ],
+   "seed": "cold11"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Si tu temperatura baja de treinta y cinco grados, ya es hipotermia. Primero tiritas muchísimo y te cuesta mover las manos.",
+   "text": "Por debajo de *35*",
+   "bg": "land:storm",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 40,
+     "y": 42,
+     "emoji": "🌡️",
+     "size": 170,
+     "anim": "shake"
+    },
+    {
+     "kind": "arrow",
+     "x": 55,
+     "y": 45,
+     "to": [
+      78,
+      45
+     ],
+     "text": "35 °C",
+     "color": "#FFD60A",
+     "delay": 1.4
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 85,
+     "y": 95,
+     "pose": "scared",
+     "expr": "scared",
+     "size": 210,
+     "flip": true
+    }
+   ],
+   "seed": "cold12"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Hacia los treinta y dos grados pasa algo muy peligroso: dejas de tiritar. Parece que mejoras, pero es al revés. Te vuelves torpe y piensas peor.",
+   "text": "Cuando deja de *tiritar*",
+   "bg": "land:storm",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 45,
+     "y": 42,
+     "emoji": "😵",
+     "size": 180,
+     "anim": "pulse"
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 15,
+     "y": 92,
+     "pose": "facepalm",
+     "expr": "dizzy",
+     "size": 220
+    }
+   ],
+   "seed": "cold13"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Y en algunos casos ocurre algo muy raro: la persona siente calor de repente y empieza a quitarse la ropa. Los médicos lo llaman desvestirse paradójico.",
+   "text": "Quitarse la *ropa*",
+   "bg": "land:ice",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 40,
+     "y": 42,
+     "emoji": "🧥",
+     "size": 160,
+     "anim": "shake",
+     "delay": 0.4
+    },
+    {
+     "kind": "emoji",
+     "x": 70,
+     "y": 40,
+     "emoji": "❓",
+     "size": 140,
+     "anim": "pop",
+     "delay": 1.8
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 85,
+     "y": 95,
+     "pose": "shrug",
+     "expr": "dizzy",
+     "size": 210,
+     "flip": true
+    }
+   ],
+   "seed": "cold14"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Por debajo de unos veintiocho grados, el corazón puede perder el ritmo. Ahí ya es una emergencia de vida o muerte.",
+   "text": "Peligro de *verdad*",
+   "bg": "land:volcano",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 42,
+     "emoji": "❤️",
+     "size": 190,
+     "anim": "shake"
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 15,
+     "y": 92,
+     "pose": "scared",
+     "expr": "scared",
+     "size": 220
+    }
+   ],
+   "seed": "cold15"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Y mientras, las partes más frías pueden congelarse de verdad: dedos, nariz, orejas. Se llama congelación, y puede dejar daños para siempre.",
+   "text": "Dedos *congelados*",
+   "bg": "land:ice",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 40,
+     "y": 45,
+     "emoji": "🦶",
+     "size": 150,
+     "anim": "shake",
+     "delay": 0.4
+    },
+    {
+     "kind": "emoji",
+     "x": 65,
+     "y": 45,
+     "emoji": "👃",
+     "size": 140,
+     "anim": "shake",
+     "delay": 1.4
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 85,
+     "y": 95,
+     "pose": "scared",
+     "expr": "scared",
+     "size": 210,
+     "flip": true
+    }
+   ],
+   "seed": "cold16"
+  },
+  {
+   "type": "title",
+   "narration": "Capítulo cuatro. El agua helada.",
+   "kicker": "Capítulo 4",
+   "text": "Agua *helada*",
+   "bg": "land:sea",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 80,
+     "emoji": "🌊",
+     "size": 150,
+     "anim": "pulse"
+    }
+   ],
+   "seed": "cold17"
+  },
+  {
+   "type": "cartoon",
+   "narration": "El agua te roba el calor muchísimo más rápido que el aire: unas veinticinco veces más. Por eso un lago helado es mucho más peligroso que un día de nieve.",
+   "text": "Veinticinco *veces*",
+   "bg": "land:sea",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 40,
+     "y": 45,
+     "emoji": "💧",
+     "size": 160,
+     "anim": "pulse"
+    },
+    {
+     "kind": "emoji",
+     "x": 70,
+     "y": 40,
+     "emoji": "🌬️",
+     "size": 140,
+     "anim": "pop",
+     "delay": 1.8
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 15,
+     "y": 92,
+     "pose": "scared",
+     "expr": "wow",
+     "size": 210
+    }
+   ],
+   "seed": "cold18"
+  },
+  {
+   "type": "lp",
+   "narration": "Si caes al agua helada, el primer minuto es el peor: el choque del frío te hace jadear sin control.",
+   "lp": {
+    "set": "beach",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "scared": 0.4,
+      "jump": 0.8,
+      "brows": 0.8
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "badge",
+      "text": "1 MINUTO",
+      "at": 0.3,
+      "y": 150
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.0,
+      6.6
+     ],
+     "to": [
+      0,
+      2.0,
+      5.8
+     ],
+     "look": [
+      0,
+      2.6,
+      0
+     ]
+    }
+   },
+   "seed": "cold19"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Los expertos lo resumen así: un minuto para calmar la respiración, unos diez minutos en los que puedes moverte bien para salir, y hasta una hora antes de perder el conocimiento.",
+   "text": "Uno, diez, *uno*",
+   "bg": "land:sea",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 30,
+     "y": 42,
+     "emoji": "1️⃣",
+     "size": 140,
+     "anim": "pop",
+     "delay": 0.4
+    },
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 42,
+     "emoji": "🔟",
+     "size": 140,
+     "anim": "pop",
+     "delay": 1.6
+    },
+    {
+     "kind": "emoji",
+     "x": 70,
+     "y": 42,
+     "emoji": "1️⃣",
+     "size": 140,
+     "anim": "pop",
+     "delay": 2.8
+    }
+   ],
+   "seed": "cold20"
+  },
+  {
+   "type": "title",
+   "narration": "Capítulo cinco. Los mitos del frío.",
+   "kicker": "Capítulo 5",
+   "text": "Mitos del *frío*",
+   "bg": "chalk",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 80,
+     "emoji": "🤔",
+     "size": 150,
+     "anim": "pulse"
+    }
+   ],
+   "seed": "cold21"
+  },
+  {
+   "type": "lp",
+   "narration": "Mito uno: un trago de alcohol te calienta. Falso. Sientes calor, pero tu cuerpo pierde calor más rápido.",
+   "lp": {
+    "set": "kitchen",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true,
+      "brows": -0.6
+     }
+    ],
+    "objects": [
+     {
+      "kind": "bottle",
+      "from": [
+       0.9,
+       1.05,
+       0.9
+      ],
+      "scale": 0.5,
+      "appear": 0.4
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "stamp",
+      "text": "FALSO",
+      "at": 2.4,
+      "y": 170
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.0,
+      6.6
+     ],
+     "to": [
+      0,
+      2.0,
+      5.8
+     ],
+     "look": [
+      0,
+      2.6,
+      0
+     ]
+    }
+   },
+   "seed": "cold22"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Mito dos: casi todo el calor se escapa por la cabeza. Tampoco. Pierdes más o menos lo que corresponde a su tamaño. Eso sí: el gorro ayuda, como cualquier ropa.",
+   "text": "La *cabeza*",
+   "bg": "chalk",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 45,
+     "y": 42,
+     "emoji": "🧢",
+     "size": 170,
+     "anim": "pop",
+     "delay": 0.4
+    },
+    {
+     "kind": "emoji",
+     "x": 72,
+     "y": 40,
+     "emoji": "❌",
+     "size": 130,
+     "anim": "pop",
+     "delay": 1.8
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 15,
+     "y": 92,
+     "pose": "point",
+     "expr": "calm",
+     "size": 210
+    }
+   ],
+   "seed": "cold23"
+  },
+  {
+   "type": "title",
+   "narration": "Capítulo seis. El récord.",
+   "kicker": "Capítulo 6",
+   "text": "El *récord*",
+   "bg": "land:ice",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 80,
+     "emoji": "🏆",
+     "size": 150,
+     "anim": "pulse"
+    }
+   ],
+   "seed": "cold24"
+  },
+  {
+   "type": "cartoon",
+   "narration": "En mil novecientos noventa y nueve, una médica noruega, Anna Bågenholm, cayó esquiando a un arroyo helado y se quedó atrapada bajo el hielo durante más de una hora.",
+   "text": "Noruega, *1999*",
+   "bg": "land:ice",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 45,
+     "y": 42,
+     "emoji": "⛷️",
+     "size": 170,
+     "anim": "pop",
+     "delay": 0.4
+    },
+    {
+     "kind": "emoji",
+     "x": 72,
+     "y": 40,
+     "emoji": "🧊",
+     "size": 150,
+     "anim": "shake",
+     "delay": 1.8
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 15,
+     "y": 92,
+     "pose": "scared",
+     "expr": "scared",
+     "size": 210
+    }
+   ],
+   "seed": "cold25"
+  },
+  {
+   "type": "stat",
+   "narration": "Cuando llegó al hospital, su cuerpo estaba a trece coma siete grados. Su corazón se había parado. Y aun así, la reanimaron durante horas… y sobrevivió.",
+   "value": 13.7,
+   "suffix": "",
+   "label": "grados: su temperatura corporal",
+   "bg": "land:city",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 12,
+     "y": 85,
+     "emoji": "❤️",
+     "size": 130,
+     "anim": "pulse"
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 88,
+     "y": 96,
+     "pose": "cheer",
+     "expr": "wow",
+     "size": 220,
+     "flip": true
+    }
+   ],
+   "decimals": 1,
+   "seed": "cold26"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Por eso los médicos tienen una frase: nadie está muerto hasta que está caliente y muerto. El frío extremo, a veces, también protege el cerebro.",
+   "text": "Caliente y *muerto*",
+   "bg": "chalk",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 42,
+     "emoji": "🏥",
+     "size": 190,
+     "anim": "pulse"
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 15,
+     "y": 92,
+     "pose": "look",
+     "expr": "calm",
+     "size": 220
+    }
+   ],
+   "seed": "cold27"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Resumen: con frío, tu cuerpo cierra el grifo de la sangre y tirita. Por debajo de treinta y cinco grados llega la hipotermia. En el agua helada, todo va veinticinco veces más rápido. Y el alcohol no te calienta.",
+   "text": "Resumen",
+   "bg": "land:ice",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 42,
+     "emoji": "🥶",
+     "size": 200,
+     "anim": "pulse"
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 20,
+     "y": 92,
+     "pose": "cheer",
+     "expr": "happy",
+     "size": 230
+    }
+   ],
+   "seed": "cold28"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Y ahora dime en los comentarios: ¿cuál es el frío más bestia que has pasado? Si te ha gustado, suscríbete: cada día te cuento qué pasaría si… Nos vemos en el siguiente.",
+   "text": "¿Y *tú*?",
+   "bg": "land:ice",
+   "actors": [
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 50,
+     "y": 92,
+     "pose": "wave",
+     "expr": "happy",
+     "size": 280
+    },
+    {
+     "kind": "emoji",
+     "x": 80,
+     "y": 30,
+     "emoji": "❄️",
+     "size": 140,
+     "anim": "spin"
+    }
+   ],
+   "seed": "cold29"
+  }
+ ]
+}

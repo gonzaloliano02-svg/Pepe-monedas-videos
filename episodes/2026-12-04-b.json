@@ -1,0 +1,413 @@
+{
+ "format": "story",
+ "vertical": true,
+ "tempo": 1.15,
+ "scenePad": 0.15,
+ "id": "2026-12-04-b",
+ "title": "Si saltas de un TRAMPOLÍN de 10 METROS… ¿a qué VELOCIDAD llegas al agua? 🏊",
+ "description": "Si saltas de un trampolín de 10 metros… ¿a qué velocidad llegas al agua? 🏊\n\nDesde 10 metros (la altura de la plataforma olímpica) caes durante algo menos de un segundo y medio y llegas al agua a unos 50 km/h. A esa velocidad, el agua no es blanda: los saltadores entran con las manos por delante para «abrir» el agua. Un planchazo de barriga desde ahí duele de verdad y puede hacer daño.\n\nVídeo creado con ayuda de IA.",
+ "tags": [
+  "trampolin",
+  "salto",
+  "piscina",
+  "curiosidades",
+  "ciencia",
+  "shorts"
+ ],
+ "scenes": [
+  {
+   "type": "lp",
+   "narration": "Si saltas de un trampolín de diez metros, ¿a qué velocidad llegas al agua?",
+   "lp": {
+    "set": "beach",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "scared": 1.0,
+      "brows": 0.8
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "counter",
+      "text": "10 METROS",
+      "at": 0.2
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.2
+     ],
+     "to": [
+      0,
+      1.7,
+      5.4
+     ],
+     "look": [
+      0,
+      2.0,
+      0
+     ]
+    }
+   },
+   "hook": "Saltar desde *10 METROS* 🏊",
+   "hookDur": 1.6
+  },
+  {
+   "type": "lp",
+   "narration": "Diez metros es como un edificio de tres pisos. Y es la plataforma de los saltos olímpicos.",
+   "lp": {
+    "set": "street",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "badge",
+      "text": "3 PISOS",
+      "at": 1.6,
+      "y": 300
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.2
+     ],
+     "to": [
+      0,
+      1.7,
+      5.4
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Saltas… y en algo menos de un segundo y medio, ya estás abajo.",
+   "lp": {
+    "set": "beach",
+    "cast": [],
+    "objects": [
+     {
+      "kind": "ball",
+      "from": [
+       0,
+       6.0,
+       0
+      ],
+      "to": [
+       0,
+       0.3,
+       0
+      ],
+      "move": [
+       0.4,
+       1.8
+      ],
+      "scale": 1.0,
+      "color": "#2f6fd6"
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "counter",
+      "text": "1,4 s",
+      "at": 0.3
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      5.5,
+      8.0
+     ],
+     "to": [
+      0,
+      4.5,
+      7.5
+     ],
+     "look": [
+      0,
+      3.0,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "¿A qué velocidad? Atento.",
+   "lp": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true,
+      "brows": 0.6
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "choice",
+      "a": "20",
+      "b": "50",
+      "at": 0.3
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.0
+     ],
+     "to": [
+      0,
+      1.7,
+      5.2
+     ],
+     "look": [
+      0,
+      1.8,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "A unos cincuenta kilómetros por hora. Como un coche por la ciudad.",
+   "lp": {
+    "set": "street",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "scared": 1.2,
+      "brows": 0.8
+     }
+    ],
+    "objects": [
+     {
+      "kind": "car",
+      "from": [
+       -4,
+       0,
+       1.4
+      ],
+      "to": [
+       5,
+       0,
+       1.4
+      ],
+      "move": [
+       0.6,
+       2.6
+      ],
+      "scale": 0.9
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "gauge",
+      "from": 0,
+      "to": 50,
+      "unit": "km/h",
+      "at": 0.3,
+      "end": 2.6,
+      "y": 230
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.4
+     ],
+     "to": [
+      0,
+      1.7,
+      5.6
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Y a esa velocidad, el agua no es blanda. Si caes de barriga… plaf.",
+   "lp": {
+    "set": "beach",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "scared": 1.8,
+      "jump": 1.4
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "stamp",
+      "text": "¡PLAF!",
+      "at": 2.0
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.0
+     ],
+     "to": [
+      0,
+      1.7,
+      5.2
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Por eso los saltadores entran con las manos por delante: así abren el agua.",
+   "lp": {
+    "set": "beach",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true,
+      "wave": [
+       0.6,
+       2.6
+      ]
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "badge",
+      "text": "MANOS PRIMERO",
+      "at": 1.6,
+      "y": 300
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.2
+     ],
+     "to": [
+      0,
+      1.7,
+      5.4
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "¿Tú te atreverías a saltar desde diez metros?",
+   "lp": {
+    "set": "beach",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       -0.8,
+       0
+      ],
+      "rot": 0.3,
+      "talk": true
+     },
+     {
+      "who": "novia",
+      "pos": [
+       0.8,
+       0
+      ],
+      "rot": -0.3,
+      "scared": 1.6
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "choice",
+      "a": "SÍ",
+      "b": "NI LOCO",
+      "at": 1.2
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.2
+     ],
+     "to": [
+      0,
+      1.7,
+      5.4
+     ],
+     "look": [
+      0,
+      1.8,
+      0
+     ]
+    }
+   }
+  }
+ ]
+}
