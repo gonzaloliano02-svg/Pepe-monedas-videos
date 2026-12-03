@@ -46,7 +46,7 @@
  "scenes": [
   {
    "type": "cartoon",
-   "narration": "¿Qué le pasa a tu cuerpo con el frío extremo? Hoy lo vemos paso a paso: qué hace tu cuerpo en los primeros minutos, qué es la hipotermia, por qué el agua helada es tan peligrosa, qué mitos son mentira… y el récord de alguien que sobrevivió con el cuerpo a trece grados.",
+   "narration": "¿Qué le pasa a tu cuerpo con el frío extremo? Hoy lo vemos paso a paso: qué hace tu cuerpo en los primeros minutos, qué es la hipotermia, por qué el agua helada es tan peligrosa, qué mitos son mentira… y una historia real que parece imposible.",
    "text": "Frío *extremo*",
    "bg": "land:ice",
    "actors": [
@@ -266,7 +266,7 @@
   },
   {
    "type": "cartoon",
-   "narration": "Después, tu cuerpo cierra el grifo de la sangre en las manos, los pies, la nariz y las orejas. Prefiere que se enfríen ellos antes que el corazón y el cerebro.",
+   "narration": "Después, tu cuerpo manda menos sangre a las manos, los pies, la nariz y las orejas. Prefiere que se enfríen ellos antes que el corazón y el cerebro.",
    "text": "Manos *blancas*",
    "bg": "land:ice",
    "actors": [
@@ -304,7 +304,7 @@
   },
   {
    "type": "lp",
-   "narration": "Y luego, los temblores. Tiritar es tu cuerpo quemando energía a toda prisa para fabricar calor.",
+   "narration": "Y luego, los temblores. Tiritar es tu cuerpo gastando energía a toda velocidad para fabricar calor.",
    "lp": {
     "set": "night",
     "cast": [
@@ -349,7 +349,7 @@
   },
   {
    "type": "cartoon",
-   "narration": "Además tienes un tipo de grasa especial, la grasa parda, que quema energía solo para dar calor. Los bebés tienen bastante; los adultos, un poco.",
+   "narration": "Además tienes un tipo de grasa especial, la grasa parda, que sirve solo para dar calor. Los bebés tienen bastante; los adultos, un poco.",
    "text": "Grasa *parda*",
    "bg": "chalk",
    "actors": [
@@ -508,7 +508,7 @@
   },
   {
    "type": "cartoon",
-   "narration": "Por debajo de unos veintiocho grados, el corazón puede perder el ritmo. Ahí ya es una emergencia de vida o muerte.",
+   "narration": "Por debajo de unos veintiocho grados, el corazón puede perder el ritmo. Eso ya es una emergencia de vida o muerte.",
    "text": "Peligro de *verdad*",
    "bg": "land:volcano",
    "actors": [
@@ -838,7 +838,7 @@
   },
   {
    "type": "cartoon",
-   "narration": "En mil novecientos noventa y nueve, una médica noruega, Anna Bågenholm, cayó esquiando a un arroyo helado y se quedó atrapada bajo el hielo durante más de una hora.",
+   "narration": "En mil novecientos noventa y nueve, una médica noruega, Anna Bågenholm, tuvo un accidente esquiando, cayó a un arroyo helado y se quedó atrapada bajo el hielo durante más de una hora.",
    "text": "Noruega, *1999*",
    "bg": "land:ice",
    "actors": [
@@ -933,7 +933,7 @@
   },
   {
    "type": "cartoon",
-   "narration": "Resumen: con frío, tu cuerpo cierra el grifo de la sangre y tirita. Por debajo de treinta y cinco grados llega la hipotermia. En el agua helada, todo va veinticinco veces más rápido. Y el alcohol no te calienta.",
+   "narration": "Resumen: con frío, tu cuerpo manda menos sangre a las manos y tirita. Por debajo de treinta y cinco grados llega la hipotermia. En el agua helada, todo va veinticinco veces más rápido. Y el alcohol no te calienta.",
    "text": "Resumen",
    "bg": "land:ice",
    "actors": [

@@ -17,7 +17,7 @@
  "scenes": [
   {
    "type": "lp",
-   "narration": "Si saltas de un trampolín de diez metros, ¿a qué velocidad llegas al agua?",
+   "narration": "Si te tiras de un trampolín de diez metros, ¿a qué velocidad llegas al agua?",
    "lp": {
     "set": "beach",
     "cast": [
@@ -311,7 +311,7 @@
   },
   {
    "type": "lp",
-   "narration": "Por eso los saltadores entran con las manos por delante: así abren el agua.",
+   "narration": "Por eso, en los saltos olímpicos, se entra con las manos por delante: así se abre el agua.",
    "lp": {
     "set": "beach",
     "cast": [

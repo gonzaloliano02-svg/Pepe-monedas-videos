@@ -17,7 +17,7 @@
  "scenes": [
   {
    "type": "lp",
-   "narration": "Pongo la calefacción a veintiún grados. Perfecto.",
+   "narration": "Pongo la calefacción a veintiún grados. Ni frío ni calor.",
    "lp": {
     "set": "room",
     "cast": [
@@ -248,7 +248,7 @@
   },
   {
    "type": "lp",
-   "narration": "Y ojo, dato real: muchas oficinas ponen la temperatura con una fórmula de los años sesenta, pensada para un hombre de cuarenta años.",
+   "narration": "Y ojo, esto es verdad: muchas oficinas ponen la temperatura con una fórmula de los años sesenta, pensada para un hombre de cuarenta años.",
    "lp": {
     "set": "office",
     "cast": [
