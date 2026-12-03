@@ -150,7 +150,7 @@
   },
   {
    "type": "lp",
-   "narration": "La gravedad de la Luna es más o menos la sexta parte de la de aquí.",
+   "narration": "Allí arriba, la gravedad es más o menos la sexta parte que aquí.",
    "lp": {
     "set": "space",
     "cast": [
