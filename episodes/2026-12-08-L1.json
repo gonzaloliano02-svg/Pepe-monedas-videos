@@ -1,0 +1,847 @@
+{
+ "id": "2026-12-08-L1",
+ "format": "story",
+ "title": "¿Qué pasaría si los HUMANOS desapareciéramos? (paso a paso)",
+ "tags": [
+  "que pasaria si los humanos desaparecieran",
+  "mundo sin humanos",
+  "planeta sin humanos",
+  "que pasaria si",
+  "ciencia",
+  "curiosidades",
+  "animacion"
+ ],
+ "description": "CHAPTERS",
+ "thumbnail": {
+  "text": "Un mundo sin *HUMANOS*",
+  "kicker": "Paso a paso",
+  "emoji": "🌱",
+  "env": "day",
+  "bg": "land:city",
+  "fx": [],
+  "actors": [
+   {
+    "kind": "stick",
+    "x": 74,
+    "y": 92,
+    "pose": "scared",
+    "expr": "scared",
+    "name": "TÚ",
+    "color": "#FFD60A",
+    "size": 500,
+    "delay": -2
+   },
+   {
+    "kind": "emoji",
+    "x": 86,
+    "y": 24,
+    "emoji": "🌱",
+    "size": 220,
+    "delay": -2
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "cartoon",
+   "narration": "¿Qué pasaría si todos los humanos desapareciéramos de golpe? Hoy lo vemos paso a paso: qué pasaría en las primeras horas, qué harían los animales, cuánto aguantarían nuestras ciudades… y qué quedaría de nosotros dentro de miles de años.",
+   "text": "Sin *humanos*",
+   "bg": "land:city",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 42,
+     "emoji": "🌍",
+     "size": 230,
+     "anim": "spin"
+    },
+    {
+     "kind": "emoji",
+     "x": 78,
+     "y": 28,
+     "emoji": "👻",
+     "size": 120,
+     "anim": "pop",
+     "delay": 2.4
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 18,
+     "y": 92,
+     "pose": "scared",
+     "expr": "wow",
+     "size": 250
+    }
+   ],
+   "camera": {
+    "zoom": [
+     1,
+     1.12
+    ]
+   },
+   "seed": "nohum1"
+  },
+  {
+   "type": "lp",
+   "narration": "Spoiler: el planeta seguiría adelante sin nosotros. Y más rápido de lo que crees.",
+   "lp": {
+    "set": "street",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true,
+      "scared": 2.4,
+      "brows": 0.8
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "stamp",
+      "text": "¡ADIÓS!",
+      "at": 2.4
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.0,
+      6.6
+     ],
+     "to": [
+      0,
+      2.0,
+      5.8
+     ],
+     "look": [
+      0,
+      2.6,
+      0
+     ]
+    }
+   },
+   "seed": "nohum2"
+  },
+  {
+   "type": "title",
+   "narration": "Capítulo uno. Las primeras horas.",
+   "kicker": "Capítulo 1",
+   "text": "Las primeras *horas*",
+   "bg": "land:city",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 80,
+     "emoji": "💡",
+     "size": 150,
+     "anim": "pulse"
+    }
+   ],
+   "seed": "nohum3"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Las centrales eléctricas necesitan a personas que las vigilen. Sin nadie, los sistemas de seguridad las irían parando, y en uno o dos días casi todas las luces del mundo se apagarían.",
+   "text": "Se apaga la *luz*",
+   "bg": "land:storm",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 40,
+     "y": 42,
+     "emoji": "💡",
+     "size": 170,
+     "anim": "shake"
+    },
+    {
+     "kind": "emoji",
+     "x": 70,
+     "y": 40,
+     "emoji": "🔌",
+     "size": 140,
+     "anim": "pop",
+     "delay": 1.8
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 85,
+     "y": 95,
+     "pose": "scared",
+     "expr": "scared",
+     "size": 210,
+     "flip": true
+    }
+   ],
+   "seed": "nohum4"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Por primera vez en más de cien años, la Tierra de noche se vería casi negra desde el espacio.",
+   "text": "Ciudades a *oscuras*",
+   "bg": "space",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 42,
+     "emoji": "🌍",
+     "size": 200,
+     "anim": "pulse"
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 15,
+     "y": 92,
+     "pose": "look",
+     "expr": "wow",
+     "size": 220
+    }
+   ],
+   "seed": "nohum5"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Y bajo tierra, otro problema: los metros. En Nueva York se bombea el agua de los túneles cada día. Sin bombas, según el escritor Alan Weisman, se inundarían en unos dos días.",
+   "text": "El metro *inundado*",
+   "bg": "land:sea",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 40,
+     "y": 45,
+     "emoji": "🚇",
+     "size": 160,
+     "anim": "pop",
+     "delay": 0.4
+    },
+    {
+     "kind": "emoji",
+     "x": 70,
+     "y": 45,
+     "emoji": "🌊",
+     "size": 160,
+     "anim": "pulse",
+     "delay": 1.6
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 15,
+     "y": 92,
+     "pose": "scared",
+     "expr": "wow",
+     "size": 210
+    }
+   ],
+   "seed": "nohum6"
+  },
+  {
+   "type": "title",
+   "narration": "Capítulo dos. Los animales.",
+   "kicker": "Capítulo 2",
+   "text": "Los *animales*",
+   "bg": "land:forest",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 80,
+     "emoji": "🐾",
+     "size": 150,
+     "anim": "pulse"
+    }
+   ],
+   "seed": "nohum7"
+  },
+  {
+   "type": "lp",
+   "narration": "Las mascotas lo tendrían difícil. Muchos perros dependen de nosotros para comer.",
+   "lp": {
+    "set": "street",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true,
+      "brows": 0.6,
+      "color": "#999999"
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "badge",
+      "text": "SIN DUEÑO",
+      "at": 1.6,
+      "y": 170
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.0,
+      6.6
+     ],
+     "to": [
+      0,
+      2.0,
+      5.8
+     ],
+     "look": [
+      0,
+      2.6,
+      0
+     ]
+    }
+   },
+   "seed": "nohum8"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Los gatos lo llevarían mejor: siguen siendo muy buenos cazadores.",
+   "text": "Los *gatos*",
+   "bg": "land:city",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 45,
+     "y": 42,
+     "emoji": "🐈",
+     "size": 180,
+     "anim": "pop",
+     "delay": 0.4
+    },
+    {
+     "kind": "emoji",
+     "x": 72,
+     "y": 45,
+     "emoji": "🐁",
+     "size": 120,
+     "anim": "shake",
+     "delay": 1.6
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 15,
+     "y": 92,
+     "pose": "point",
+     "expr": "wow",
+     "size": 210
+    }
+   ],
+   "seed": "nohum9"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Las vacas y las ovejas de granja, que llevan miles de años criándose para nosotros, lo pasarían muy mal frente a lobos y otros depredadores.",
+   "text": "Vacas y *ovejas*",
+   "bg": "land:forest",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 35,
+     "y": 45,
+     "emoji": "🐄",
+     "size": 150,
+     "anim": "pop",
+     "delay": 0.4
+    },
+    {
+     "kind": "emoji",
+     "x": 65,
+     "y": 45,
+     "emoji": "🐺",
+     "size": 150,
+     "anim": "shake",
+     "delay": 1.6
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 85,
+     "y": 95,
+     "pose": "scared",
+     "expr": "scared",
+     "size": 210,
+     "flip": true
+    }
+   ],
+   "seed": "nohum10"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Y la naturaleza ya nos ha enseñado cómo sería. En la zona de Chernóbil, sin gente desde mil novecientos ochenta y seis, hoy viven lobos, ciervos y caballos salvajes.",
+   "text": "El ejemplo de *Chernóbil*",
+   "bg": "land:forest",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 35,
+     "y": 42,
+     "emoji": "🐺",
+     "size": 150,
+     "anim": "pop",
+     "delay": 0.4
+    },
+    {
+     "kind": "emoji",
+     "x": 55,
+     "y": 42,
+     "emoji": "🦌",
+     "size": 150,
+     "anim": "pop",
+     "delay": 1.2
+    },
+    {
+     "kind": "emoji",
+     "x": 75,
+     "y": 42,
+     "emoji": "🐎",
+     "size": 150,
+     "anim": "pop",
+     "delay": 2.0
+    }
+   ],
+   "seed": "nohum11"
+  },
+  {
+   "type": "title",
+   "narration": "Capítulo tres. Las ciudades.",
+   "kicker": "Capítulo 3",
+   "text": "Las *ciudades*",
+   "bg": "land:city",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 80,
+     "emoji": "🏙️",
+     "size": 150,
+     "anim": "pulse"
+    }
+   ],
+   "seed": "nohum12"
+  },
+  {
+   "type": "cartoon",
+   "narration": "En las calles, las plantas empezarían a crecer por cada grieta del asfalto. El agua se mete, se congela en invierno, rompe un poco más… y cada año hay más verde.",
+   "text": "Grietas *verdes*",
+   "bg": "land:city",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 40,
+     "y": 45,
+     "emoji": "🌱",
+     "size": 160,
+     "anim": "pop",
+     "delay": 0.4
+    },
+    {
+     "kind": "emoji",
+     "x": 68,
+     "y": 40,
+     "emoji": "❄️",
+     "size": 140,
+     "anim": "spin",
+     "delay": 1.6
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 85,
+     "y": 95,
+     "pose": "look",
+     "expr": "wow",
+     "size": 210,
+     "flip": true
+    }
+   ],
+   "seed": "nohum13"
+  },
+  {
+   "type": "lp",
+   "narration": "Las casas de madera caerían en unas décadas: el agua y los bichos se las comerían poco a poco.",
+   "lp": {
+    "set": "street",
+    "cast": [],
+    "objects": [
+     {
+      "kind": "house",
+      "from": [
+       0,
+       0,
+       -3
+      ],
+      "scale": 1.0
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "badge",
+      "text": "DÉCADAS",
+      "at": 1.6,
+      "y": 170
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.2,
+      8.0
+     ],
+     "to": [
+      0,
+      2.0,
+      6.8
+     ],
+     "look": [
+      0,
+      1.6,
+      -2
+     ]
+    }
+   },
+   "seed": "nohum14"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Los rascacielos de acero y hormigón aguantarían más, pero sin mantenimiento el óxido y el agua los irían debilitando. En unos siglos, muchos acabarían cayendo.",
+   "text": "Rascacielos *oxidados*",
+   "bg": "land:city",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 45,
+     "y": 40,
+     "emoji": "🏢",
+     "size": 180,
+     "anim": "shake"
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 15,
+     "y": 92,
+     "pose": "scared",
+     "expr": "wow",
+     "size": 210
+    }
+   ],
+   "seed": "nohum15"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Y sin bomberos, un rayo o un cortocircuito podrían quemar barrios enteros sin que nadie lo apagara.",
+   "text": "Incendios",
+   "bg": "land:volcano",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 42,
+     "emoji": "🔥",
+     "size": 190,
+     "anim": "pulse"
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 15,
+     "y": 92,
+     "pose": "scared",
+     "expr": "scared",
+     "size": 220
+    }
+   ],
+   "seed": "nohum16"
+  },
+  {
+   "type": "title",
+   "narration": "Capítulo cuatro. Mil años después.",
+   "kicker": "Capítulo 4",
+   "text": "Mil años *después*",
+   "bg": "land:forest",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 80,
+     "emoji": "⏳",
+     "size": 150,
+     "anim": "pulse"
+    }
+   ],
+   "seed": "nohum17"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Dentro de mil años, muchas ciudades serían bosques con montañas de escombros dentro. Los ríos volverían a sus cauces y los animales ocuparían todo.",
+   "text": "Bosques en la *ciudad*",
+   "bg": "land:forest",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 40,
+     "y": 45,
+     "emoji": "🌳",
+     "size": 170,
+     "anim": "pop",
+     "delay": 0.4
+    },
+    {
+     "kind": "emoji",
+     "x": 70,
+     "y": 40,
+     "emoji": "🦊",
+     "size": 140,
+     "anim": "pop",
+     "delay": 1.6
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 15,
+     "y": 92,
+     "pose": "look",
+     "expr": "calm",
+     "size": 210
+    }
+   ],
+   "seed": "nohum18"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Pero algunas cosas nuestras seguirían ahí. Muchos plásticos tardan cientos de años en degradarse. Seguirían en el mar y en la tierra mucho tiempo después de nosotros.",
+   "text": "El *plástico*",
+   "bg": "land:sea",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 45,
+     "y": 42,
+     "emoji": "🧴",
+     "size": 170,
+     "anim": "pop",
+     "delay": 0.4
+    },
+    {
+     "kind": "emoji",
+     "x": 70,
+     "y": 40,
+     "emoji": "🐢",
+     "size": 140,
+     "anim": "pop",
+     "delay": 1.6
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 15,
+     "y": 92,
+     "pose": "facepalm",
+     "expr": "sad",
+     "size": 210
+    }
+   ],
+   "seed": "nohum19"
+  },
+  {
+   "type": "title",
+   "narration": "Capítulo cinco. Lo que quedaría de nosotros.",
+   "kicker": "Capítulo 5",
+   "text": "Lo que *quedaría*",
+   "bg": "land:desert",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 80,
+     "emoji": "🏛️",
+     "size": 150,
+     "anim": "pulse"
+    }
+   ],
+   "seed": "nohum20"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Las grandes obras de piedra aguantarían muchísimo. Las pirámides de Egipto ya tienen unos cuatro mil quinientos años, y les quedaría cuerda para rato.",
+   "text": "Las *pirámides*",
+   "bg": "land:desert",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 42,
+     "emoji": "🏜️",
+     "size": 180,
+     "anim": "pop",
+     "delay": 0.4
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 15,
+     "y": 92,
+     "pose": "point",
+     "expr": "wow",
+     "size": 210
+    }
+   ],
+   "seed": "nohum21"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Y fuera de la Tierra, quedarían cosas casi intactas. En la Luna no hay viento ni lluvia: las huellas de los astronautas podrían durar muchísimo tiempo.",
+   "text": "Huellas en la *Luna*",
+   "bg": "space",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 45,
+     "y": 42,
+     "emoji": "🌕",
+     "size": 180,
+     "anim": "pulse"
+    },
+    {
+     "kind": "emoji",
+     "x": 72,
+     "y": 35,
+     "emoji": "👣",
+     "size": 140,
+     "anim": "pop",
+     "delay": 1.6
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 15,
+     "y": 92,
+     "pose": "look",
+     "expr": "wow",
+     "size": 210
+    }
+   ],
+   "seed": "nohum22"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Y las sondas Voyager, lanzadas en mil novecientos setenta y siete, seguirían viajando por el espacio con un disco de oro con sonidos e imágenes de la Tierra.",
+   "text": "Mensajes al *espacio*",
+   "bg": "space",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 42,
+     "emoji": "🛰️",
+     "size": 180,
+     "anim": "pop",
+     "delay": 0.4
+    },
+    {
+     "kind": "emoji",
+     "x": 75,
+     "y": 35,
+     "emoji": "💿",
+     "size": 140,
+     "anim": "spin",
+     "delay": 1.6
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 15,
+     "y": 92,
+     "pose": "cheer",
+     "expr": "wow",
+     "size": 210
+    }
+   ],
+   "seed": "nohum23"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Resumen: en uno o dos días se apagarían las luces. En unos años, la naturaleza recuperaría las calles. En siglos caerían los edificios. Y lo último en desaparecer serían la piedra, el plástico… y nuestras huellas en la Luna.",
+   "text": "Resumen",
+   "bg": "land:forest",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 42,
+     "emoji": "🌍",
+     "size": 200,
+     "anim": "spin"
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 20,
+     "y": 92,
+     "pose": "cheer",
+     "expr": "happy",
+     "size": 230
+    }
+   ],
+   "seed": "nohum24"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Y ahora dime en los comentarios: ¿qué crees que duraría más de nosotros? Si te ha gustado, suscríbete: cada día te cuento qué pasaría si… Nos vemos en el siguiente.",
+   "text": "¿Y *tú*?",
+   "bg": "land:city",
+   "actors": [
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 50,
+     "y": 92,
+     "pose": "wave",
+     "expr": "happy",
+     "size": 280
+    },
+    {
+     "kind": "emoji",
+     "x": 80,
+     "y": 30,
+     "emoji": "🌱",
+     "size": 140,
+     "anim": "pulse"
+    }
+   ],
+   "seed": "nohum25"
+  }
+ ]
+}
