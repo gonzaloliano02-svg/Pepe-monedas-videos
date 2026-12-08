@@ -526,7 +526,7 @@
   },
   {
    "type": "cartoon",
-   "narration": "Los rascacielos de acero y hormigón aguantarían más, pero sin mantenimiento el óxido y el agua los irían debilitando. En unos siglos, muchos acabarían cayendo.",
+   "narration": "Los edificios altos de acero y hormigón aguantarían más, pero sin mantenimiento el óxido y el agua los irían debilitando. En unos siglos, muchos acabarían cayendo.",
    "text": "Rascacielos *oxidados*",
    "bg": "land:city",
    "actors": [
@@ -553,7 +553,7 @@
   },
   {
    "type": "cartoon",
-   "narration": "Y sin bomberos, un rayo o un cortocircuito podrían quemar barrios enteros sin que nadie lo apagara.",
+   "narration": "Y sin bomberos, un rayo o un cortocircuito podrían quemar calles enteras sin que nadie lo apagara.",
    "text": "Incendios",
    "bg": "land:volcano",
    "actors": [
@@ -598,7 +598,7 @@
   },
   {
    "type": "cartoon",
-   "narration": "Dentro de mil años, muchas ciudades serían bosques con montañas de escombros dentro. Los ríos volverían a sus cauces y los animales ocuparían todo.",
+   "narration": "Dentro de mil años, muchas ciudades serían bosques llenos de escombros. Los ríos volverían a su sitio y los animales ocuparían todo.",
    "text": "Bosques en la *ciudad*",
    "bg": "land:forest",
    "actors": [
@@ -690,7 +690,7 @@
   },
   {
    "type": "cartoon",
-   "narration": "Las grandes obras de piedra aguantarían muchísimo. Las pirámides de Egipto ya tienen unos cuatro mil quinientos años, y les quedaría cuerda para rato.",
+   "narration": "Las grandes obras de piedra aguantarían muchísimo. Las pirámides de Egipto ya tienen unos cuatro mil quinientos años, y podrían durar muchos miles de años más.",
    "text": "Las *pirámides*",
    "bg": "land:desert",
    "actors": [

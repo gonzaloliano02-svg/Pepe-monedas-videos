@@ -104,7 +104,7 @@
   },
   {
    "type": "lp",
-   "narration": "Y en ciudades como Nueva York, el metro se inundaría, porque nadie bombearía el agua.",
+   "narration": "Y en Nueva York, el metro se inundaría, porque nadie bombearía el agua.",
    "lp": {
     "set": "tracks",
     "cast": [],

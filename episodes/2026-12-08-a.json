@@ -5,7 +5,7 @@
  "scenePad": 0.15,
  "id": "2026-12-08-a",
  "title": "Mi NOVIA y yo montando un MUEBLE 🔧 (nos sobran 6 tornillos)",
- "description": "Montar un mueble en pareja: la prueba de amor definitiva. 🔧😤\n\nDato real: la llave hexagonal se llama «llave Allen» por la empresa estadounidense Allen, que la popularizó a principios del siglo XX.\n\nEtiqueta a tu compañero de montajes 👇\n\nVídeo creado con ayuda de IA.",
+ "description": "Montar un mueble en pareja: la prueba de amor definitiva. 🔧😤\n\nDato real: según un estudio de Michael Norton (Harvard) y otros investigadores (2012), valoramos más las cosas que montamos nosotros mismos, aunque queden peor.\n\nEtiqueta a tu compañero de montajes 👇\n\nVídeo creado con ayuda de IA.",
  "tags": [
   "humor",
   "parejas",
@@ -236,7 +236,7 @@
   },
   {
    "type": "lp",
-   "narration": "Y ojo, dato real: la llave hexagonal se llama llave Allen por una empresa americana que la hizo famosa hace más de cien años.",
+   "narration": "Y ojo, esto es verdad: según un estudio de Harvard, valoramos más lo que montamos nosotros mismos, aunque quede torcido.",
    "lp": {
     "set": "office",
     "cast": [
@@ -254,7 +254,7 @@
     "overlays": [
      {
       "kind": "badge",
-      "text": "LLAVE ALLEN",
+      "text": "DATO REAL",
       "at": 0.6,
       "y": 260
      }
