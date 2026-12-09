@@ -346,7 +346,7 @@
   },
   {
    "type": "cartoon",
-   "narration": "Ese calor puede convertir el sudor o la lluvia en vapor de golpe. A algunas personas se les rompe la ropa o se les salen los zapatos.",
+   "narration": "Ese calor convierte de golpe el sudor y la lluvia en vapor. A algunas personas se les rompe la ropa o se les salen los zapatos.",
    "text": "Ropa *quemada*",
    "bg": "land:storm",
    "actors": [
@@ -695,7 +695,7 @@
   },
   {
    "type": "cartoon",
-   "narration": "La regla de oro: cuando truena, entra en un edificio o en un coche cerrado. El coche te protege por su carrocería de metal, no por las ruedas.",
+   "narration": "La regla de oro: si oyes truenos, entra en un edificio o en un coche cerrado. El coche te protege por su carrocería de metal, no por las ruedas.",
    "text": "Bajo *techo*",
    "bg": "land:storm",
    "actors": [
