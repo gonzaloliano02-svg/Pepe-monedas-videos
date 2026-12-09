@@ -1,0 +1,851 @@
+{
+ "id": "2026-12-09-L1",
+ "format": "story",
+ "title": "¿Qué le pasa a tu CUERPO si te cae un RAYO? (paso a paso)",
+ "tags": [
+  "que pasa si te cae un rayo",
+  "rayos",
+  "tormenta",
+  "cuerpo humano",
+  "que pasaria si",
+  "ciencia",
+  "curiosidades",
+  "animacion"
+ ],
+ "description": "CHAPTERS",
+ "thumbnail": {
+  "text": "¿Y si te cae un *RAYO*?",
+  "kicker": "Paso a paso",
+  "emoji": "⚡",
+  "env": "night",
+  "bg": "land:storm",
+  "fx": [],
+  "actors": [
+   {
+    "kind": "stick",
+    "x": 74,
+    "y": 92,
+    "pose": "scared",
+    "expr": "scared",
+    "name": "TÚ",
+    "color": "#FFD60A",
+    "size": 500,
+    "delay": -2
+   },
+   {
+    "kind": "emoji",
+    "x": 86,
+    "y": 24,
+    "emoji": "⚡",
+    "size": 220,
+    "delay": -2
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "cartoon",
+   "narration": "¿Qué le pasa a tu cuerpo si te cae un rayo? Hoy lo vemos paso a paso: qué es un rayo, qué pasa en la primera milésima de segundo, por qué casi todo el mundo sobrevive… y cómo protegerte de verdad.",
+   "text": "Un *rayo*",
+   "bg": "land:storm",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 42,
+     "emoji": "⚡",
+     "size": 230,
+     "anim": "shake"
+    },
+    {
+     "kind": "emoji",
+     "x": 78,
+     "y": 28,
+     "emoji": "🌩️",
+     "size": 120,
+     "anim": "pop",
+     "delay": 2.4
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 18,
+     "y": 92,
+     "pose": "scared",
+     "expr": "scared",
+     "size": 250
+    }
+   ],
+   "camera": {
+    "zoom": [
+     1,
+     1.12
+    ]
+   },
+   "seed": "rayo1"
+  },
+  {
+   "type": "lp",
+   "narration": "Spoiler: casi todas las personas a las que les cae un rayo sobreviven. Pero no salen igual.",
+   "lp": {
+    "set": "night",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true,
+      "scared": 2.4,
+      "brows": 0.8
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "stamp",
+      "text": "¡ZAS!",
+      "at": 2.4
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.0,
+      6.6
+     ],
+     "to": [
+      0,
+      2.0,
+      5.8
+     ],
+     "look": [
+      0,
+      2.6,
+      0
+     ],
+     "shake": [
+      2.3,
+      2.9,
+      0.2
+     ]
+    }
+   },
+   "seed": "rayo2"
+  },
+  {
+   "type": "title",
+   "narration": "Capítulo uno. ¿Qué es un rayo?",
+   "kicker": "Capítulo 1",
+   "text": "¿Qué es un *rayo*?",
+   "bg": "land:storm",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 80,
+     "emoji": "⚡",
+     "size": 150,
+     "anim": "shake"
+    }
+   ],
+   "seed": "rayo3"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Un rayo es una chispa gigante. Dentro de la nube, el hielo y el agua chocan, se cargan de electricidad… y de golpe esa electricidad salta hacia el suelo.",
+   "text": "Una chispa *gigante*",
+   "bg": "land:storm",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 40,
+     "y": 40,
+     "emoji": "☁️",
+     "size": 170,
+     "anim": "pulse"
+    },
+    {
+     "kind": "arrow",
+     "x": 50,
+     "y": 50,
+     "to": [
+      50,
+      85
+     ],
+     "text": "",
+     "color": "#FFD60A",
+     "delay": 1.4
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 85,
+     "y": 95,
+     "pose": "look",
+     "expr": "wow",
+     "size": 210,
+     "flip": true
+    }
+   ],
+   "seed": "rayo4"
+  },
+  {
+   "type": "stat",
+   "narration": "Y calienta el aire a unos treinta mil grados. Unas cinco veces más que la superficie del Sol.",
+   "value": 30000,
+   "suffix": "",
+   "label": "grados: la temperatura de un rayo",
+   "bg": "land:storm",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 12,
+     "y": 85,
+     "emoji": "☀️",
+     "size": 130,
+     "anim": "pulse"
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 88,
+     "y": 96,
+     "pose": "scared",
+     "expr": "wow",
+     "size": 220,
+     "flip": true
+    }
+   ],
+   "decimals": 0,
+   "seed": "rayo5"
+  },
+  {
+   "type": "cartoon",
+   "narration": "El trueno es ese aire calentado de golpe, que se expande tan rápido que explota. Por eso suena como un cañonazo.",
+   "text": "El *trueno*",
+   "bg": "land:storm",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 45,
+     "y": 42,
+     "emoji": "💥",
+     "size": 180,
+     "anim": "pulse"
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 15,
+     "y": 92,
+     "pose": "scared",
+     "expr": "scared",
+     "size": 210
+    }
+   ],
+   "seed": "rayo6"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Un truco: cuenta los segundos entre el relámpago y el trueno, y divide entre tres. Te da más o menos los kilómetros a los que está la tormenta.",
+   "text": "Cuenta los *segundos*",
+   "bg": "land:storm",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 35,
+     "y": 42,
+     "emoji": "⏱️",
+     "size": 160,
+     "anim": "pop",
+     "delay": 0.4
+    },
+    {
+     "kind": "arrow",
+     "x": 50,
+     "y": 45,
+     "to": [
+      72,
+      45
+     ],
+     "text": "÷ 3",
+     "color": "#FFD60A",
+     "delay": 1.4
+    },
+    {
+     "kind": "emoji",
+     "x": 82,
+     "y": 42,
+     "emoji": "📏",
+     "size": 140,
+     "anim": "pop",
+     "delay": 2.2
+    }
+   ],
+   "seed": "rayo7"
+  },
+  {
+   "type": "title",
+   "narration": "Capítulo dos. La primera milésima de segundo.",
+   "kicker": "Capítulo 2",
+   "text": "La primera *milésima*",
+   "bg": "night",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 80,
+     "emoji": "⏱️",
+     "size": 150,
+     "anim": "pulse"
+    }
+   ],
+   "seed": "rayo8"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Un rayo dura muy poco: una fracción de segundo. Y muchas veces, buena parte de la electricidad corre por fuera de la piel, sobre todo si estás mojado.",
+   "text": "Rapidísimo",
+   "bg": "land:storm",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 45,
+     "y": 42,
+     "emoji": "⚡",
+     "size": 180,
+     "anim": "shake"
+    },
+    {
+     "kind": "emoji",
+     "x": 72,
+     "y": 38,
+     "emoji": "💧",
+     "size": 130,
+     "anim": "pop",
+     "delay": 1.6
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 15,
+     "y": 92,
+     "pose": "scared",
+     "expr": "wow",
+     "size": 210
+    }
+   ],
+   "seed": "rayo9"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Ese calor puede convertir el sudor o la lluvia en vapor de golpe. A algunas personas se les rompe la ropa o se les salen los zapatos.",
+   "text": "Ropa *quemada*",
+   "bg": "land:storm",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 40,
+     "y": 45,
+     "emoji": "👟",
+     "size": 150,
+     "anim": "shake",
+     "delay": 0.4
+    },
+    {
+     "kind": "emoji",
+     "x": 68,
+     "y": 40,
+     "emoji": "💨",
+     "size": 140,
+     "anim": "pop",
+     "delay": 1.6
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 85,
+     "y": 95,
+     "pose": "scared",
+     "expr": "scared",
+     "size": 210,
+     "flip": true
+    }
+   ],
+   "seed": "rayo10"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Y a veces aparecen en la piel unos dibujos rojos como helechos o ramas. Se llaman figuras de Lichtenberg, y suelen desaparecer en unos días.",
+   "text": "Dibujos en la *piel*",
+   "bg": "chalk",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 45,
+     "y": 42,
+     "emoji": "🌿",
+     "size": 180,
+     "anim": "pop",
+     "delay": 0.4
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 80,
+     "y": 95,
+     "pose": "point",
+     "expr": "wow",
+     "size": 210,
+     "flip": true
+    }
+   ],
+   "seed": "rayo11"
+  },
+  {
+   "type": "title",
+   "narration": "Capítulo tres. El corazón.",
+   "kicker": "Capítulo 3",
+   "text": "El *corazón*",
+   "bg": "land:volcano",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 80,
+     "emoji": "❤️",
+     "size": 150,
+     "anim": "pulse"
+    }
+   ],
+   "seed": "rayo12"
+  },
+  {
+   "type": "cartoon",
+   "narration": "El mayor peligro es el corazón. La descarga puede pararlo de golpe. Es la causa principal de muerte por rayo.",
+   "text": "Se para el *corazón*",
+   "bg": "land:volcano",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 42,
+     "emoji": "❤️",
+     "size": 190,
+     "anim": "shake"
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 15,
+     "y": 92,
+     "pose": "scared",
+     "expr": "scared",
+     "size": 220
+    }
+   ],
+   "seed": "rayo13"
+  },
+  {
+   "type": "lp",
+   "narration": "Por eso, si ves que le cae un rayo a alguien: llama a emergencias y empieza la reanimación. Tocarle no es peligroso: no se queda con electricidad.",
+   "lp": {
+    "set": "street",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true,
+      "brows": 0.6
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "badge",
+      "text": "112",
+      "at": 1.4,
+      "y": 170
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.0,
+      6.6
+     ],
+     "to": [
+      0,
+      2.0,
+      5.8
+     ],
+     "look": [
+      0,
+      2.6,
+      0
+     ]
+    }
+   },
+   "seed": "rayo14"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Muchos supervivientes tienen después quemaduras, problemas de oído, dolor o problemas de memoria. Sobrevivir no siempre es salir ileso.",
+   "text": "Secuelas",
+   "bg": "land:city",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 40,
+     "y": 45,
+     "emoji": "👂",
+     "size": 150,
+     "anim": "pop",
+     "delay": 0.4
+    },
+    {
+     "kind": "emoji",
+     "x": 68,
+     "y": 40,
+     "emoji": "🧠",
+     "size": 150,
+     "anim": "pop",
+     "delay": 1.6
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 15,
+     "y": 92,
+     "pose": "facepalm",
+     "expr": "sad",
+     "size": 210
+    }
+   ],
+   "seed": "rayo15"
+  },
+  {
+   "type": "title",
+   "narration": "Capítulo cuatro. ¿Cuántos sobreviven?",
+   "kicker": "Capítulo 4",
+   "text": "¿Cuántos *sobreviven*?",
+   "bg": "land:city",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 80,
+     "emoji": "🙂",
+     "size": 150,
+     "anim": "pulse"
+    }
+   ],
+   "seed": "rayo16"
+  },
+  {
+   "type": "stat",
+   "narration": "Según el servicio meteorológico de Estados Unidos, alrededor de nueve de cada diez personas a las que les cae un rayo sobreviven.",
+   "value": 90,
+   "suffix": " %",
+   "label": "de las víctimas sobrevive",
+   "bg": "land:city",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 12,
+     "y": 85,
+     "emoji": "⚡",
+     "size": 130,
+     "anim": "pulse"
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 88,
+     "y": 96,
+     "pose": "cheer",
+     "expr": "wow",
+     "size": 220,
+     "flip": true
+    }
+   ],
+   "decimals": 0,
+   "seed": "rayo17"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Y lo más curioso: la mayoría de heridos no reciben el rayo directo. La electricidad viaja por el suelo y se mete por los pies.",
+   "text": "Por el *suelo*",
+   "bg": "land:mountains",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 40,
+     "y": 45,
+     "emoji": "🦶",
+     "size": 160,
+     "anim": "pop",
+     "delay": 0.4
+    },
+    {
+     "kind": "arrow",
+     "x": 55,
+     "y": 75,
+     "to": [
+      80,
+      75
+     ],
+     "text": "suelo",
+     "color": "#FFD60A",
+     "delay": 1.4
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 85,
+     "y": 95,
+     "pose": "scared",
+     "expr": "wow",
+     "size": 210,
+     "flip": true
+    }
+   ],
+   "seed": "rayo18"
+  },
+  {
+   "type": "lp",
+   "narration": "Y el récord: un guardabosques de Estados Unidos, Roy Sullivan, recibió siete rayos a lo largo de su vida. Y sobrevivió a todos.",
+   "lp": {
+    "set": "field",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "jump": 1.4,
+      "wave": [
+       2.4,
+       3.6
+      ]
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "counter",
+      "text": "7 RAYOS",
+      "at": 0.6
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      2.0,
+      6.6
+     ],
+     "to": [
+      0,
+      2.0,
+      5.8
+     ],
+     "look": [
+      0,
+      2.6,
+      0
+     ]
+    }
+   },
+   "seed": "rayo19"
+  },
+  {
+   "type": "title",
+   "narration": "Capítulo cinco. Cómo protegerte.",
+   "kicker": "Capítulo 5",
+   "text": "Cómo *protegerte*",
+   "bg": "land:storm",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 80,
+     "emoji": "🏠",
+     "size": 150,
+     "anim": "pulse"
+    }
+   ],
+   "seed": "rayo20"
+  },
+  {
+   "type": "cartoon",
+   "narration": "La regla de oro: cuando truena, entra en un edificio o en un coche cerrado. El coche te protege por su carrocería de metal, no por las ruedas.",
+   "text": "Bajo *techo*",
+   "bg": "land:storm",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 35,
+     "y": 45,
+     "emoji": "🏠",
+     "size": 160,
+     "anim": "pop",
+     "delay": 0.4
+    },
+    {
+     "kind": "emoji",
+     "x": 65,
+     "y": 45,
+     "emoji": "🚗",
+     "size": 160,
+     "anim": "pop",
+     "delay": 1.6
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 15,
+     "y": 92,
+     "pose": "point",
+     "expr": "calm",
+     "size": 210
+    }
+   ],
+   "seed": "rayo21"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Nunca te refugies debajo de un árbol solo: atrae los rayos. Y en el campo, aléjate de lo alto y del agua.",
+   "text": "El *árbol*",
+   "bg": "land:mountains",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 45,
+     "y": 42,
+     "emoji": "🌳",
+     "size": 180,
+     "anim": "shake"
+    },
+    {
+     "kind": "emoji",
+     "x": 72,
+     "y": 40,
+     "emoji": "❌",
+     "size": 130,
+     "anim": "pop",
+     "delay": 1.6
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 15,
+     "y": 92,
+     "pose": "point",
+     "expr": "calm",
+     "size": 210
+    }
+   ],
+   "seed": "rayo22"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Y no salgas enseguida: espera unos treinta minutos después del último trueno.",
+   "text": "Treinta *minutos*",
+   "bg": "land:storm",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 42,
+     "emoji": "⏳",
+     "size": 180,
+     "anim": "pulse"
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 15,
+     "y": 92,
+     "pose": "look",
+     "expr": "calm",
+     "size": 210
+    }
+   ],
+   "seed": "rayo23"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Resumen: un rayo está a unos treinta mil grados y dura una fracción de segundo. El gran peligro es el corazón. Nueve de cada diez sobreviven. Y la mejor protección es un techo o un coche cerrado.",
+   "text": "Resumen",
+   "bg": "land:storm",
+   "actors": [
+    {
+     "kind": "emoji",
+     "x": 50,
+     "y": 42,
+     "emoji": "⚡",
+     "size": 200,
+     "anim": "pulse"
+    },
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 20,
+     "y": 92,
+     "pose": "cheer",
+     "expr": "happy",
+     "size": 230
+    }
+   ],
+   "seed": "rayo24"
+  },
+  {
+   "type": "cartoon",
+   "narration": "Y ahora dime en los comentarios: ¿te dan miedo las tormentas? Si te ha gustado, suscríbete: cada día te cuento qué pasaría si… Nos vemos en el siguiente.",
+   "text": "¿Y *tú*?",
+   "bg": "land:city",
+   "actors": [
+    {
+     "kind": "stick",
+     "name": "TÚ",
+     "color": "#FFD60A",
+     "x": 50,
+     "y": 92,
+     "pose": "wave",
+     "expr": "happy",
+     "size": 280
+    },
+    {
+     "kind": "emoji",
+     "x": 80,
+     "y": 30,
+     "emoji": "⚡",
+     "size": 140,
+     "anim": "shake"
+    }
+   ],
+   "seed": "rayo25"
+  }
+ ]
+}
