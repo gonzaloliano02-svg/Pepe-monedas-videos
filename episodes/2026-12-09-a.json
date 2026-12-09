@@ -90,7 +90,7 @@
   },
   {
    "type": "lp",
-   "narration": "¡Gira aquí! ¡Aquí, aquí!",
+   "narration": "¡Gira ya! ¡Gira a la derecha!",
    "lp": {
     "set": "street",
     "cast": [
@@ -268,7 +268,7 @@
   },
   {
    "type": "lp",
-   "narration": "Y ojo, esto es verdad: para saber dónde estás, tu móvil necesita la señal de al menos cuatro satélites a la vez.",
+   "narration": "Y ojo, esto es verdad: para saber dónde estás, tu móvil tiene que captar al menos cuatro satélites a la vez.",
    "lp": {
     "set": "space",
     "cast": [
