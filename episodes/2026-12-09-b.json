@@ -1,0 +1,420 @@
+{
+ "format": "story",
+ "vertical": true,
+ "tempo": 1.15,
+ "scenePad": 0.15,
+ "id": "2026-12-09-b",
+ "title": "Si caes en ARENAS MOVEDIZAS… ¿te HUNDES del todo? 🏜️",
+ "description": "Si caes en arenas movedizas… ¿te hundes del todo? 🏜️\n\nNo como en las películas. La arena movediza es más densa que el cuerpo humano, así que flotas: lo normal es hundirse hasta la cintura más o menos (Bonn et al., Nature, 2005). El problema es salir: tirar de la pierna de golpe cuesta muchísimo. Lo que funciona es mover las piernas despacio para que entre agua, echarse hacia atrás para repartir el peso y salir poco a poco.\n\nVídeo creado con ayuda de IA.",
+ "tags": [
+  "arenas movedizas",
+  "supervivencia",
+  "curiosidades",
+  "ciencia",
+  "mitos",
+  "shorts"
+ ],
+ "scenes": [
+  {
+   "type": "lp",
+   "narration": "Si caes en arenas movedizas, ¿te hundes del todo?",
+   "lp": {
+    "set": "desert",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "scared": 0.4,
+      "jump": 0.2,
+      "brows": 0.8
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "counter",
+      "text": "¿HUNDIDO?",
+      "at": 0.2
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.0
+     ],
+     "to": [
+      0,
+      1.7,
+      5.0
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   },
+   "hook": "¿Te HUNDES en *ARENAS MOVEDIZAS*? 🏜️",
+   "hookDur": 1.6
+  },
+  {
+   "type": "lp",
+   "narration": "En las películas, el malo desaparece entero. ¿Tú qué crees?",
+   "lp": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true,
+      "brows": 0.6
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "choice",
+      "a": "SÍ",
+      "b": "NO",
+      "at": 1.6
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.0
+     ],
+     "to": [
+      0,
+      1.7,
+      5.2
+     ],
+     "look": [
+      0,
+      1.8,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Pues no. La arena movediza pesa más que tu cuerpo. Así que flotas.",
+   "lp": {
+    "set": "office",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "jump": 0.4
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "choice",
+      "a": "SÍ",
+      "b": "NO",
+      "at": 0,
+      "pick": "b",
+      "pickAt": 0.5
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      5.8
+     ],
+     "to": [
+      0,
+      1.7,
+      5.0
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Lo normal es hundirse más o menos hasta la cintura. Y ahí te quedas.",
+   "lp": {
+    "set": "desert",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "to": [
+       0,
+       0.4
+      ],
+      "move": [
+       0.2,
+       1.6
+      ],
+      "scared": 1.2,
+      "brows": 0.8
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "badge",
+      "text": "HASTA LA CINTURA",
+      "at": 1.2,
+      "y": 300
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.0
+     ],
+     "to": [
+      0,
+      1.7,
+      5.2
+     ],
+     "look": [
+      0,
+      1.8,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "El problema es salir. Si tiras de la pierna de golpe, la arena se aprieta y no te suelta.",
+   "lp": {
+    "set": "desert",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "jump": 0.6,
+      "scared": 0.2,
+      "brows": 1.0
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "stamp",
+      "text": "¡ATRAPADO!",
+      "at": 2.0
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      5.8
+     ],
+     "to": [
+      0,
+      1.7,
+      5.0
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Los científicos calcularon que sacar un pie a lo bruto cuesta una fuerza enorme, como levantar un coche.",
+   "lp": {
+    "set": "street",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true,
+      "scared": 2.6
+     }
+    ],
+    "objects": [
+     {
+      "kind": "car",
+      "from": [
+       1.6,
+       0,
+       -1.2
+      ],
+      "to": [
+       1.6,
+       1.0,
+       -1.2
+      ],
+      "move": [
+       1.2,
+       2.8
+      ],
+      "scale": 0.7
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "badge",
+      "text": "COMO UN COCHE",
+      "at": 2.0,
+      "y": 300
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.4
+     ],
+     "to": [
+      0,
+      1.7,
+      5.6
+     ],
+     "look": [
+      0,
+      1.8,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "El truco: mueve las piernas despacito para que entre agua, échate hacia atrás y sal poco a poco.",
+   "lp": {
+    "set": "desert",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0.4
+      ],
+      "to": [
+       0,
+       0
+      ],
+      "move": [
+       0.8,
+       3.4
+      ],
+      "wave": [
+       0.6,
+       2.4
+      ]
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "badge",
+      "text": "DESPACIO",
+      "at": 0.8,
+      "y": 300
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.0
+     ],
+     "to": [
+      0,
+      1.7,
+      5.2
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "O sea: no te hundes como en las películas. Pero tampoco sales corriendo. ¿Lo sabías?",
+   "lp": {
+    "set": "desert",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       -0.8,
+       0
+      ],
+      "rot": 0.3,
+      "talk": true
+     },
+     {
+      "who": "novia",
+      "pos": [
+       0.8,
+       0
+      ],
+      "rot": -0.3,
+      "scared": 2.2
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "choice",
+      "a": "SÍ",
+      "b": "NO",
+      "at": 3.0
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.0
+     ],
+     "to": [
+      0,
+      1.7,
+      5.3
+     ],
+     "look": [
+      0,
+      1.8,
+      0
+     ]
+    }
+   }
+  }
+ ]
+}

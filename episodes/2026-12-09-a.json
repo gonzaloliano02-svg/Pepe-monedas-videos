@@ -1,0 +1,480 @@
+{
+ "format": "story",
+ "vertical": true,
+ "tempo": 1.15,
+ "scenePad": 0.15,
+ "id": "2026-12-09-a",
+ "title": "Mi NOVIA de copiloto: «gira aquí»… ERA LA OTRA 🚗",
+ "description": "Mi novia de copiloto: «gira aquí»… y era la otra. 🚗😤\n\nDato real: para saber dónde estás, tu móvil necesita la señal de al menos cuatro satélites a la vez.\n\nEtiqueta a tu copiloto 👇\n\nVídeo creado con ayuda de IA.",
+ "tags": [
+  "humor",
+  "parejas",
+  "novios",
+  "humor español",
+  "animacion",
+  "shorts"
+ ],
+ "scenes": [
+  {
+   "type": "lp",
+   "narration": "Vamos en coche. Mi novia lleva el navegador.",
+   "lp": {
+    "set": "street",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       -0.8,
+       0
+      ],
+      "rot": 0.35,
+      "talk": true
+     },
+     {
+      "who": "novia",
+      "pos": [
+       0.8,
+       0
+      ],
+      "rot": -0.35,
+      "brows": 0.4
+     }
+    ],
+    "objects": [
+     {
+      "kind": "car",
+      "from": [
+       -5,
+       0,
+       -2.5
+      ],
+      "to": [
+       5,
+       0,
+       -2.5
+      ],
+      "move": [
+       0.2,
+       3.0
+      ],
+      "scale": 0.9
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "counter",
+      "text": "COPILOTO",
+      "at": 0.3
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.2
+     ],
+     "to": [
+      0,
+      1.7,
+      5.4
+     ],
+     "look": [
+      0,
+      1.8,
+      0
+     ]
+    }
+   },
+   "hook": "Mi novia de *COPILOTO* 🚗",
+   "hookDur": 1.6
+  },
+  {
+   "type": "lp",
+   "narration": "¡Gira aquí! ¡Aquí, aquí!",
+   "lp": {
+    "set": "street",
+    "cast": [
+     {
+      "who": "novia",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true,
+      "jump": 0.6,
+      "brows": 0.8
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "stamp",
+      "text": "¡AQUÍ!",
+      "at": 0.6
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      5.8
+     ],
+     "to": [
+      0,
+      1.7,
+      5.0
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Giro. Y me dice: no, esta no. Era la otra.",
+   "lp": {
+    "set": "street",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       -0.8,
+       0
+      ],
+      "rot": 0.35,
+      "scared": 1.4,
+      "brows": 0.8
+     },
+     {
+      "who": "novia",
+      "pos": [
+       0.8,
+       0
+      ],
+      "rot": -0.35,
+      "talk": true
+     }
+    ],
+    "objects": [
+     {
+      "kind": "car",
+      "from": [
+       5,
+       0,
+       -2.5
+      ],
+      "to": [
+       -5,
+       0,
+       -3.5
+      ],
+      "move": [
+       0.2,
+       2.4
+      ],
+      "scale": 0.9
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "stamp",
+      "text": "¡LA OTRA!",
+      "at": 2.0
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.0
+     ],
+     "to": [
+      0,
+      1.7,
+      5.2
+     ],
+     "look": [
+      0,
+      1.8,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Veinte minutos dando vueltas a la misma rotonda.",
+   "lp": {
+    "set": "street",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "scared": 0.4,
+      "brows": 0.8
+     }
+    ],
+    "objects": [
+     {
+      "kind": "car",
+      "from": [
+       -5,
+       0,
+       -3
+      ],
+      "to": [
+       5,
+       0,
+       -3
+      ],
+      "move": [
+       0.2,
+       1.4
+      ],
+      "scale": 0.8
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "counter",
+      "text": "VUELTA 4",
+      "at": 0.3
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.2
+     ],
+     "to": [
+      0,
+      1.7,
+      5.4
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Y ojo, esto es verdad: para saber dónde estás, tu móvil necesita la señal de al menos cuatro satélites a la vez.",
+   "lp": {
+    "set": "space",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "talk": true,
+      "brows": 0.6
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "badge",
+      "text": "4 SATÉLITES",
+      "at": 1.2,
+      "y": 260
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.0
+     ],
+     "to": [
+      0,
+      1.7,
+      5.2
+     ],
+     "look": [
+      0,
+      1.9,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Cuatro satélites trabajando… y aun así nos perdemos.",
+   "lp": {
+    "set": "street",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       -0.8,
+       0
+      ],
+      "rot": 0.35,
+      "talk": true,
+      "brows": -0.4
+     },
+     {
+      "who": "novia",
+      "pos": [
+       0.8,
+       0
+      ],
+      "rot": -0.35,
+      "scared": 2.0
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "stamp",
+      "text": "¡PERDIDOS!",
+      "at": 2.0
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.0
+     ],
+     "to": [
+      0,
+      1.7,
+      5.2
+     ],
+     "look": [
+      0,
+      1.8,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Al final llegamos. Y me dice: ¿ves? Si me hubieras hecho caso…",
+   "lp": {
+    "set": "room",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       -0.8,
+       0
+      ],
+      "rot": 0.35,
+      "scared": 1.0,
+      "brows": 0.8
+     },
+     {
+      "who": "novia",
+      "pos": [
+       0.8,
+       0
+      ],
+      "rot": -0.35,
+      "talk": true,
+      "wave": [
+       1.4,
+       2.6
+      ]
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "stamp",
+      "text": "¿QUÉ?",
+      "at": 2.8
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.0
+     ],
+     "to": [
+      0,
+      1.7,
+      5.2
+     ],
+     "look": [
+      0,
+      1.8,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "¿Quién es el peor copiloto de tu casa? Etiquétale.",
+   "lp": {
+    "set": "room",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       -0.9,
+       0
+      ],
+      "rot": 0.3,
+      "talk": true
+     },
+     {
+      "who": "novia",
+      "pos": [
+       0.9,
+       0
+      ],
+      "rot": -0.3,
+      "wave": [
+       0.3,
+       1.6
+      ]
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "choice",
+      "a": "YO",
+      "b": "PAREJA",
+      "at": 1.0
+     }
+    ],
+    "cam": {
+     "from": [
+      0,
+      1.7,
+      6.0
+     ],
+     "to": [
+      0,
+      1.7,
+      5.3
+     ],
+     "look": [
+      0,
+      1.8,
+      0
+     ]
+    }
+   }
+  }
+ ]
+}
