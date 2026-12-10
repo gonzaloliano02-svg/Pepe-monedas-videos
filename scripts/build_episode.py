@@ -70,11 +70,35 @@ def stop_tts():
         _lock.close()
 
 
-def tts(text: str, out: Path) -> float:
-    """Voice-over (cached: the same text is not synthesised twice)."""
+ELEVEN_TAG = "elJuanjo4"  # ElevenLabs library voice "Juanjo" (owner's choice 2026-12-10), model eleven_v4
+
+
+def _key(text: str, tag: str) -> str:
     import hashlib
+    return hashlib.sha1((tag + "|" + text).encode()).hexdigest()
+
+
+def eleven_batch(items: list) -> None:
+    """items: [(text, wav_path)]. Generates the ones not cached, all in one ElevenLabs session."""
+    todo = [(t, o) for t, o in items if not (o.exists() and o.with_suffix(".key").exists() and o.with_suffix(".key").read_text() == _key(t, ELEVEN_TAG))]
+    if not todo:
+        return
+    jf = ROOT / "build" / "eleven_jobs.json"
+    jf.write_text(json.dumps([{"text": t, "out": str(o)} for t, o in todo], ensure_ascii=False))
+    subprocess.run([sys.executable, str(ROOT / "scripts" / "eleven_tts.py"), str(jf)], check=True)
+    for t, o in todo:
+        o.with_suffix(".key").write_text(_key(t, ELEVEN_TAG))
+
+
+def tts(text: str, out: Path, tag: str = None) -> float:
+    """Voice-over (cached: the same text is not synthesised twice)."""
     key = out.with_suffix(".key")
-    h = hashlib.sha1((VOICE_TAG + "|" + text).encode()).hexdigest()
+    if tag == ELEVEN_TAG:
+        if not (out.exists() and key.exists() and key.read_text() == _key(text, tag)):
+            eleven_batch([(text, out)])
+        with wave.open(str(out), "rb") as wf:
+            return wf.getnframes() / wf.getframerate()
+    h = _key(text, VOICE_TAG)
     if out.exists() and key.exists() and key.read_text() == h:
         with wave.open(str(out), "rb") as wf:
             return wf.getnframes() / wf.getframerate()
@@ -423,6 +447,9 @@ def build_story(ep: dict, adir: Path) -> None:
     fps = 24
     total = 0
     gen_ai_images(ep, adir)
+    eleven = ep.get("voice", "eleven") == "eleven"
+    if eleven:  # one ElevenLabs session for every line of the episode
+        eleven_batch([(sc["narration"], adir / f"s{i}.wav") for i, sc in enumerate(ep["scenes"])])
     for i, sc in enumerate(ep["scenes"]):
         if sc.get("src", "").startswith("http"):
             clip = adir / f"clip{i}.mp4"
@@ -430,10 +457,11 @@ def build_story(ep: dict, adir: Path) -> None:
                 subprocess.run(["curl", "-sSfL", "-o", str(clip), sc["src"]], check=True)
             sc["src"] = f"episodes/{eid}/clip{i}.mp4"
         wav = adir / f"s{i}.wav"
-        secs = tts(sc["narration"], wav)
+        secs = tts(sc["narration"], wav, ELEVEN_TAG if eleven else None)
         sc["audio"] = f"episodes/{eid}/s{i}.wav"
         # VIRAL V2 (2026-11-22): Shorts talk faster and cut tighter (less dead air).
-        tempo = float(ep.get("tempo", 1.0))
+        # ElevenLabs "Juanjo" already talks fast: no speed-up unless "elevenTempo" is set.
+        tempo = float(ep.get("elevenTempo", 1.0)) if eleven else float(ep.get("tempo", 1.0))
         if tempo != 1.0:
             fast = adir / f"t{i}.wav"
             if not fast.exists() or fast.stat().st_mtime < wav.stat().st_mtime:
