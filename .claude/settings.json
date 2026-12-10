@@ -13,7 +13,20 @@
       "mcp__Windsor_ai_for_Social_Media",
       "mcp__Windsor_ai_for_Social_Media__*",
       "mcp__claude-code-remote",
-      "mcp__claude-code-remote__*"
+      "mcp__claude-code-remote__*",
+      "mcp__plugin_elevenlabs_elevenlabs",
+      "mcp__plugin_elevenlabs_elevenlabs__*"
     ]
+  },
+  "extraKnownMarketplaces": {
+    "elevenlabs": {
+      "source": {
+        "source": "github",
+        "repo": "elevenlabs/plugin"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "elevenlabs@elevenlabs": true
   }
 }
