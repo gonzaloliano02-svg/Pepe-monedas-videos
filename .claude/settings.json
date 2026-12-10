@@ -1,5 +1,6 @@
 {
   "permissions": {
+    "defaultMode": "auto",
     "allow": [
       "Bash",
       "Edit",
@@ -8,8 +9,11 @@
       "Glob",
       "Grep",
       "mcp__vidIQ",
+      "mcp__vidIQ__*",
       "mcp__Windsor_ai_for_Social_Media",
-      "mcp__claude-code-remote"
+      "mcp__Windsor_ai_for_Social_Media__*",
+      "mcp__claude-code-remote",
+      "mcp__claude-code-remote__*"
     ]
   }
 }
