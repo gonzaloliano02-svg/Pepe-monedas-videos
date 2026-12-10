@@ -241,3 +241,58 @@ export const CoastSet: React.FC = () => (
     })}
   </>
 );
+
+// low-poly hippo, ~4.2 m long, ~1.6 m tall; mouth 0..1 opens the jaw ~70°; run = gait phase
+export const Hippo: React.FC<{ mouth?: number; run?: number }> = ({ mouth = 0, run }) => {
+  const skin = "#8e7f93", belly = "#c8a5a8", pink = "#e58f9d";
+  const leg = (x: number, z: number, ph: number) => (
+    <mesh position={[x, 0.45, z]} rotation={[run !== undefined ? Math.sin(run + ph) * 0.5 : 0, 0, 0]}>
+      <cylinderGeometry args={[0.32, 0.28, 0.9, 7]} /><meshStandardMaterial color={skin} {...flat} />
+    </mesh>
+  );
+  const jaw = mouth * 1.2;
+  const bob = run !== undefined ? Math.abs(Math.sin(run)) * 0.12 : 0;
+  return (
+    <group position={[0, bob, 0]}>
+      <mesh position={[0, 1.35, 0]} scale={[1.15, 0.95, 2.0]}><icosahedronGeometry args={[1, 1]} /><meshStandardMaterial color={skin} {...flat} /></mesh>
+      <mesh position={[0, 1.0, 0]} scale={[1.0, 0.6, 1.7]}><icosahedronGeometry args={[1, 1]} /><meshStandardMaterial color={belly} {...flat} /></mesh>
+      {leg(-0.65, 1.1, 0)}{leg(0.65, 1.1, Math.PI)}{leg(-0.65, -1.1, Math.PI)}{leg(0.65, -1.1, 0)}
+      <mesh position={[0, 1.2, -2.05]} rotation={[0.5, 0, 0]}><coneGeometry args={[0.15, 0.6, 5]} /><meshStandardMaterial color={skin} {...flat} /></mesh>
+      {/* head */}
+      <group position={[0, 1.75, 2.0]}>
+        <mesh scale={[0.85, 0.7, 0.8]}><icosahedronGeometry args={[1, 1]} /><meshStandardMaterial color={skin} {...flat} /></mesh>
+        {[-0.45, 0.45].map((x) => (
+          <group key={x}>
+            <mesh position={[x, 0.55, 0.25]}><sphereGeometry args={[0.2, 8, 6]} /><meshStandardMaterial color="#fff" /></mesh>
+            <mesh position={[x, 0.57, 0.43]}><sphereGeometry args={[0.09, 6, 6]} /><meshStandardMaterial color="#111" /></mesh>
+            <mesh position={[x * 1.15, 0.7, -0.25]}><sphereGeometry args={[0.15, 6, 5]} /><meshStandardMaterial color={pink} {...flat} /></mesh>
+          </group>
+        ))}
+        {/* upper snout rotates up */}
+        <group position={[0, -0.05, 0.4]} rotation={[-jaw * 0.6, 0, 0]}>
+          <mesh position={[0, 0.05, 0.75]} scale={[0.95, 0.45, 0.85]}><icosahedronGeometry args={[1, 1]} /><meshStandardMaterial color={skin} {...flat} /></mesh>
+          {[-0.3, 0.3].map((x) => <mesh key={x} position={[x, 0.42, 1.25]}><sphereGeometry args={[0.07, 5, 5]} /><meshStandardMaterial color="#3a2f3d" /></mesh>)}
+          {mouth > 0.05 && [-0.55, 0.55].map((x) => <mesh key={x} position={[x, -0.3, 1.2]} rotation={[Math.PI, 0, 0]}><coneGeometry args={[0.08, 0.35, 5]} /><meshStandardMaterial color="#fffbe8" /></mesh>)}
+        </group>
+        {/* lower jaw rotates down */}
+        <group position={[0, -0.3, 0.4]} rotation={[jaw * 0.4, 0, 0]}>
+          <mesh position={[0, -0.05, 0.7]} scale={[0.9, 0.3, 0.8]}><icosahedronGeometry args={[1, 1]} /><meshStandardMaterial color={skin} {...flat} /></mesh>
+          {mouth > 0.05 && <mesh position={[0, 0.2, 0.65]} scale={[0.75, 0.12, 0.65]}><sphereGeometry args={[1, 10, 6]} /><meshStandardMaterial color={pink} /></mesh>}
+          {mouth > 0.05 && [-0.55, 0.55].map((x) => <mesh key={x} position={[x, 0.35, 1.2]}><coneGeometry args={[0.1, 0.55, 5]} /><meshStandardMaterial color="#fffbe8" /></mesh>)}
+        </group>
+      </group>
+    </group>
+  );
+};
+
+// plate with a pile of green leaves (cilantro)
+export const Plate: React.FC<{ leaves?: string }> = ({ leaves = "#3f9b3a" }) => (
+  <group>
+    <mesh position={[0, 0.02, 0]}><cylinderGeometry args={[0.32, 0.28, 0.04, 16]} /><meshStandardMaterial color="#ffffff" /></mesh>
+    {Array.from({ length: 9 }).map((_, i) => (
+      <mesh key={i} position={[Math.cos(i * 2.4) * 0.13 * (i % 3), 0.07 + (i % 3) * 0.02, Math.sin(i * 2.4) * 0.13 * (i % 3)]} rotation={[0.5 * i, i, 0]}>
+        <tetrahedronGeometry args={[0.07, 0]} /><meshStandardMaterial color={leaves} {...flat} />
+      </mesh>
+    ))}
+  </group>
+);

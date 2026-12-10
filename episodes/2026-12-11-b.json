@@ -1,0 +1,767 @@
+{
+ "format": "story",
+ "vertical": true,
+ "look": "mundo",
+ "tempo": 1.15,
+ "scenePad": 0.1,
+ "id": "2026-12-11-b",
+ "title": "¿Y si te cae encima un HIPOPÓTAMO? 🦛",
+ "description": "¿Y si te cae encima un hipopótamo? 🦛\n\nDatos reales: un hipopótamo adulto puede pesar hasta unas 3 toneladas (más o menos como dos coches), en tierra puede correr a unos 30 km/h en distancias cortas y abre la boca más de un metro. Lo del cilantro y el domingo da igual.\n\nVídeo creado con ayuda de IA.",
+ "tags": [
+  "hipopótamo",
+  "animales",
+  "curiosidades",
+  "humor",
+  "datos",
+  "shorts"
+ ],
+ "scenes": [
+  {
+   "type": "lp",
+   "narration": "¿Sabías que si odias el cilantro,",
+   "keys": [
+    "odias",
+    "cilantro,"
+   ],
+   "lp": {
+    "set": "coast",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       2
+      ],
+      "brows": -1,
+      "look": [
+       0.6,
+       -0.6
+      ]
+     }
+    ],
+    "objects": [
+     {
+      "kind": "table",
+      "from": [
+       0.95,
+       0,
+       2.5
+      ]
+     },
+     {
+      "kind": "chair",
+      "from": [
+       2.0,
+       0,
+       2.1
+      ],
+      "rotY": -0.6
+     },
+     {
+      "kind": "plate",
+      "from": [
+       0.95,
+       1.04,
+       2.6
+      ]
+     },
+     {
+      "kind": "lighthouse",
+      "from": [
+       -5,
+       0,
+       -9
+      ]
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "tag",
+      "text": "ODIAS EL CILANTRO",
+      "at": 0.6,
+      "y": 1380,
+      "color": "#7ee07e"
+     }
+    ],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       0.5,
+       2.1,
+       7.2
+      ],
+      "to": [
+       0.5,
+       2.0,
+       6.4
+      ],
+      "look": [
+       0.4,
+       1.35,
+       2.2
+      ]
+     },
+     {
+      "at": 1.3,
+      "from": [
+       1.6,
+       2.2,
+       4.3
+      ],
+      "to": [
+       1.4,
+       2.1,
+       4.0
+      ],
+      "look": [
+       0.95,
+       1.05,
+       2.6
+      ],
+      "fov": 40
+     }
+    ]
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "y un domingo por la mañana, en el faro de Cabo de Gata,",
+   "keys": [
+    "domingo",
+    "mañana,",
+    "faro",
+    "Gata,"
+   ],
+   "lp": {
+    "set": "coast",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       2
+      ],
+      "brows": -0.6
+     }
+    ],
+    "objects": [
+     {
+      "kind": "table",
+      "from": [
+       0.95,
+       0,
+       2.5
+      ]
+     },
+     {
+      "kind": "chair",
+      "from": [
+       2.0,
+       0,
+       2.1
+      ],
+      "rotY": -0.6
+     },
+     {
+      "kind": "plate",
+      "from": [
+       0.95,
+       1.04,
+       2.6
+      ]
+     },
+     {
+      "kind": "sign",
+      "from": [
+       -2.4,
+       0,
+       3.4
+      ],
+      "rotY": 0.5
+     },
+     {
+      "kind": "lighthouse",
+      "from": [
+       -5,
+       0,
+       -9
+      ]
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "tag",
+      "text": "DOMINGO",
+      "at": 0.3,
+      "y": 1300,
+      "color": "#ffd23f",
+      "tilt": -3
+     },
+     {
+      "kind": "tag",
+      "text": "CABO DE GATA",
+      "at": 1.9,
+      "y": 1470,
+      "color": "#4cc3ff"
+     }
+    ],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       -0.4,
+       2.1,
+       9.0
+      ],
+      "to": [
+       -0.6,
+       2.0,
+       8.2
+      ],
+      "look": [
+       -1.2,
+       1.3,
+       2.8
+      ],
+      "fov": 42
+     },
+     {
+      "at": 1.7,
+      "from": [
+       10,
+       8,
+       20
+      ],
+      "to": [
+       8,
+       7,
+       17
+      ],
+      "look": [
+       -2,
+       3,
+       -3
+      ],
+      "fov": 42
+     }
+    ]
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "te cae encima un hipopótamo de tres toneladas,",
+   "keys": [
+    "hipopótamo",
+    "tres",
+    "toneladas,"
+   ],
+   "lp": {
+    "set": "coast",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       1.6,
+       1.8
+      ],
+      "scared": 1.25,
+      "rot": -0.6
+     }
+    ],
+    "objects": [
+     {
+      "kind": "lighthouse",
+      "from": [
+       -5,
+       0,
+       -9
+      ]
+     },
+     {
+      "kind": "table",
+      "from": [
+       3.5,
+       0,
+       3.5
+      ]
+     },
+     {
+      "kind": "hippo",
+      "from": [
+       -2,
+       28,
+       -1
+      ],
+      "to": [
+       -2,
+       0,
+       -1
+      ],
+      "move": [
+       0.1,
+       1.2
+      ],
+      "land": 1.2,
+      "rotY": 0.7
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "num",
+      "value": 3,
+      "unit": "toneladas",
+      "at": 1.4,
+      "y": 1420,
+      "dur": 0.4
+     }
+    ],
+    "cam": {
+     "shake": [
+      1.2,
+      1.7,
+      0.25
+     ]
+    },
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       0.5,
+       2.5,
+       14
+      ],
+      "to": [
+       0.5,
+       3,
+       13
+      ],
+      "look": [
+       -0.5,
+       3.5,
+       -1
+      ],
+      "fov": 52
+     }
+    ]
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "que pesa lo mismo que dos coches,",
+   "keys": [
+    "mismo",
+    "coches,"
+   ],
+   "lp": {
+    "set": "coast",
+    "cast": [],
+    "objects": [
+     {
+      "kind": "lighthouse",
+      "from": [
+       -8,
+       0,
+       -14
+      ]
+     },
+     {
+      "kind": "balance",
+      "from": [
+       0,
+       0,
+       0
+      ],
+      "left": "hippo",
+      "right": "car",
+      "rightN": 2,
+      "tilt": [
+       0.8,
+       0,
+       0.2,
+       1.3
+      ]
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "tag",
+      "text": "= 2 COCHES",
+      "at": 1.3,
+      "y": 1450,
+      "color": "#ff5e8a"
+     }
+    ],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       0,
+       3.6,
+       11
+      ],
+      "to": [
+       0,
+       3.4,
+       9.8
+      ],
+      "look": [
+       0,
+       3.0,
+       0
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "corre más rápido que tú,",
+   "keys": [
+    "rápido",
+    "tú,"
+   ],
+   "lp": {
+    "set": "coast",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       -4,
+       2.5
+      ],
+      "to": [
+       9,
+       2.5
+      ],
+      "move": [
+       0,
+       2.6
+      ]
+     }
+    ],
+    "objects": [
+     {
+      "kind": "lighthouse",
+      "from": [
+       -5,
+       0,
+       -9
+      ]
+     },
+     {
+      "kind": "hippo",
+      "from": [
+       -12,
+       0,
+       1
+      ],
+      "to": [
+       8,
+       0,
+       1
+      ],
+      "move": [
+       0,
+       2.6
+      ],
+      "run": [
+       0,
+       2.6
+      ],
+      "rotY": 1.5708
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "num",
+      "value": 30,
+      "unit": "km/h",
+      "at": 0.5,
+      "y": 1420,
+      "color": "#ffd23f",
+      "dur": 0.8
+     }
+    ],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       -3,
+       2.5,
+       13
+      ],
+      "to": [
+       5,
+       2.5,
+       13
+      ],
+      "look": [
+       -1,
+       1.5,
+       1
+      ],
+      "fov": 48
+     }
+    ]
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "y abre la boca más de un metro,",
+   "keys": [
+    "boca",
+    "metro,"
+   ],
+   "lp": {
+    "set": "coast",
+    "cast": [],
+    "objects": [
+     {
+      "kind": "lighthouse",
+      "from": [
+       -5,
+       0,
+       -12
+      ]
+     },
+     {
+      "kind": "hippo",
+      "from": [
+       0,
+       0,
+       0
+      ],
+      "mouth": [
+       0.3,
+       99
+      ]
+     },
+     {
+      "kind": "tape",
+      "from": [
+       1.6,
+       1.3,
+       3.4
+      ],
+      "rotZ": 1.5708,
+      "len": 1.2,
+      "unroll": [
+       0.7,
+       1.4
+      ]
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "tag",
+      "text": "+1 METRO",
+      "at": 1.3,
+      "y": 1430,
+      "color": "#ffd23f"
+     }
+    ],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       1.2,
+       2.3,
+       9.5
+      ],
+      "to": [
+       1.0,
+       2.2,
+       8.3
+      ],
+      "look": [
+       0.4,
+       2.0,
+       2.5
+      ],
+      "fov": 42
+     }
+    ]
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "lo más probable es que te mueras?",
+   "keys": [
+    "probable",
+    "mueras?"
+   ],
+   "lp": {
+    "set": "coast",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       2
+      ],
+      "squash": 1.0,
+      "look": [
+       0,
+       1
+      ]
+     }
+    ],
+    "objects": [
+     {
+      "kind": "lighthouse",
+      "from": [
+       -5,
+       0,
+       -9
+      ]
+     },
+     {
+      "kind": "table",
+      "from": [
+       2.2,
+       0,
+       3.0
+      ]
+     },
+     {
+      "kind": "plate",
+      "from": [
+       2.2,
+       1.04,
+       3.1
+      ]
+     },
+     {
+      "kind": "hippo",
+      "from": [
+       0,
+       24,
+       1.4
+      ],
+      "to": [
+       0,
+       0,
+       1.4
+      ],
+      "move": [
+       0.3,
+       1.05
+      ],
+      "land": 1.05,
+      "rotY": -0.4
+     }
+    ],
+    "cam": {
+     "shake": [
+      1.0,
+      1.5,
+      0.3
+     ]
+    },
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       0,
+       2.8,
+       13
+      ],
+      "to": [
+       0,
+       3,
+       12
+      ],
+      "look": [
+       0,
+       2.2,
+       1.5
+      ],
+      "fov": 45
+     }
+    ]
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Sígueme para más datos.",
+   "keys": [
+    "Sígueme",
+    "datos."
+   ],
+   "lp": {
+    "set": "coast",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       2
+      ],
+      "squash": 0
+     }
+    ],
+    "objects": [
+     {
+      "kind": "lighthouse",
+      "from": [
+       -5,
+       0,
+       -9
+      ]
+     },
+     {
+      "kind": "table",
+      "from": [
+       2.2,
+       0,
+       3.0
+      ]
+     },
+     {
+      "kind": "plate",
+      "from": [
+       2.2,
+       1.04,
+       3.1
+      ]
+     },
+     {
+      "kind": "hippo",
+      "from": [
+       0,
+       0,
+       1.4
+      ],
+      "rotY": -0.4,
+      "mouth": [
+       0.6,
+       1.6
+      ]
+     }
+    ],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       3,
+       2.4,
+       9
+      ],
+      "to": [
+       6,
+       6,
+       15
+      ],
+      "look": [
+       0,
+       1.6,
+       1.5
+      ],
+      "fov": 45
+     }
+    ]
+   }
+  }
+ ]
+}

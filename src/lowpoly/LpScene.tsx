@@ -4,7 +4,7 @@ import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } fr
 import { ThreeCanvas } from "@remotion/three";
 import { Badge, Cam, Gauge, Ground, Lights, Person, Stamp, Track, Train, Trees, blinkAt, flat } from "./LowPoly";
 import { FONT_DISPLAY } from "../theme";
-import { Balance, BigNum, CafeTable, Chair, CoastSet, Lighthouse, MUNDO_SKY, MundoLights, ShadowAll, SignBoard, Tag, Tape, useMundo } from "./Mundo";
+import { Hippo, Plate, Balance, BigNum, CafeTable, Chair, CoastSet, Lighthouse, MUNDO_SKY, MundoLights, ShadowAll, SignBoard, Tag, Tape, useMundo } from "./Mundo";
 
 // Scene type "lp" (2026-11-23, owner: "me gusta… mucho mejor"): data-driven low-poly 3D.
 // All times are in SECONDS from the scene start. Positions are [x, z] on the floor (y up),
@@ -22,13 +22,20 @@ export type LpCast = {
   look?: [number, number];
   brows?: number;
   scared?: number; // time when he jumps back scared
+  squash?: number; // time when he is flattened (cartoon pancake)
   jump?: number; // time of a jump
   lie?: "left" | "right"; // lying in bed (set "bed")
   scale?: number;
   color?: string; // shirt
 };
 export type LpObject = {
-  kind: "train" | "car" | "box" | "coin" | "ball" | "rock" | "pizza" | "burger" | "cake" | "phone" | "money" | "bottle" | "tv" | "bag" | "tree" | "house" | "meteor" | "cube" | "moon" | "earth" | "bolt" | "balance" | "tape" | "sign" | "table" | "chair" | "lighthouse";
+  kind: "train" | "car" | "box" | "coin" | "ball" | "rock" | "pizza" | "burger" | "cake" | "phone" | "money" | "bottle" | "tv" | "bag" | "tree" | "house" | "meteor" | "cube" | "moon" | "earth" | "bolt" | "balance" | "tape" | "sign" | "table" | "chair" | "lighthouse" | "hippo" | "plate";
+  mouth?: [number, number]; // hippo: open between these times
+  run?: [number, number]; // hippo: gallop between these times
+  land?: number; // bounce + dust when it hits the ground at this time
+  left?: string; right?: string; // balance: object kinds on the pans (mini)
+  leftN?: number; rightN?: number;
+  rotZ?: number;
   tilt?: [number, number, number, number]; // balance: from, to, at, end (seconds)
   len?: number; // tape length (m)
   unroll?: [number, number]; // tape unroll window
@@ -245,9 +252,11 @@ const Obj: React.FC<{ o: LpObject; t: number }> = ({ o, t }) => {
       case "bag": return <Box p={[0, 0.45, 0]} s={[0.8, 0.9, 0.4]} c={c ?? "#8d6e63"} />;
       case "tree": return (<><mesh position={[0, 0.8, 0]}><cylinderGeometry args={[0.2, 0.25, 1.6, 6]} /><meshStandardMaterial color="#7a5a3a" {...flat} /></mesh><mesh position={[0, 2.3, 0]}><icosahedronGeometry args={[1.2, 0]} /><meshStandardMaterial color={c ?? "#5f9c4a"} {...flat} /></mesh></>);
       case "house": return (<><Box p={[0, 1.2, 0]} s={[3, 2.4, 3]} c={c ?? "#f2e3c6"} /><mesh position={[0, 3.0, 0]} rotation={[0, Math.PI / 4, 0]}><coneGeometry args={[2.4, 1.4, 4]} /><meshStandardMaterial color="#b5473a" {...flat} /></mesh></>);
-      case "balance": { const tl = o.tilt ?? [0, 0, 0, 0]; return <Balance tilt={interpolate(t, [tl[2], tl[3] || tl[2] + 0.01], [tl[0], tl[1]], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: (x) => 1 - Math.pow(1 - x, 3) }) + (t > (tl[3] || 0) ? Math.sin((t - (tl[3] || 0)) * 9) * 0.04 * Math.exp(-(t - (tl[3] || 0)) * 3) : 0)} />; }
+      case "balance": { const tl = o.tilt ?? [0, 0, 0, 0]; const mini = (k?: string, n = 1) => k ? <group scale={k === "hippo" ? 0.3 : 0.22}>{Array.from({ length: n }).map((_, j) => <group key={j} position={[(j - (n - 1) / 2) * 2.0, 0, 0]}><Obj o={{ kind: k as any, from: [0, 0, 0], rotY: Math.PI / 2 }} t={0} /></group>)}</group> : undefined; return <Balance left={mini(o.left, o.leftN)} right={mini(o.right, o.rightN)} tilt={interpolate(t, [tl[2], tl[3] || tl[2] + 0.01], [tl[0], tl[1]], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: (x) => 1 - Math.pow(1 - x, 3) }) + (t > (tl[3] || 0) ? Math.sin((t - (tl[3] || 0)) * 9) * 0.04 * Math.exp(-(t - (tl[3] || 0)) * 3) : 0)} />; }
       case "tape": return <Tape len={o.len ?? 10} k={ease(t, o.unroll?.[0] ?? 0, o.unroll?.[1] ?? 1)} />;
       case "sign": return <SignBoard />;
+      case "hippo": { const mo = o.mouth ? ease(t, o.mouth[0], o.mouth[0] + 0.35) * (1 - ease(t, o.mouth[1] - 0.3, o.mouth[1])) : 0; const rn = o.run && t > o.run[0] && t < o.run[1] ? t * 11 : undefined; return <Hippo mouth={mo} run={rn} />; }
+      case "plate": return <Plate leaves={c} />;
       case "table": return <CafeTable />;
       case "chair": return <Chair color={c} />;
       case "lighthouse": return <Lighthouse />;
@@ -257,7 +266,13 @@ const Obj: React.FC<{ o: LpObject; t: number }> = ({ o, t }) => {
       default: return <Box p={[0, 0.5, 0]} s={[1, 1, 1]} c={c ?? "#c49a6c"} />;
     }
   })();
-  return <group position={p} scale={s} rotation={[0, (o.rotY ?? 0) + (o.spin ?? 0) * t, 0]}>{body}</group>;
+  const ld = o.land !== undefined && t > o.land && t < o.land + 0.45 ? Math.sin(((t - o.land) / 0.45) * Math.PI) : 0;
+  return (
+    <group position={p} scale={[s * (1 + ld * 0.18), s * (1 - ld * 0.25), s * (1 + ld * 0.18)]} rotation={[0, (o.rotY ?? 0) + (o.spin ?? 0) * t, o.rotZ ?? 0]}>
+      {body}
+      {o.land !== undefined && t > o.land && t < o.land + 1.2 ? Array.from({ length: 10 }).map((_, j) => { const e = (t - o.land!) / 1.2; const a = j * 0.63; return <mesh key={j} position={[Math.cos(a) * (2 + e * 3), 0.4 + e * 0.6, Math.sin(a) * (2 + e * 3)]} scale={0.6 + e}><icosahedronGeometry args={[0.5, 0]} /><meshStandardMaterial color="#e9dfcf" transparent opacity={0.9 * (1 - e)} {...flat} /></mesh>; }) : null}
+    </group>
+  );
 };
 
 // Meteor: rock + glowing fireball + a long trail pointing back along its path, so it reads even far away.
@@ -312,8 +327,10 @@ const Actor: React.FC<{ c: LpCast; t: number; f: number; speaking: boolean; i: n
       </group>
     );
   }
+  const sq = c.squash !== undefined && t > c.squash ? Math.min(1, (t - c.squash) * 12) : 0;
+  const sc0 = c.scale ?? 1;
   return (
-    <group position={[x, jumpY, z - scaredK * 0.5]} rotation={[scaredK * -0.15, rot, 0]} scale={c.scale ?? 1}>
+    <group position={[x, jumpY, z - scaredK * 0.5]} rotation={[scaredK * -0.15, rot, 0]} scale={[sc0 * (1 + sq * 0.9), sc0 * (1 - sq * 0.9), sc0 * (1 + sq * 0.9)]}>
       {p}
     </group>
   );
