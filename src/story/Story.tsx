@@ -21,6 +21,7 @@ import { emojiUrl } from "./emoji";
 import { Captions } from "../Doc";
 import { SceneSfx, type SfxEvent } from "./Sfx";
 import { LpSceneView, type LpSpec } from "../lowpoly/LpScene";
+import { MundoCtx, TopCaptions, useMundo } from "../lowpoly/Mundo";
 import { ActorLayer, BlackHole, Cartoon, CartoonBackdrop, CartoonFx, type CartoonScene } from "./Cartoon";
 
 export type Prop = {
@@ -71,6 +72,7 @@ export type StoryScene = CartoonScene & {
   shots?: AiShot[];
   lp?: LpSpec; // low-poly 3D scene (type "lp")
   words?: { w: string; t: number }[]; // real word timings (s) for captions
+  keys?: string[]; // "mundo" look: caption words painted in colour
   sfx?: SfxEvent[];
   noSfx?: boolean;
   // footage
@@ -85,6 +87,7 @@ export type StoryEpisode = {
   description: string;
   tags: string[];
   scenes: StoryScene[];
+  look?: "mundo"; // owner reference 2026-12-10: golden-hour world, top captions, fast cuts
   music?: string;
   musicVolume?: number;
   vertical?: boolean;
@@ -603,6 +606,7 @@ const SceneView: React.FC<{ s: StoryScene }> = ({ s }) => {
   const frame = useCurrentFrame();
   const { durationInFrames } = useVideoConfig();
   const V = useV();
+  const mundo = useMundo();
   // Shorts: hard cuts (no dip to black, never a black first frame). Long-form keeps the soft fade.
   const fade = V ? 1 : Math.min(
     interpolate(frame, [0, 8], [0, 1], { extrapolateRight: "clamp" }),
@@ -656,8 +660,8 @@ const SceneView: React.FC<{ s: StoryScene }> = ({ s }) => {
   return (
     <AbsoluteFill style={{ background: "#000" }}>
       <AbsoluteFill style={{ opacity: fade }}>{body}</AbsoluteFill>
-      {V && s.type !== "title" && !s.noCaptions ? <Captions text={s.narration} words={s.words} big={s.type === "ai" || s.type === "lp"} from={s.hook ? Math.round((s.hookDur ?? 1.8) * 24) : 0} /> : null}
-      {s.hook ? <HookOverlay text={s.hook} dur={s.hookDur ?? 1.8} /> : null}
+      {V && mundo && !s.noCaptions ? <TopCaptions text={s.narration} words={s.words} keys={s.keys} /> : V && s.type !== "title" && !s.noCaptions ? <Captions text={s.narration} words={s.words} big={s.type === "ai" || s.type === "lp"} from={s.hook ? Math.round((s.hookDur ?? 1.8) * 24) : 0} /> : null}
+      {s.hook && !mundo ? <HookOverlay text={s.hook} dur={s.hookDur ?? 1.8} /> : null}
       {s.audio ? <Audio src={staticFile(s.audio)} /> : null}
       <SceneSfx s={s} />
     </AbsoluteFill>
@@ -690,6 +694,7 @@ export const Story: React.FC<StoryEpisode> = (ep) => {
     loadFonts().then(() => continueRender(handle));
   }, [handle]);
   return (
+    <MundoCtx.Provider value={ep.look === "mundo"}>
     <AbsoluteFill style={{ background: "#000", color: "#fff", fontFamily: FONT_BODY }}>
       <Series>
         {ep.scenes.map((s, i) => (
@@ -701,6 +706,7 @@ export const Story: React.FC<StoryEpisode> = (ep) => {
       <Brand />
       {ep.music ? <Audio src={staticFile(ep.music)} volume={ep.musicVolume ?? 0.12} /> : null}
     </AbsoluteFill>
+    </MundoCtx.Provider>
   );
 };
 

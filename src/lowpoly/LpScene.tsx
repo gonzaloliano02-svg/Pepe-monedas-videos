@@ -4,6 +4,7 @@ import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } fr
 import { ThreeCanvas } from "@remotion/three";
 import { Badge, Cam, Gauge, Ground, Lights, Person, Stamp, Track, Train, Trees, blinkAt, flat } from "./LowPoly";
 import { FONT_DISPLAY } from "../theme";
+import { Balance, BigNum, CafeTable, Chair, CoastSet, Lighthouse, MUNDO_SKY, MundoLights, ShadowAll, SignBoard, Tag, Tape, useMundo } from "./Mundo";
 
 // Scene type "lp" (2026-11-23, owner: "me gusta… mucho mejor"): data-driven low-poly 3D.
 // All times are in SECONDS from the scene start. Positions are [x, z] on the floor (y up),
@@ -27,7 +28,11 @@ export type LpCast = {
   color?: string; // shirt
 };
 export type LpObject = {
-  kind: "train" | "car" | "box" | "coin" | "ball" | "rock" | "pizza" | "burger" | "cake" | "phone" | "money" | "bottle" | "tv" | "bag" | "tree" | "house" | "meteor" | "cube" | "moon" | "earth" | "bolt";
+  kind: "train" | "car" | "box" | "coin" | "ball" | "rock" | "pizza" | "burger" | "cake" | "phone" | "money" | "bottle" | "tv" | "bag" | "tree" | "house" | "meteor" | "cube" | "moon" | "earth" | "bolt" | "balance" | "tape" | "sign" | "table" | "chair" | "lighthouse";
+  tilt?: [number, number, number, number]; // balance: from, to, at, end (seconds)
+  len?: number; // tape length (m)
+  unroll?: [number, number]; // tape unroll window
+  rotY?: number;
   vanish?: number;
   from: V3;
   to?: V3;
@@ -44,10 +49,14 @@ export type LpOverlay =
   | { kind: "stamp"; text: string; at: number }
   | { kind: "counter"; text: string; at?: number }
   | { kind: "choice"; a: string; b: string; at: number; pick?: "a" | "b"; pickAt?: number }
-  | { kind: "label"; text: string; at: number; y?: number };
+  | { kind: "label"; text: string; at: number; y?: number }
+  | { kind: "tag"; text: string; at: number; x?: number; y?: number; color?: string; tilt?: number }
+  | { kind: "num"; value: number; unit: string; at: number; x?: number; y?: number; color?: string; decimals?: number; dur?: number };
 export type LpSpec = {
-  set?: "tracks" | "bed" | "room" | "street" | "field" | "desert" | "kitchen" | "beach" | "space" | "office" | "night";
+  set?: "coast" | "tracks" | "bed" | "room" | "street" | "field" | "desert" | "kitchen" | "beach" | "space" | "office" | "night";
   cam?: { from?: V3; to?: V3; look?: V3; fov?: number; shake?: [number, number, number] };
+  // hard cuts inside one narration line: each shot holds from `at` (s) until the next one
+  shots?: { at: number; from: V3; to?: V3; look?: V3; fov?: number }[];
   cast?: LpCast[];
   objects?: LpObject[];
   overlays?: LpOverlay[];
@@ -87,6 +96,8 @@ const Buildings: React.FC = () => (
 
 const Set: React.FC<{ set: LpSpec["set"]; moon?: boolean }> = ({ set, moon = true }) => {
   switch (set) {
+    case "coast":
+      return <CoastSet />;
     case "tracks":
       return (<><Ground /><Trees /><Track /></>);
     case "street":
@@ -234,13 +245,19 @@ const Obj: React.FC<{ o: LpObject; t: number }> = ({ o, t }) => {
       case "bag": return <Box p={[0, 0.45, 0]} s={[0.8, 0.9, 0.4]} c={c ?? "#8d6e63"} />;
       case "tree": return (<><mesh position={[0, 0.8, 0]}><cylinderGeometry args={[0.2, 0.25, 1.6, 6]} /><meshStandardMaterial color="#7a5a3a" {...flat} /></mesh><mesh position={[0, 2.3, 0]}><icosahedronGeometry args={[1.2, 0]} /><meshStandardMaterial color={c ?? "#5f9c4a"} {...flat} /></mesh></>);
       case "house": return (<><Box p={[0, 1.2, 0]} s={[3, 2.4, 3]} c={c ?? "#f2e3c6"} /><mesh position={[0, 3.0, 0]} rotation={[0, Math.PI / 4, 0]}><coneGeometry args={[2.4, 1.4, 4]} /><meshStandardMaterial color="#b5473a" {...flat} /></mesh></>);
+      case "balance": { const tl = o.tilt ?? [0, 0, 0, 0]; return <Balance tilt={interpolate(t, [tl[2], tl[3] || tl[2] + 0.01], [tl[0], tl[1]], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: (x) => 1 - Math.pow(1 - x, 3) }) + (t > (tl[3] || 0) ? Math.sin((t - (tl[3] || 0)) * 9) * 0.04 * Math.exp(-(t - (tl[3] || 0)) * 3) : 0)} />; }
+      case "tape": return <Tape len={o.len ?? 10} k={ease(t, o.unroll?.[0] ?? 0, o.unroll?.[1] ?? 1)} />;
+      case "sign": return <SignBoard />;
+      case "table": return <CafeTable />;
+      case "chair": return <Chair color={c} />;
+      case "lighthouse": return <Lighthouse />;
       case "bolt": return (<>{[[0, 9, 0, 0.35], [0.5, 6.5, 0, -0.45], [-0.2, 4, 0, 0.4], [0.3, 1.6, 0, -0.35]].map((q, i) => <mesh key={i} position={[q[0], q[1], q[2]]} rotation={[0, 0, q[3]]}><boxGeometry args={[0.22, 2.8, 0.22]} /><meshBasicMaterial color={(Math.floor(t * 20) % 2) ? "#fff7a8" : "#ffffff"} /></mesh>)}<pointLight position={[0, 4, 1]} intensity={40} distance={30} color="#fff7c0" /></>);
       case "moon": return (<><mesh position={[0, 1, 0]}><icosahedronGeometry args={[1, 2]} /><meshStandardMaterial color={c ?? "#d8d4c8"} emissive="#3a3830" {...flat} /></mesh>{[[0.5, 1.4, 0.75], [-0.4, 0.7, 0.85], [0.1, 0.4, 0.95], [-0.6, 1.5, 0.7]].map((q, i) => <mesh key={i} position={[q[0], q[1], q[2]]}><sphereGeometry args={[0.16 + (i % 2) * 0.08, 6, 6]} /><meshStandardMaterial color="#9e998c" {...flat} /></mesh>)}</>);
       case "earth": return (<><mesh position={[0, 1, 0]}><icosahedronGeometry args={[1, 2]} /><meshStandardMaterial color={c ?? "#2f7fd6"} {...flat} /></mesh>{[[0.4, 0.4, 0.8], [-0.5, -0.2, 0.8], [0.2, -0.5, 0.9]].map((q, i) => { const n = Math.hypot(q[0], q[1], q[2]) / 0.86; return <mesh key={i} position={[q[0] / n, 1 + q[1] / n, q[2] / n]}><icosahedronGeometry args={[0.3, 0]} /><meshStandardMaterial color="#4caf50" {...flat} /></mesh>; })}</>);
       default: return <Box p={[0, 0.5, 0]} s={[1, 1, 1]} c={c ?? "#c49a6c"} />;
     }
   })();
-  return <group position={p} scale={s} rotation={[0, (o.spin ?? 0) * t, 0]}>{body}</group>;
+  return <group position={p} scale={s} rotation={[0, (o.rotY ?? 0) + (o.spin ?? 0) * t, 0]}>{body}</group>;
 };
 
 // Meteor: rock + glowing fireball + a long trail pointing back along its path, so it reads even far away.
@@ -345,6 +362,8 @@ const Overlays: React.FC<{ list: LpOverlay[] }> = ({ list }) => {
           case "stamp": return <Stamp key={i} text={o.text} at={Math.round(o.at * fps)} />;
           case "counter": return <Counter key={i} text={o.text} at={o.at ?? 0} />;
           case "choice": return <Choice key={i} {...o} />;
+          case "tag": return <Tag key={i} {...o} />;
+          case "num": return <BigNum key={i} {...o} />;
           default: return null;
         }
       })}
@@ -370,16 +389,27 @@ export const LpSceneView: React.FC<{ spec: LpSpec; words?: { w: string; t: numbe
   const dc = DEFAULT_CAM[set] ?? { from: [0.8, 2.0, 6.5] as V3, look: [0, 1.4, 0] as V3 };
   const from = spec.cam?.from ?? dc.from;
   const to = spec.cam?.to ?? (spec.cam?.from ? spec.cam.from : ([from[0] * 0.8, from[1], from[2] * 0.72] as V3));
-  const pos = lerp3(from, to, ease(t, 0, durationInFrames / fps));
+  let pos = lerp3(from, to, ease(t, 0, durationInFrames / fps));
+  let look = spec.cam?.look ?? dc.look;
+  let fov = spec.cam?.fov ?? dc.fov ?? 45;
+  if (spec.shots?.length) {
+    const k = spec.shots.reduce((a, s, i) => (t >= s.at ? i : a), 0);
+    const sh = spec.shots[k];
+    const end = spec.shots[k + 1]?.at ?? durationInFrames / fps;
+    pos = lerp3(sh.from, sh.to ?? sh.from, ease(t, sh.at, end));
+    look = sh.look ?? look;
+    fov = sh.fov ?? fov;
+  }
+  const mundo = useMundo();
   const sh = spec.cam?.shake;
   const amp = sh && t > sh[0] && t < sh[1] ? sh[2] : 0;
   const shk: V3 = [Math.sin(f * 2.1) * amp, Math.cos(f * 2.7) * amp, 0];
   const speaking = !words?.length || words.some((w, i) => t >= w.t && t < (words[i + 1]?.t ?? w.t + 0.4) && t < w.t + 0.55);
   return (
-    <AbsoluteFill style={{ background: SKY[set] ?? "#3b2a22" }}>
-      <ThreeCanvas width={width} height={height}>
-        <Cam pos={[pos[0] + shk[0], pos[1] + shk[1], pos[2]]} target={spec.cam?.look ?? dc.look} fov={spec.cam?.fov ?? dc.fov ?? 45} />
-        {set === "bed" || set === "room" || set === "office" || set === "kitchen" ? (
+    <AbsoluteFill style={{ background: mundo && set !== "space" && set !== "night" ? MUNDO_SKY : SKY[set] ?? "#3b2a22" }}>
+      <ThreeCanvas width={width} height={height} shadows>
+        <Cam pos={[pos[0] + shk[0], pos[1] + shk[1], pos[2]]} target={look} fov={fov} />
+        {mundo ? <MundoLights /> : set === "bed" || set === "room" || set === "office" || set === "kitchen" ? (
           <><ambientLight intensity={0.65} /><directionalLight position={[2, 8, 5]} intensity={1.8} color="#fff1dc" /></>
         ) : set === "space" || set === "night" ? (
           <><ambientLight intensity={0.5} /><directionalLight position={[5, 6, 5]} intensity={1.6} color="#cfd8ff" /></>
@@ -387,6 +417,7 @@ export const LpSceneView: React.FC<{ spec: LpSpec; words?: { w: string; t: numbe
         <Set set={set} moon={spec.moon} />
         {(spec.objects ?? []).map((o, i) => <Obj key={i} o={o} t={t} />)}
         {(spec.cast ?? []).map((c, i) => <Actor key={i} c={c} t={t} f={f} speaking={speaking} i={i} />)}
+        {mundo ? <ShadowAll /> : null}
       </ThreeCanvas>
       <Overlays list={spec.overlays ?? []} />
     </AbsoluteFill>

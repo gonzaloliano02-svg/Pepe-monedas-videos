@@ -487,3 +487,12 @@ is ~2.4 tall; camera default looks at the origin).
   AI-image scenes ("type": "ai", SDXL images, AI thumbnails) in ANY video: Shorts, teasers or
   long-form. Only low-poly "lp" scenes and the cartoon style. The VIRAL V3 sections below are
   kept for history only.
+
+## LOOK "MUNDO" (owner reference 2026-12-10: "quiero que los vídeos sean como este")
+Episode field `"look": "mundo"` on a vertical `story` with `lp` scenes:
+- one coherent 3D world (`set: "coast"` = headland, stone plaza, sea, lighthouse) at golden hour with real shadows;
+- captions at the TOP: the whole sentence chunk, grey -> white as spoken; scene `keys` = words painted in colour;
+- `shots: [{at, from, to?, look?, fov?}]` = hard cuts inside one line (aim for a cut every ~1.5 s, mix wide shots where Pepe is small with medium shots; for a 1080x1920 frame keep the camera >= ~5.5 m from Pepe for a waist-up shot);
+- overlays `tag` (tilted pill with coloured border) and `num` (big counting number + unit);
+- props `table`, `chair`, `sign`, `lighthouse`, `balance` (tilt [from,to,at,end]), `tape` (len, unroll);
+- script: open with a stacked absurd situation ("¿Sabías que si un sábado por la tarde, en …"), real conservative fact, last line "Sígueme para más datos.", ~20–25 s.
