@@ -335,3 +335,4 @@
 - Long-form de hoy NO hecho: pendiente decidir con el dueño si se narra con Juanjo (consume créditos ElevenLabs ~10 min de voz).
 - Hipopótamo (11-b) publicado 12-10: YT vDOUpjdxNUM, TikTok 7717698111451303207. Rayo TikTok 7717713992000490791.
 - 08:05Z YouTube subidos: DAMp5iKoR9w (rayo, 10:00), eChQ3lpbrTc (tren, 12:00), dqoqOxwDUNM (meteorito, 16:00). Estado vidIQ "completed" sin scheduledFor: verificar si respetó la hora.
+- Dueño 2026-12-11: vídeo largo PAUSADO (no con Juanjo). Solo Shorts hasta nuevo aviso.
