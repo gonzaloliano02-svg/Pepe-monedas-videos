@@ -328,3 +328,9 @@
 - 12-09: se cortó otra vez en la primera llamada a vidIQ; no se publicó nada ese día.
 - 12-10 (cuota del 12-10): teaser sin humanos https://www.youtube.com/watch?v=B_HcozhpPn8 (10:00), arenas movedizas https://www.youtube.com/watch?v=lm1BKb1-pNg (12:00) + TikTok 12:00 programado (postId 4c22e1da-9e4d-48bc-8002-79c8687ef56a), rayo L1 https://www.youtube.com/watch?v=ciqf6BaIyQM (16:00, miniatura, capítulos+fuentes; postId bb05a73a-1827-4f28-827e-21fc7437979e).
 - 12-10 ~09:50Z: la sesión pasó a un CONTENEDOR NUEVO. Se perdieron videos/, build/ y voices/owner/ (la voz clonada del dueño y su copia de seguridad en /root/.claude no están en el repo). Los Shorts 12-09 a (copiloto) y c (teaser rayo) no se habían subido a vidIQ y se han perdido; sus guiones siguen en episodes/. Hace falta que el dueño reenvíe la nota de voz (ref_animado.wav) antes de volver a generar vídeos con su voz.
+
+## 2026-12-11 (look "mundo" + voz ElevenLabs Juanjo)
+- Fórmula "humor básico" (owner 12-10): hipótesis absurda + datos reales visuales + remate obvio.
+- Shorts: d chicle (TikTok 10:00), e tren (YT+TikTok 12:00), f meteorito (YT 16:00, TikTok 18:00). YouTube 10:00: rayo (2026-12-11-c, ya en TikTok el 12-10).
+- Long-form de hoy NO hecho: pendiente decidir con el dueño si se narra con Juanjo (consume créditos ElevenLabs ~10 min de voz).
+- Hipopótamo (11-b) publicado 12-10: YT vDOUpjdxNUM, TikTok 7717698111451303207. Rayo TikTok 7717713992000490791.
