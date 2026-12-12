@@ -340,5 +340,5 @@
 ## 2026-12-12
 - Shorts nuevos (mundo, Juanjo): a moneda (18.9 s), b granizo (19.8 s), c Luna (22.9 s). QA: picos −1.3/−1.3/−1.4 dB, ASR correcto (salvo "granito"/"venidor", fallo del ASR).
 - TikTok programado (vidIQ "scheduled"): moneda 10:00, granizo 12:00, Luna 18:00 Madrid.
-- YouTube: borradores listos (chicle 10:00, moneda 12:00, granizo 16:00); se publican después de las 08:00Z (cuota). Luna irá a YouTube mañana.
+- YouTube subidos 08:08Z (vidIQ "completed", publishAt pedido 10:00/12:00/16:00 Madrid): chicle qUmuDtQuLsQ, moneda thDESVqHHlc, granizo uasmTGffS7g. Cuota agotada hasta 2026-12-13 08:00Z. Luna (upload 8fe50ec9) → YouTube mañana.
 - Posts vidIQ: moneda 72a3927a, granizo 7098efc4, Luna 282bba76, chicle-YT e9f7e866.
