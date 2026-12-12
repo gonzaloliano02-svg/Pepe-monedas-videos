@@ -1,0 +1,240 @@
+{
+ "format": "story",
+ "vertical": true,
+ "look": "mundo",
+ "scenePad": 0.1,
+ "id": "2026-12-12-reto",
+ "title": "¿Pillas la MONEDA antes de que toque el suelo? 🪙⏸️",
+ "description": "Pon pausa justo cuando se le escape de la mano a Pepe. ¿A cuántos centímetros del suelo la has parado? 👇\n\nDato real: la moneda cae en caída libre (1,3 m tarda unos 0,5 segundos), y el tiempo de reacción medio de una persona ronda 0,2–0,25 s. La segunda caída va a cámara lenta ×1,5 para que se pueda jugar.\n\nVídeo creado con ayuda de IA.",
+ "tags": [
+  "reto",
+  "reflejos",
+  "pon pausa",
+  "juego",
+  "curiosidades",
+  "shorts"
+ ],
+ "scenes": [
+  {
+   "type": "lp",
+   "narration": "Se le cae la moneda a Pepe. ¿La pillas antes de que toque el suelo?",
+   "keys": [
+    "moneda",
+    "Pepe.",
+    "pillas",
+    "suelo?"
+   ],
+   "lp": {
+    "set": "coast",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       2
+      ],
+      "armUp": 0.55,
+      "look": [
+       0.5,
+       -0.3
+      ],
+      "scared": 2.4
+     }
+    ],
+    "objects": [
+     {
+      "kind": "coin",
+      "from": [
+       0.62,
+       1.42,
+       2.85
+      ],
+      "scale": 0.32,
+      "color": "#f2c230",
+      "drop": [
+       1.0,
+       3.5,
+       130
+      ]
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "drop",
+      "at": 1.0,
+      "slow": 3.5,
+      "h0": 130,
+      "y": 1610
+     }
+    ],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       1.9,
+       1.5,
+       7.4
+      ],
+      "to": [
+       1.8,
+       1.45,
+       7.0
+      ],
+      "look": [
+       0.3,
+       1.05,
+       2.2
+      ],
+      "fov": 46
+     }
+    ]
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Pon pausa justo cuando se le escape de la mano.",
+   "keys": [
+    "pausa",
+    "escape",
+    "mano."
+   ],
+   "hold": 3.2,
+   "lp": {
+    "set": "coast",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       2
+      ],
+      "armUp": 0.55,
+      "look": [
+       0.6,
+       -0.2
+      ]
+     }
+    ],
+    "objects": [
+     {
+      "kind": "coin",
+      "from": [
+       0.62,
+       1.42,
+       2.85
+      ],
+      "scale": 0.32,
+      "color": "#f2c230",
+      "drop": [
+       "E+1.4",
+       1.5,
+       130
+      ]
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "pause",
+      "at": 0.5,
+      "end": "E+0.3"
+     },
+     {
+      "kind": "drop",
+      "at": "E+1.4",
+      "slow": 1.5,
+      "h0": 130,
+      "y": 1610
+     }
+    ],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       1.9,
+       1.5,
+       7.4
+      ],
+      "to": [
+       1.8,
+       1.45,
+       7.0
+      ],
+      "look": [
+       0.3,
+       1.05,
+       2.2
+      ],
+      "fov": 46
+     }
+    ]
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "¿A cuántos centímetros del suelo la has parado? Dímelo en comentarios.",
+   "keys": [
+    "centímetros",
+    "parado?",
+    "comentarios."
+   ],
+   "hold": 0.6,
+   "lp": {
+    "set": "coast",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "armUp": 0,
+      "look": [
+       0,
+       0.4
+      ],
+      "brows": -1
+     }
+    ],
+    "objects": [
+     {
+      "kind": "coin",
+      "from": [
+       0.9,
+       0,
+       1.2
+      ],
+      "scale": 0.32,
+      "color": "#f2c230"
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "ranks",
+      "at": 0.4
+     }
+    ],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       0,
+       1.2,
+       9
+      ],
+      "to": [
+       0,
+       1.3,
+       8.6
+      ],
+      "look": [
+       0,
+       4.6,
+       0
+      ],
+      "fov": 50
+     }
+    ]
+   }
+  }
+ ]
+}

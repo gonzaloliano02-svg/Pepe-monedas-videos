@@ -342,3 +342,4 @@
 - TikTok programado (vidIQ "scheduled"): moneda 10:00, granizo 12:00, Luna 18:00 Madrid.
 - YouTube subidos 08:08Z (vidIQ "completed", publishAt pedido 10:00/12:00/16:00 Madrid): chicle qUmuDtQuLsQ, moneda thDESVqHHlc, granizo uasmTGffS7g. Cuota agotada hasta 2026-12-13 08:00Z. Luna (upload 8fe50ec9) → YouTube mañana.
 - Posts vidIQ: moneda 72a3927a, granizo 7098efc4, Luna 282bba76, chicle-YT e9f7e866.
+- Dueño 18:4x: le mola el formato interactivo ("pon pausa"). Nuevo formato RETO: drop (caída libre real), HUD cm/s/rango, icono pausa, tabla de rangos, "hold" + tiempos "E+x" en build_episode. Primer reto: 2026-12-12-reto (moneda, 14.6 s, pico −1.1 dB, ASR OK) → TikTok 21:00 Madrid programado (post 8cf1e5f4). YouTube mañana (upload a2762fbb). Tarea diaria actualizada: reto ~cada 3 días (próximo 12-15).

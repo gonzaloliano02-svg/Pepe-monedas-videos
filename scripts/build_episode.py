@@ -468,7 +468,17 @@ def build_story(ep: dict, adir: Path) -> None:
                 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(wav), "-af", f"atempo={tempo}", str(fast)], check=True)
             secs = secs / tempo
             sc["audio"] = f"episodes/{eid}/t{i}.wav"
-        pad = float(ep.get("scenePad", 0.6))
+        pad = float(ep.get("scenePad", 0.6)) + float(sc.get("hold", 0))
+        if "lp" in sc:  # "E+0.8" = 0.8 s after the voice ends (reflex games: a silent beat before the drop)
+            def _rel(v, end=secs):
+                if isinstance(v, str) and v.startswith("E"):
+                    return round(end + float(v[1:] or 0), 3)
+                if isinstance(v, list):
+                    return [_rel(x) for x in v]
+                if isinstance(v, dict):
+                    return {k: _rel(x) for k, x in v.items()}
+                return v
+            sc["lp"] = _rel(sc["lp"])
         sc["durationInFrames"] = int(math.ceil(max(secs + pad, STORY_MIN[sc["type"]]) * fps))
         total += sc["durationInFrames"]
     print(f"narration {total / fps / 60:.1f} min, {len(ep['scenes'])} scenes", flush=True)

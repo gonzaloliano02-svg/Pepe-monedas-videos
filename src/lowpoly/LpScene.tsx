@@ -19,6 +19,7 @@ export type LpCast = {
   rot?: number; // facing, radians (0 = towards camera)
   talk?: boolean | [number, number][]; // true = while the narration speaks; or time ranges
   wave?: [number, number];
+  armUp?: number; // 0..1 right arm held forward/up (no waving), e.g. holding a coin
   look?: [number, number];
   brows?: number;
   scared?: number; // time when he jumps back scared
@@ -49,6 +50,7 @@ export type LpObject = {
   spin?: number;
   color?: string;
   appear?: number;
+  drop?: [number, number, number]; // free fall: [start s, slow-motion factor, real height cm]; y follows 0.5·g·t² to the floor
 };
 export type LpOverlay =
   | { kind: "badge"; text: string; at: number; y?: number; color?: string }
@@ -58,7 +60,10 @@ export type LpOverlay =
   | { kind: "choice"; a: string; b: string; at: number; pick?: "a" | "b"; pickAt?: number }
   | { kind: "label"; text: string; at: number; y?: number }
   | { kind: "tag"; text: string; at: number; x?: number; y?: number; color?: string; tilt?: number }
-  | { kind: "num"; value: number; unit: string; at: number; x?: number; y?: number; color?: string; decimals?: number; dur?: number };
+  | { kind: "num"; value: number; unit: string; at: number; x?: number; y?: number; color?: string; decimals?: number; dur?: number }
+  | { kind: "drop"; at: number; slow?: number; h0: number; y?: number; from?: number }
+  | { kind: "pause"; at: number; end?: number }
+  | { kind: "ranks"; at: number; h0?: number };
 export type LpSpec = {
   set?: "coast" | "tracks" | "bed" | "room" | "street" | "field" | "desert" | "kitchen" | "beach" | "space" | "office" | "night";
   cam?: { from?: V3; to?: V3; look?: V3; fov?: number; shake?: [number, number, number] };
@@ -216,7 +221,16 @@ const SKY: Record<string, string> = {
 const Obj: React.FC<{ o: LpObject; t: number }> = ({ o, t }) => {
   if (o.appear !== undefined && t < o.appear) return null;
   const k = o.to ? ease(t, o.move?.[0] ?? 0, o.move?.[1] ?? 2) : 0;
-  const p = o.to ? lerp3(o.from, o.to, k) : o.from;
+  let p = o.to ? lerp3(o.from, o.to, k) : o.from;
+  let dropRot = 0;
+  if (o.drop) {
+    const [d0, slow, h0] = o.drop;
+    const cm = dropCm(t, d0, slow, h0);
+    p = [p[0], p[1] * (cm / h0), p[2]];
+    const T = Math.sqrt((2 * h0) / 981);
+    const rate = (Math.max(1, Math.round((5 * T) / Math.PI)) * Math.PI) / T; // whole half-turns: lands facing the camera
+    dropRot = t > d0 ? Math.min((t - d0) / slow, T) * rate : 0;
+  }
   let s = o.scale ?? 1;
   if (o.grow) s *= interpolate(t, [o.grow[1], o.grow[2]], [o.grow[0], 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   if (o.appear !== undefined) s *= Math.min(1, (t - o.appear) * 6);
@@ -268,7 +282,7 @@ const Obj: React.FC<{ o: LpObject; t: number }> = ({ o, t }) => {
   })();
   const ld = o.land !== undefined && t > o.land && t < o.land + 0.45 ? Math.sin(((t - o.land) / 0.45) * Math.PI) : 0;
   return (
-    <group position={p} scale={[s * (1 + ld * 0.18), s * (1 - ld * 0.25), s * (1 + ld * 0.18)]} rotation={[0, (o.rotY ?? 0) + (o.spin ?? 0) * t, o.rotZ ?? 0]}>
+    <group position={p} scale={[s * (1 + ld * 0.18), s * (1 - ld * 0.25), s * (1 + ld * 0.18)]} rotation={[0, (o.rotY ?? 0) + (o.spin ?? 0) * t + dropRot, o.rotZ ?? 0]}>
       {body}
       {o.land !== undefined && t > o.land && t < o.land + 1.2 ? Array.from({ length: 10 }).map((_, j) => { const e = (t - o.land!) / 1.2; const a = j * 0.63; return <mesh key={j} position={[Math.cos(a) * (2 + e * 3), 0.4 + e * 0.6, Math.sin(a) * (2 + e * 3)]} scale={0.6 + e}><icosahedronGeometry args={[0.5, 0]} /><meshStandardMaterial color="#e9dfcf" transparent opacity={0.9 * (1 - e)} {...flat} /></mesh>; }) : null}
     </group>
@@ -309,7 +323,7 @@ const Actor: React.FC<{ c: LpCast; t: number; f: number; speaking: boolean; i: n
   const x = start[0] + ((c.to?.[0] ?? start[0]) - start[0]) * k;
   const z = start[1] + ((c.to?.[1] ?? start[1]) - start[1]) * k;
   const rot = c.rot ?? (walking ? Math.atan2((c.to![0] - start[0]), (c.to![1] - start[1])) : 0);
-  const wave = c.wave ? ease(t, c.wave[0], c.wave[0] + 0.3) * (1 - ease(t, c.wave[1] - 0.3, c.wave[1])) : 0;
+  const wave = c.wave ? ease(t, c.wave[0], c.wave[0] + 0.3) * (1 - ease(t, c.wave[1] - 0.3, c.wave[1])) : (c.armUp ?? 0);
   const jumpY = c.jump !== undefined && t > c.jump && t < c.jump + 0.6 ? Math.sin(((t - c.jump) / 0.6) * Math.PI) * 0.8 : 0;
   const scared = c.scared !== undefined && t > c.scared;
   const scaredK = scared ? Math.min(1, (t - c.scared!) * 5) : 0;
@@ -333,6 +347,91 @@ const Actor: React.FC<{ c: LpCast; t: number; f: number; speaking: boolean; i: n
     <group position={[x, jumpY, z - scaredK * 0.5]} rotation={[scaredK * -0.15, rot, 0]} scale={[sc0 * (1 + sq * 0.9), sc0 * (1 - sq * 0.9), sc0 * (1 + sq * 0.9)]}>
       {p}
     </group>
+  );
+};
+
+// ---------- reflex game ("pon pausa") ----------
+// Real free fall in cm: what is left above the floor `t` s into the scene (slow = playback slow-motion).
+export const dropCm = (t: number, at: number, slow: number, h0: number) => {
+  if (t <= at) return h0;
+  const te = (t - at) / slow;
+  return Math.max(0, h0 - 0.5 * 981 * te * te);
+};
+const RANKS: [number, number, string, string][] = [
+  [90, 999, "Reflejos de ninja", "#3ddc84"],
+  [50, 90, "Salvada", "#b8e04a"],
+  [15, 50, "Por los pelos", "#ffd23f"],
+  [1, 15, "Rozando el suelo", "#ff9f1c"],
+  [0, 1, "Debajo del sofá", "#ff4d5e"],
+];
+const rankOf = (cm: number) => RANKS.find(([a, b]) => cm >= a && cm < b) ?? RANKS[RANKS.length - 1];
+
+const DropHud: React.FC<{ at: number; slow?: number; h0: number; y?: number; from?: number }> = ({ at, slow = 1, h0, y = 1290, from = 0 }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const t = f / fps;
+  if (t < from) return null;
+  const cm = dropCm(t, at, slow, h0);
+  const T = Math.sqrt((2 * h0) / 981);
+  const secs = t <= at ? 0 : Math.min((t - at) / slow, T);
+  const [, , label, color] = rankOf(Math.round(cm));
+  const barTop = 430, barH = 900;
+  const mark = barTop + barH * (1 - cm / h0);
+  return (
+    <>
+      <div style={{ position: "absolute", left: 46, top: barTop, width: 16, height: barH, borderRadius: 8, background: "rgba(20,22,36,0.55)" }} />
+      <div style={{ position: "absolute", left: 46, top: mark, width: 16, height: barTop + barH - mark, borderRadius: 8, background: color }} />
+      <div style={{ position: "absolute", left: 26, top: mark - 4, width: 56, height: 8, borderRadius: 4, background: "#fff" }} />
+      <div style={{ position: "absolute", left: 540, top: y, transform: "translate(-50%,-50%)" }}>
+        <div style={{ padding: "8px 34px 14px", borderRadius: 24, background: "rgba(20,22,36,0.92)", border: `7px solid ${color}`, boxShadow: `0 0 28px ${color}88`, minWidth: 420 }}>
+          <div style={{ display: "flex", alignItems: "baseline", gap: 14, justifyContent: "center" }}>
+            <span style={{ fontFamily: FONT_DISPLAY, fontSize: 120, color: "#fff", lineHeight: 1 }}>{Math.round(cm)}</span>
+            <span style={{ fontFamily: FONT_DISPLAY, fontSize: 52, color: "#fff" }}>cm</span>
+            <span style={{ fontFamily: FONT_DISPLAY, fontSize: 44, color: "#aab", marginLeft: 16, whiteSpace: "nowrap" }}>{secs.toFixed(2).replace(".", ",")} s</span>
+          </div>
+          <div style={{ fontFamily: FONT_DISPLAY, fontSize: 56, color, textAlign: "center", marginTop: 2 }}>{label}</div>
+        </div>
+      </div>
+    </>
+  );
+};
+
+const PauseIcon: React.FC<{ at: number; end?: number }> = ({ at, end = 999 }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const t = f / fps;
+  if (t < at || t > end) return null;
+  const pulse = 1 + 0.08 * Math.sin((t - at) * 7);
+  const s = Math.min(1, (t - at) * 6) * pulse;
+  return (
+    <div style={{ position: "absolute", left: 780, top: 760, width: 190, height: 190, borderRadius: 95, background: "rgba(255,255,255,0.95)",
+      transform: `translate(-50%,-50%) scale(${s})`, display: "flex", alignItems: "center", justifyContent: "center", gap: 26, boxShadow: "0 10px 30px rgba(0,0,0,0.35)" }}>
+      <div style={{ width: 34, height: 92, borderRadius: 8, background: "#151726" }} />
+      <div style={{ width: 34, height: 92, borderRadius: 8, background: "#151726" }} />
+    </div>
+  );
+};
+
+const RankTable: React.FC<{ at: number }> = ({ at }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const t = f / fps;
+  if (t < at) return null;
+  const rows = [...RANKS];
+  return (
+    <div style={{ position: "absolute", left: 0, right: 0, top: 560, display: "flex", flexDirection: "column", alignItems: "center", gap: 26 }}>
+      {rows.map(([a, b, label, color], i) => {
+        const k = Math.max(0, Math.min(1, (t - at - i * 0.12) * 5));
+        const range = a === 0 ? "0 cm" : b > 200 ? `+${a} cm` : `${a}–${b} cm`;
+        return (
+          <div key={i} style={{ opacity: k, transform: `translateX(${(1 - k) * -60}px)`, display: "flex", gap: 30, alignItems: "center", width: 960, whiteSpace: "nowrap",
+            padding: "14px 34px", borderRadius: 22, background: "rgba(20,22,36,0.9)", border: `6px solid ${color}` }}>
+            <span style={{ fontFamily: FONT_DISPLAY, fontSize: 58, color: "#fff", width: 270 }}>{range}</span>
+            <span style={{ fontFamily: FONT_DISPLAY, fontSize: 58, color }}>{label}</span>
+          </div>
+        );
+      })}
+    </div>
   );
 };
 
@@ -381,6 +480,9 @@ const Overlays: React.FC<{ list: LpOverlay[] }> = ({ list }) => {
           case "choice": return <Choice key={i} {...o} />;
           case "tag": return <Tag key={i} {...o} />;
           case "num": return <BigNum key={i} {...o} />;
+          case "drop": return <DropHud key={i} {...o} />;
+          case "pause": return <PauseIcon key={i} {...o} />;
+          case "ranks": return <RankTable key={i} at={o.at} />;
           default: return null;
         }
       })}
