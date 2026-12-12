@@ -1,0 +1,873 @@
+{
+ "format": "story",
+ "vertical": true,
+ "look": "mundo",
+ "scenePad": 0.1,
+ "id": "2026-12-12-b",
+ "title": "¿Y si te pilla una tormenta de GRANIZO? 🧊",
+ "description": "¿Y si te pilla una tormenta de granizo? 🧊\n\nDatos reales: en tormentas fuertes caen piedras de granizo de más de 10 cm, más grandes que una naranja (en España se han visto en Cataluña en 2022), y las grandes pueden caer a más de 100 km/h. Con granizo grande, lo seguro es meterse bajo techo, no un paraguas. Lo de las galletas da igual.\n\nVídeo creado con ayuda de IA.",
+ "tags": [
+  "granizo",
+  "tormenta",
+  "curiosidades",
+  "humor",
+  "datos",
+  "shorts"
+ ],
+ "scenes": [
+  {
+   "type": "lp",
+   "narration": "¿Sabías que si mojas las galletas en el café,",
+   "keys": [
+    "mojas",
+    "galletas",
+    "café,"
+   ],
+   "lp": {
+    "set": "coast",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       -0.6,
+       2
+      ],
+      "brows": -1,
+      "look": [
+       0.6,
+       -0.6
+      ]
+     }
+    ],
+    "objects": [
+     {
+      "kind": "table",
+      "from": [
+       0.5,
+       0,
+       2.5
+      ]
+     },
+     {
+      "kind": "plate",
+      "from": [
+       0.5,
+       1.04,
+       2.6
+      ],
+      "color": "#c98b4a"
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "tag",
+      "text": "GALLETAS EN EL CAFÉ",
+      "at": 0.8,
+      "y": 1400,
+      "color": "#ffd23f",
+      "tilt": -3
+     }
+    ],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       0,
+       2.1,
+       7.2
+      ],
+      "to": [
+       0,
+       2.0,
+       6.4
+      ],
+      "look": [
+       0,
+       1.35,
+       2
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "y un miércoles por la tarde, en un pueblo de Teruel,",
+   "keys": [
+    "miércoles",
+    "tarde,",
+    "Teruel,"
+   ],
+   "lp": {
+    "set": "coast",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       2
+      ],
+      "brows": -0.4
+     }
+    ],
+    "objects": [
+     {
+      "kind": "house",
+      "from": [
+       -4,
+       0,
+       -3
+      ],
+      "scale": 0.8
+     },
+     {
+      "kind": "house",
+      "from": [
+       4,
+       0,
+       -5
+      ],
+      "scale": 0.8
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "tag",
+      "text": "MIÉRCOLES",
+      "at": 0.3,
+      "y": 1300,
+      "color": "#ffd23f",
+      "tilt": -3
+     },
+     {
+      "kind": "tag",
+      "text": "TERUEL",
+      "at": 1.9,
+      "y": 1470,
+      "color": "#4cc3ff"
+     }
+    ],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       0.6,
+       2.1,
+       8.5
+      ],
+      "to": [
+       0.4,
+       2.0,
+       7.6
+      ],
+      "look": [
+       0,
+       1.3,
+       2
+      ],
+      "fov": 42
+     },
+     {
+      "at": 1.8,
+      "from": [
+       0,
+       6,
+       18
+      ],
+      "to": [
+       0,
+       5,
+       15
+      ],
+      "look": [
+       0,
+       1.5,
+       -2
+      ],
+      "fov": 45
+     }
+    ]
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "te pilla una tormenta de granizo,",
+   "keys": [
+    "tormenta",
+    "granizo,"
+   ],
+   "lp": {
+    "set": "coast",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       2
+      ],
+      "scared": 0.6
+     }
+    ],
+    "objects": [
+     {
+      "kind": "ball",
+      "from": [
+       -2,
+       26,
+       1
+      ],
+      "to": [
+       -2,
+       0.2,
+       1
+      ],
+      "move": [
+       0.1,
+       0.9
+      ],
+      "color": "#eef6ff",
+      "scale": 0.35
+     },
+     {
+      "kind": "ball",
+      "from": [
+       1.5,
+       30,
+       0
+      ],
+      "to": [
+       1.5,
+       0.2,
+       0
+      ],
+      "move": [
+       0.28,
+       1.08
+      ],
+      "color": "#eef6ff",
+      "scale": 0.35
+     },
+     {
+      "kind": "ball",
+      "from": [
+       0.6,
+       34,
+       3
+      ],
+      "to": [
+       0.6,
+       0.2,
+       3
+      ],
+      "move": [
+       0.45999999999999996,
+       1.26
+      ],
+      "color": "#eef6ff",
+      "scale": 0.35
+     },
+     {
+      "kind": "ball",
+      "from": [
+       -1,
+       26,
+       -1
+      ],
+      "to": [
+       -1,
+       0.2,
+       -1
+      ],
+      "move": [
+       0.64,
+       1.44
+      ],
+      "color": "#eef6ff",
+      "scale": 0.35
+     },
+     {
+      "kind": "ball",
+      "from": [
+       2.4,
+       30,
+       2
+      ],
+      "to": [
+       2.4,
+       0.2,
+       2
+      ],
+      "move": [
+       0.82,
+       1.62
+      ],
+      "color": "#eef6ff",
+      "scale": 0.35
+     },
+     {
+      "kind": "ball",
+      "from": [
+       -2.6,
+       34,
+       3
+      ],
+      "to": [
+       -2.6,
+       0.2,
+       3
+      ],
+      "move": [
+       0.9999999999999999,
+       1.7999999999999998
+      ],
+      "color": "#eef6ff",
+      "scale": 0.35
+     },
+     {
+      "kind": "ball",
+      "from": [
+       0.2,
+       26,
+       0.5
+      ],
+      "to": [
+       0.2,
+       0.2,
+       0.5
+      ],
+      "move": [
+       1.1800000000000002,
+       1.98
+      ],
+      "color": "#eef6ff",
+      "scale": 0.35
+     },
+     {
+      "kind": "ball",
+      "from": [
+       1.2,
+       30,
+       4
+      ],
+      "to": [
+       1.2,
+       0.2,
+       4
+      ],
+      "move": [
+       1.36,
+       2.16
+      ],
+      "color": "#eef6ff",
+      "scale": 0.35
+     },
+     {
+      "kind": "ball",
+      "from": [
+       -0.6,
+       34,
+       2.6
+      ],
+      "to": [
+       -0.6,
+       0.2,
+       2.6
+      ],
+      "move": [
+       1.54,
+       2.34
+      ],
+      "color": "#eef6ff",
+      "scale": 0.35
+     },
+     {
+      "kind": "ball",
+      "from": [
+       2.8,
+       26,
+       -1
+      ],
+      "to": [
+       2.8,
+       0.2,
+       -1
+      ],
+      "move": [
+       1.72,
+       2.52
+      ],
+      "color": "#eef6ff",
+      "scale": 0.35
+     }
+    ],
+    "overlays": [],
+    "cam": {
+     "shake": [
+      0.6,
+      2.0,
+      0.08
+     ]
+    },
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       0.5,
+       2.6,
+       10
+      ],
+      "to": [
+       0.5,
+       2.6,
+       9
+      ],
+      "look": [
+       0,
+       2.5,
+       1
+      ],
+      "fov": 50
+     }
+    ]
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "con piedras más grandes que una naranja,",
+   "keys": [
+    "grandes",
+    "naranja,"
+   ],
+   "lp": {
+    "set": "coast",
+    "cast": [],
+    "objects": [
+     {
+      "kind": "ball",
+      "from": [
+       -1.2,
+       0,
+       0
+      ],
+      "color": "#eef6ff",
+      "scale": 1.6
+     },
+     {
+      "kind": "ball",
+      "from": [
+       1.3,
+       0,
+       0
+      ],
+      "color": "#ff9f1c",
+      "scale": 1.1
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "tag",
+      "text": "> 🍊",
+      "at": 0.6,
+      "y": 1430,
+      "color": "#ff9f1c",
+      "tilt": 3
+     },
+     {
+      "kind": "tag",
+      "text": "+10 CM",
+      "at": 1.6,
+      "y": 1540,
+      "color": "#4cc3ff",
+      "tilt": -3
+     }
+    ],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       0,
+       1.6,
+       6
+      ],
+      "to": [
+       0,
+       1.5,
+       5.2
+      ],
+      "look": [
+       0,
+       0.9,
+       0
+      ],
+      "fov": 45
+     }
+    ]
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "que pueden caer a más de cien kilómetros por hora,",
+   "keys": [
+    "cien",
+    "hora,"
+   ],
+   "lp": {
+    "set": "coast",
+    "cast": [],
+    "objects": [
+     {
+      "kind": "ball",
+      "from": [
+       -6,
+       22,
+       -4
+      ],
+      "to": [
+       1,
+       0.3,
+       1
+      ],
+      "move": [
+       0.2,
+       1.6
+      ],
+      "color": "#eef6ff",
+      "scale": 0.9,
+      "land": 1.6
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "num",
+      "value": 100,
+      "unit": "km/h",
+      "at": 0.6,
+      "y": 1430,
+      "color": "#ffd23f",
+      "dur": 0.8
+     }
+    ],
+    "cam": {
+     "shake": [
+      1.6,
+      2.0,
+      0.2
+     ]
+    },
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       3,
+       3,
+       11
+      ],
+      "to": [
+       3,
+       3,
+       10
+      ],
+      "look": [
+       0,
+       4,
+       0
+      ],
+      "fov": 52
+     }
+    ]
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "lo más probable es que el paraguas no te sirva de nada?",
+   "keys": [
+    "paraguas",
+    "nada?"
+   ],
+   "lp": {
+    "set": "coast",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       2
+      ],
+      "brows": -1,
+      "squash": 1.6
+     }
+    ],
+    "objects": [
+     {
+      "kind": "ball",
+      "from": [
+       -2,
+       26,
+       1
+      ],
+      "to": [
+       -2,
+       0.2,
+       1
+      ],
+      "move": [
+       0.1,
+       0.9
+      ],
+      "color": "#eef6ff",
+      "scale": 0.35
+     },
+     {
+      "kind": "ball",
+      "from": [
+       1.5,
+       30,
+       0
+      ],
+      "to": [
+       1.5,
+       0.2,
+       0
+      ],
+      "move": [
+       0.28,
+       1.08
+      ],
+      "color": "#eef6ff",
+      "scale": 0.35
+     },
+     {
+      "kind": "ball",
+      "from": [
+       0.6,
+       34,
+       3
+      ],
+      "to": [
+       0.6,
+       0.2,
+       3
+      ],
+      "move": [
+       0.45999999999999996,
+       1.26
+      ],
+      "color": "#eef6ff",
+      "scale": 0.35
+     },
+     {
+      "kind": "ball",
+      "from": [
+       -1,
+       26,
+       -1
+      ],
+      "to": [
+       -1,
+       0.2,
+       -1
+      ],
+      "move": [
+       0.64,
+       1.44
+      ],
+      "color": "#eef6ff",
+      "scale": 0.35
+     },
+     {
+      "kind": "ball",
+      "from": [
+       2.4,
+       30,
+       2
+      ],
+      "to": [
+       2.4,
+       0.2,
+       2
+      ],
+      "move": [
+       0.82,
+       1.62
+      ],
+      "color": "#eef6ff",
+      "scale": 0.35
+     },
+     {
+      "kind": "ball",
+      "from": [
+       -2.6,
+       34,
+       3
+      ],
+      "to": [
+       -2.6,
+       0.2,
+       3
+      ],
+      "move": [
+       0.9999999999999999,
+       1.7999999999999998
+      ],
+      "color": "#eef6ff",
+      "scale": 0.35
+     },
+     {
+      "kind": "ball",
+      "from": [
+       0.2,
+       26,
+       0.5
+      ],
+      "to": [
+       0.2,
+       0.2,
+       0.5
+      ],
+      "move": [
+       1.1800000000000002,
+       1.98
+      ],
+      "color": "#eef6ff",
+      "scale": 0.35
+     },
+     {
+      "kind": "ball",
+      "from": [
+       1.2,
+       30,
+       4
+      ],
+      "to": [
+       1.2,
+       0.2,
+       4
+      ],
+      "move": [
+       1.36,
+       2.16
+      ],
+      "color": "#eef6ff",
+      "scale": 0.35
+     },
+     {
+      "kind": "ball",
+      "from": [
+       -0.6,
+       34,
+       2.6
+      ],
+      "to": [
+       -0.6,
+       0.2,
+       2.6
+      ],
+      "move": [
+       1.54,
+       2.34
+      ],
+      "color": "#eef6ff",
+      "scale": 0.35
+     },
+     {
+      "kind": "ball",
+      "from": [
+       2.8,
+       26,
+       -1
+      ],
+      "to": [
+       2.8,
+       0.2,
+       -1
+      ],
+      "move": [
+       1.72,
+       2.52
+      ],
+      "color": "#eef6ff",
+      "scale": 0.35
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "tag",
+      "text": "PARAGUAS: INÚTIL",
+      "at": 0.7,
+      "y": 1430,
+      "color": "#ff5e8a",
+      "tilt": -4
+     }
+    ],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       0.5,
+       2.4,
+       9.6
+      ],
+      "to": [
+       0.5,
+       2.3,
+       8.6
+      ],
+      "look": [
+       0,
+       1.7,
+       2
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Sígueme para más datos.",
+   "keys": [
+    "Sígueme",
+    "datos."
+   ],
+   "lp": {
+    "set": "coast",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       2
+      ],
+      "brows": -1,
+      "look": [
+       0.3,
+       0.2
+      ]
+     }
+    ],
+    "objects": [],
+    "overlays": [],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       1,
+       2.2,
+       7
+      ],
+      "to": [
+       3,
+       4,
+       11
+      ],
+      "look": [
+       0,
+       1.5,
+       2
+      ],
+      "fov": 45
+     }
+    ]
+   }
+  }
+ ]
+}

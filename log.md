@@ -336,3 +336,9 @@
 - Hipopótamo (11-b) publicado 12-10: YT vDOUpjdxNUM, TikTok 7717698111451303207. Rayo TikTok 7717713992000490791.
 - 08:05Z YouTube subidos: DAMp5iKoR9w (rayo, 10:00), eChQ3lpbrTc (tren, 12:00), dqoqOxwDUNM (meteorito, 16:00). Estado vidIQ "completed" sin scheduledFor: verificar si respetó la hora.
 - Dueño 2026-12-11: vídeo largo PAUSADO (no con Juanjo). Solo Shorts hasta nuevo aviso.
+
+## 2026-12-12
+- Shorts nuevos (mundo, Juanjo): a moneda (18.9 s), b granizo (19.8 s), c Luna (22.9 s). QA: picos −1.3/−1.3/−1.4 dB, ASR correcto (salvo "granito"/"venidor", fallo del ASR).
+- TikTok programado (vidIQ "scheduled"): moneda 10:00, granizo 12:00, Luna 18:00 Madrid.
+- YouTube: borradores listos (chicle 10:00, moneda 12:00, granizo 16:00); se publican después de las 08:00Z (cuota). Luna irá a YouTube mañana.
+- Posts vidIQ: moneda 72a3927a, granizo 7098efc4, Luna 282bba76, chicle-YT e9f7e866.
