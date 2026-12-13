@@ -351,3 +351,4 @@
 - YouTube borradores (publicar tras 08:00Z): Luna 10:00 (2f263031), coco 12:00 (9dabc5df/c8a7dbb2), reto 16:00 (896ca198).
 - 12-13 extra: agua del mar (2026-12-13-d), 20.1 s, pico −1.3 dB, ASR OK. TikTok programado 20:00Z (postId 7d387675-7bc7-4e14-a1f7-d0bbd3f2586f, uploadId 0b57e7f3-d63e-4f4f-a92c-214339c4ed46). YouTube: hueco del 12-14.
 - 12-13 YouTube (vidIQ completed): Luna Qufy0L0SIWA, coco zCBKY1wIbRg, reto TSu1GWU6omE. Cuota YouTube de hoy agotada (3/3).
+- 12-13 extra: móvil al agua / arroz (2026-12-13-e), 23.2 s, pico −1.1 dB, ASR OK (re-render tras arreglar encuadres). TikTok programado 14:00Z (postId 9f72cb03-7fb0-4a1e-a8a6-ec8ae6b5a1b6, uploadId dfa7d6ae-cb26-4097-a88b-a21b50d32883). YouTube: pendiente de hueco.
