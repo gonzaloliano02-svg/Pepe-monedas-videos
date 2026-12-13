@@ -30,7 +30,7 @@ export type LpCast = {
   color?: string; // shirt
 };
 export type LpObject = {
-  kind: "train" | "car" | "box" | "coin" | "ball" | "rock" | "pizza" | "burger" | "cake" | "phone" | "money" | "bottle" | "tv" | "bag" | "tree" | "house" | "meteor" | "cube" | "moon" | "earth" | "bolt" | "balance" | "tape" | "sign" | "table" | "chair" | "lighthouse" | "hippo" | "plate";
+  kind: "train" | "car" | "box" | "coin" | "ball" | "rock" | "pizza" | "burger" | "cake" | "phone" | "money" | "bottle" | "tv" | "bag" | "tree" | "house" | "meteor" | "cube" | "moon" | "earth" | "bolt" | "balance" | "tape" | "sign" | "table" | "chair" | "lighthouse" | "hippo" | "plate" | "f1";
   mouth?: [number, number]; // hippo: open between these times
   run?: [number, number]; // hippo: gallop between these times
   land?: number; // bounce + dust when it hits the ground at this time
@@ -50,6 +50,7 @@ export type LpObject = {
   spin?: number;
   color?: string;
   appear?: number;
+  count?: number; // money: number of notes in the stack (default 5)
   drop?: [number, number, number]; // free fall: [start s, slow-motion factor, real height cm]; y follows 0.5·g·t² to the floor
 };
 export type LpOverlay =
@@ -260,7 +261,17 @@ const Obj: React.FC<{ o: LpObject; t: number }> = ({ o, t }) => {
       case "burger": return (<><mesh position={[0, 0.15, 0]}><cylinderGeometry args={[0.6, 0.55, 0.25, 10]} /><meshStandardMaterial color="#d9a05b" {...flat} /></mesh><mesh position={[0, 0.35, 0]}><cylinderGeometry args={[0.62, 0.62, 0.18, 10]} /><meshStandardMaterial color="#5b3a1e" {...flat} /></mesh><mesh position={[0, 0.48, 0]}><cylinderGeometry args={[0.66, 0.66, 0.05, 10]} /><meshStandardMaterial color="#5fbf3f" {...flat} /></mesh><mesh position={[0, 0.65, 0]}><sphereGeometry args={[0.6, 10, 6, 0, Math.PI * 2, 0, Math.PI / 2]} /><meshStandardMaterial color="#e0a85f" {...flat} /></mesh></>);
       case "cake": return (<><mesh position={[0, 0.4, 0]}><cylinderGeometry args={[0.8, 0.8, 0.8, 12]} /><meshStandardMaterial color={c ?? "#f6c1d0"} {...flat} /></mesh><mesh position={[0, 0.95, 0]}><cylinderGeometry args={[0.04, 0.04, 0.3, 6]} /><meshStandardMaterial color="#fff" /></mesh></>);
       case "phone": return <Box p={[0, 0.8, 0]} s={[0.45, 0.9, 0.06]} c={c ?? "#111"} />;
-      case "money": return (<>{Array.from({ length: 5 }).map((_, i) => <Box key={i} p={[0, 0.06 + i * 0.12, 0]} s={[1.1, 0.1, 0.55]} c={c ?? "#4caf50"} r={i * 0.2} />)}</>);
+      case "f1": return (<>
+        <Box p={[0, 0.35, 0]} s={[0.9, 0.3, 4.2]} c={c ?? "#e10600"} />
+        <Box p={[0, 0.3, 2.35]} s={[0.4, 0.18, 0.7]} c={c ?? "#e10600"} />
+        <Box p={[0, 0.18, 2.6]} s={[2.0, 0.06, 0.4]} c="#222" />
+        <Box p={[0, 1.0, -1.95]} s={[1.7, 0.08, 0.5]} c={c ?? "#e10600"} />
+        <Box p={[0, 0.72, -1.95]} s={[0.12, 0.55, 0.3]} c="#222" />
+        <Box p={[0, 0.62, -0.1]} s={[0.55, 0.35, 1.0]} c="#1d1d1d" />
+        <mesh position={[0, 0.88, 0.05]}><sphereGeometry args={[0.2, 8, 6]} /><meshStandardMaterial color="#ffd23f" {...flat} /></mesh>
+        {[[-0.85, 1.45, 0.34], [0.85, 1.45, 0.34], [-0.9, -1.4, 0.4], [0.9, -1.4, 0.4]].map(([x, z, r], i) => (<mesh key={i} position={[x, r, z]} rotation={[0, 0, Math.PI / 2]}><cylinderGeometry args={[r, r, 0.45, 10]} /><meshStandardMaterial color="#151515" {...flat} /></mesh>))}
+      </>);
+      case "money": return (<>{Array.from({ length: o.count ?? 5 }).map((_, i) => <Box key={i} p={[0, 0.06 + i * 0.12, 0]} s={[1.1, 0.1, 0.55]} c={c ?? "#4caf50"} r={i * 0.2} />)}</>);
       case "bottle": return (<><mesh position={[0, 0.5, 0]}><cylinderGeometry args={[0.22, 0.22, 1, 8]} /><meshStandardMaterial color={c ?? "#4fc3f7"} transparent opacity={0.8} {...flat} /></mesh><mesh position={[0, 1.1, 0]}><cylinderGeometry args={[0.08, 0.12, 0.25, 8]} /><meshStandardMaterial color="#1565c0" /></mesh></>);
       case "tv": return (<><Box p={[0, 1.2, 0]} s={[2, 1.2, 0.12]} c="#111" /><Box p={[0, 1.2, 0.07]} s={[1.85, 1.05, 0.01]} c={c ?? "#3a86ff"} /></>);
       case "bag": return <Box p={[0, 0.45, 0]} s={[0.8, 0.9, 0.4]} c={c ?? "#8d6e63"} />;

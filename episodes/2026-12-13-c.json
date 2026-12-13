@@ -1,0 +1,484 @@
+{
+ "format": "story",
+ "vertical": true,
+ "look": "mundo",
+ "scenePad": 0.1,
+ "id": "2026-12-13-c",
+ "title": "¿Y si te persigue un FÓRMULA 1? 🏎️",
+ "description": "¿Y si te persigue un Fórmula 1? 🏎️\n\nDatos reales: un Fórmula 1 actual acelera de 0 a 100 km/h en unos 2,5–2,6 segundos y supera los 300 km/h en las rectas. El humano más rápido de la historia (Usain Bolt) llegó a unos 44 km/h en un sprint. Lo de soplar la sopa da igual.\n\nVídeo creado con ayuda de IA.",
+ "tags": [
+  "formula1",
+  "coches",
+  "velocidad",
+  "curiosidades",
+  "humor",
+  "datos",
+  "shorts"
+ ],
+ "scenes": [
+  {
+   "type": "lp",
+   "narration": "¿Sabías que si le soplas a la sopa antes de probarla,",
+   "keys": [
+    "soplas",
+    "sopa",
+    "probarla,"
+   ],
+   "lp": {
+    "set": "coast",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       -0.6,
+       2
+      ],
+      "brows": -1,
+      "look": [
+       0.6,
+       -0.6
+      ]
+     }
+    ],
+    "objects": [
+     {
+      "kind": "table",
+      "from": [
+       0.5,
+       0,
+       2.5
+      ]
+     },
+     {
+      "kind": "plate",
+      "from": [
+       0.5,
+       1.04,
+       2.6
+      ],
+      "color": "#e8a33d"
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "tag",
+      "text": "SOPLAS LA SOPA",
+      "at": 0.8,
+      "y": 1400,
+      "color": "#ffd23f",
+      "tilt": -3
+     }
+    ],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       0,
+       2.1,
+       7.2
+      ],
+      "to": [
+       0,
+       2.0,
+       6.4
+      ],
+      "look": [
+       0,
+       1.35,
+       2
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "y un sábado por la mañana, en una carretera de Cuenca,",
+   "keys": [
+    "sábado",
+    "mañana,",
+    "Cuenca,"
+   ],
+   "lp": {
+    "set": "coast",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       2
+      ],
+      "brows": -0.4
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "tag",
+      "text": "SÁBADO",
+      "at": 0.3,
+      "y": 1300,
+      "color": "#ffd23f",
+      "tilt": -3
+     },
+     {
+      "kind": "tag",
+      "text": "CUENCA",
+      "at": 1.9,
+      "y": 1470,
+      "color": "#4cc3ff"
+     }
+    ],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       0.6,
+       2.1,
+       8.5
+      ],
+      "to": [
+       0.4,
+       2.0,
+       7.6
+      ],
+      "look": [
+       0,
+       1.3,
+       2
+      ],
+      "fov": 42
+     }
+    ]
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "te persigue un coche de Fórmula uno,",
+   "keys": [
+    "persigue",
+    "Fórmula",
+    "uno,"
+   ],
+   "lp": {
+    "set": "coast",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       3
+      ],
+      "to": [
+       0,
+       6
+      ],
+      "move": [
+       0.2,
+       2.6
+      ],
+      "scared": 0.3
+     }
+    ],
+    "objects": [
+     {
+      "kind": "f1",
+      "color": "#e10600",
+      "from": [
+       0,
+       0,
+       -40
+      ],
+      "to": [
+       0,
+       0,
+       -6
+      ],
+      "move": [
+       0,
+       2.6
+      ]
+     }
+    ],
+    "overlays": [],
+    "cam": {
+     "shake": [
+      1.6,
+      2.6,
+      0.06
+     ]
+    },
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       1.5,
+       2.2,
+       12
+      ],
+      "to": [
+       1.5,
+       2.2,
+       12.5
+      ],
+      "look": [
+       0,
+       1,
+       -10
+      ],
+      "fov": 50
+     }
+    ]
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "que pasa de cero a cien en unos dos segundos y medio,",
+   "keys": [
+    "cero",
+    "cien",
+    "segundos"
+   ],
+   "lp": {
+    "set": "coast",
+    "cast": [],
+    "objects": [
+     {
+      "kind": "f1",
+      "color": "#e10600",
+      "from": [
+       0,
+       0,
+       -10
+      ],
+      "to": [
+       0,
+       0,
+       10
+      ],
+      "move": [
+       0.2,
+       2.4
+      ],
+      "rotY": 0
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "num",
+      "value": 2.6,
+      "decimals": 1,
+      "unit": "segundos",
+      "at": 0.6,
+      "y": 1430,
+      "color": "#ffd23f",
+      "dur": 0.6
+     }
+    ],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       6,
+       1.8,
+       3
+      ],
+      "to": [
+       6,
+       1.8,
+       4
+      ],
+      "look": [
+       0,
+       0.6,
+       0
+      ],
+      "fov": 50
+     }
+    ]
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "y supera los trescientos kilómetros por hora,",
+   "keys": [
+    "trescientos",
+    "hora,"
+   ],
+   "lp": {
+    "set": "coast",
+    "cast": [],
+    "objects": [
+     {
+      "kind": "f1",
+      "color": "#e10600",
+      "from": [
+       0,
+       0,
+       -30
+      ],
+      "to": [
+       0,
+       0,
+       16
+      ],
+      "move": [
+       0.1,
+       2.2
+      ]
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "num",
+      "value": 300,
+      "unit": "km/h",
+      "at": 0.5,
+      "y": 1430,
+      "color": "#ff5e8a",
+      "dur": 0.7
+     }
+    ],
+    "cam": {
+     "shake": [
+      0.5,
+      1.2,
+      0.05
+     ]
+    },
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       5,
+       1.4,
+       6
+      ],
+      "to": [
+       5,
+       1.4,
+       6
+      ],
+      "look": [
+       0,
+       0.6,
+       -4
+      ],
+      "fov": 55
+     }
+    ]
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "lo más probable es que no llegues ni a la esquina?",
+   "keys": [
+    "probable",
+    "esquina?"
+   ],
+   "lp": {
+    "set": "coast",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       2
+      ],
+      "brows": -1
+     }
+    ],
+    "objects": [
+     {
+      "kind": "f1",
+      "color": "#e10600",
+      "from": [
+       2.4,
+       0,
+       1.5
+      ],
+      "rotY": 0.4
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "tag",
+      "text": "NI A LA ESQUINA",
+      "at": 0.9,
+      "y": 1430,
+      "color": "#ff5e8a",
+      "tilt": -4
+     }
+    ],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       0.5,
+       2.4,
+       9.6
+      ],
+      "to": [
+       0.5,
+       2.3,
+       8.6
+      ],
+      "look": [
+       0,
+       1.7,
+       2
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Sígueme para más datos.",
+   "keys": [
+    "Sígueme",
+    "datos."
+   ],
+   "lp": {
+    "set": "coast",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       2
+      ],
+      "brows": -1,
+      "look": [
+       0.3,
+       0.2
+      ]
+     }
+    ],
+    "objects": [],
+    "overlays": [],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       1,
+       2.2,
+       7
+      ],
+      "to": [
+       3,
+       4,
+       11
+      ],
+      "look": [
+       0,
+       1.5,
+       2
+      ],
+      "fov": 45
+     }
+    ]
+   }
+  }
+ ]
+}

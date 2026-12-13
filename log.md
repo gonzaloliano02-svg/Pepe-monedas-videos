@@ -343,3 +343,9 @@
 - YouTube subidos 08:08Z (vidIQ "completed", publishAt pedido 10:00/12:00/16:00 Madrid): chicle qUmuDtQuLsQ, moneda thDESVqHHlc, granizo uasmTGffS7g. Cuota agotada hasta 2026-12-13 08:00Z. Luna (upload 8fe50ec9) → YouTube mañana.
 - Posts vidIQ: moneda 72a3927a, granizo 7098efc4, Luna 282bba76, chicle-YT e9f7e866.
 - Dueño 18:4x: le mola el formato interactivo ("pon pausa"). Nuevo formato RETO: drop (caída libre real), HUD cm/s/rango, icono pausa, tabla de rangos, "hold" + tiempos "E+x" en build_episode. Primer reto: 2026-12-12-reto (moneda, 14.6 s, pico −1.1 dB, ASR OK) → TikTok 21:00 Madrid programado (post 8cf1e5f4). YouTube mañana (upload a2762fbb). Tarea diaria actualizada: reto ~cada 3 días (próximo 12-15).
+
+## 2026-12-13
+- 12-12 TikTok todos "completed": moneda 7718340187620773159, granizo 7718371318906785057, Luna 7718465257319976225, reto 7718510496965496097.
+- Shorts nuevos: a coco (19.3 s, −1.0 dB), b billete 500 € (20.0 s, −1.3 dB), c Fórmula 1 (20.0 s, −1.3 dB; nuevo prop "f1", money "count"). ASR correcto. Arreglo: F1 invisible en escenas de datos → cámara lateral y movimiento más lento.
+- TikTok programado: coco 10:00 (9dabc5df), billete 12:00 (065cf95d), F1 18:00 (fdfd5a05).
+- YouTube borradores (publicar tras 08:00Z): Luna 10:00 (2f263031), coco 12:00 (9dabc5df/c8a7dbb2), reto 16:00 (896ca198).
