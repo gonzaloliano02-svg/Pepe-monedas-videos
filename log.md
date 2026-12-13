@@ -349,3 +349,4 @@
 - Shorts nuevos: a coco (19.3 s, −1.0 dB), b billete 500 € (20.0 s, −1.3 dB), c Fórmula 1 (20.0 s, −1.3 dB; nuevo prop "f1", money "count"). ASR correcto. Arreglo: F1 invisible en escenas de datos → cámara lateral y movimiento más lento.
 - TikTok programado: coco 10:00 (9dabc5df), billete 12:00 (065cf95d), F1 18:00 (fdfd5a05).
 - YouTube borradores (publicar tras 08:00Z): Luna 10:00 (2f263031), coco 12:00 (9dabc5df/c8a7dbb2), reto 16:00 (896ca198).
+- 12-13 extra: agua del mar (2026-12-13-d), 20.1 s, pico −1.3 dB, ASR OK. TikTok programado 20:00Z (postId 7d387675-7bc7-4e14-a1f7-d0bbd3f2586f, uploadId 0b57e7f3-d63e-4f4f-a92c-214339c4ed46). YouTube: hueco del 12-14.
