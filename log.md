@@ -352,3 +352,12 @@
 - 12-13 extra: agua del mar (2026-12-13-d), 20.1 s, pico −1.3 dB, ASR OK. TikTok programado 20:00Z (postId 7d387675-7bc7-4e14-a1f7-d0bbd3f2586f, uploadId 0b57e7f3-d63e-4f4f-a92c-214339c4ed46). YouTube: hueco del 12-14.
 - 12-13 YouTube (vidIQ completed): Luna Qufy0L0SIWA, coco zCBKY1wIbRg, reto TSu1GWU6omE. Cuota YouTube de hoy agotada (3/3).
 - 12-13 extra: móvil al agua / arroz (2026-12-13-e), 23.2 s, pico −1.1 dB, ASR OK (re-render tras arreglar encuadres). TikTok programado 14:00Z (postId 9f72cb03-7fb0-4a1e-a8a6-ec8ae6b5a1b6, uploadId dfa7d6ae-cb26-4097-a88b-a21b50d32883). YouTube: pendiente de hueco.
+
+## 2026-12-14
+- Ayer (12-13) en TikTok todo "completed": coco 7718710977813957921, billete 7718742648676224295, móvil 7718788897223839015, F1 7718836148335840551, agua del mar 7718881661714287905.
+- Nuevos Shorts (QA OK: hoja revisada, ASR por escena correcto, picos −1.4/−1.3/−1.3 dB):
+  - a medusa (20.0 s) uploadId 2315f9ba-2512-4bfb-820f-d3ec447cd45d — TikTok PROGRAMADO 09:00Z (postId 762ae133-532a-4413-aba3-19170acb5c7c).
+  - b semilla de sandía (re-render: Pepe aplastado y sandía cortada en la escena final) uploadId 55621535-47dd-4158-9d1d-befd4a738985 — TikTok PROGRAMADO 11:00Z (postId a7aa9b79-fbcd-41bc-b814-3c04c20d00d8).
+  - c guindilla (21.6 s) uploadId b9a9b635-42aa-4927-873e-65aa459ec2ea — TikTok PROGRAMADO 17:00Z (postId 2f5a9a7e-1e6d-4af8-8588-254742725ee8).
+- Arreglo build_episode.py: solo "E", "E+N" o "E-N" cuentan como tiempo relativo (antes cualquier texto que empezara por "E", p. ej. "EN UNOS DÍAS", rompía el render).
+- YouTube 12-14, borradores listos para publicar tras las 08:00Z: billete 09:00Z (d964a30f-3660-4ce5-b971-9eb3033648b2), F1 11:00Z (4456de92-9ed3-40a2-863a-e7920bc06994), agua del mar 15:00Z (1ebcdcd0-cdc6-487f-9004-d09ba18be2f0). Cola YouTube para el 12-15: móvil, medusa, sandía, guindilla (+ reto del 12-15).

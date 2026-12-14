@@ -5,6 +5,7 @@ Usage: python3 scripts/build_episode.py episodes/<id>.json
 Output: videos/<id>.mp4
 """
 import json
+import re
 import math
 import os
 import subprocess
@@ -471,7 +472,7 @@ def build_story(ep: dict, adir: Path) -> None:
         pad = float(ep.get("scenePad", 0.6)) + float(sc.get("hold", 0))
         if "lp" in sc:  # "E+0.8" = 0.8 s after the voice ends (reflex games: a silent beat before the drop)
             def _rel(v, end=secs):
-                if isinstance(v, str) and v.startswith("E"):
+                if isinstance(v, str) and re.fullmatch(r"E([+-]\d+(\.\d+)?)?", v):
                     return round(end + float(v[1:] or 0), 3)
                 if isinstance(v, list):
                     return [_rel(x) for x in v]

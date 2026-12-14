@@ -442,7 +442,10 @@
        2
       ],
       "brows": -1,
-      "squash": 0.4
+      "look": [
+       0.4,
+       -0.3
+      ]
      }
     ],
     "objects": [
@@ -450,11 +453,11 @@
       "kind": "ball",
       "color": "#3a7d2c",
       "from": [
-       1.3,
+       0.9,
        0,
-       2.6
+       2.8
       ],
-      "scale": 0.9
+      "scale": 0.8
      }
     ],
     "overlays": [
