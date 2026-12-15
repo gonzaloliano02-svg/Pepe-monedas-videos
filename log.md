@@ -379,3 +379,10 @@
 - 12-16-d "hipo": uploadId 2870b15f-0a65-4d74-949b-2e90c714ed04, TikTok postId f688f2b5-2d51-41fb-ab76-329d24768d2e → scheduled 2026-12-16 14:00Z (15:00 Madrid). QA: pico −1.3 dB, ASR OK. La frase «y suena: ¡hip!» no salía en el ASR → cambiada a «y hace ese ruidito» (el rótulo ¡HIP! se queda).
 - 12-16-e "crujir dedos": uploadId 9426fb66-606c-4a9a-a6fd-d410f9b60a2b, TikTok postId 3c4f52d4-0911-41f0-8986-b8909ef2f9f7 → scheduled 2026-12-16 20:00Z (21:00 Madrid). QA: pico −1.0 dB, ASR OK.
 - Nota para la tarea diaria del 12-16: los huecos de TikTok de 14:00Z y 20:00Z ya están ocupados; usar 09/11/17Z como siempre.
+
+### 2026-12-15 08:0xZ — YouTube (cupo del 12-15) + extras 12-17
+- YouTube completed (publishAt movido a hoy tras la interrupción del 12-14): billete hK2lfhP6Mgc (publishAt 09:00Z), F1 wuui3qptWiM (11:00Z), agua del mar kyxnRidJTm0 (15:00Z). Cupo de hoy agotado (3/3), siguiente reset 2026-12-16 08:00Z.
+- 12-17-d "estornudo ojos abiertos": uploadId 51b58510-770a-46b2-b99a-3e3a10898c94, TikTok postId dce6dd33-b407-4b0a-a353-2ec1bd66a670 → scheduled 2026-12-17 14:00Z. QA: pico −1.4 dB, ASR OK.
+- 12-17-e "piel de gallina": uploadId 95e9f2e7-2410-46df-9661-7dbb3f0a89ef, TikTok postId f92afec3-fcda-4f58-baf0-7e3874ccbbc1 → scheduled 2026-12-17 20:00Z. QA: pico −1.4 dB, ASR OK. Arreglos: quitado el salto (la cabeza tapaba los subtítulos) y el sello «PELOS DE PUNTA» pasado a rótulo (tapaba la cara).
+- Backlog YouTube (uploadIds listos): móvil-agua, medusa, sandía, guindilla, abeja, gota, reto móvil, pie dormido, paloma, hipo, dedos, estornudo, piel de gallina.
+- Nota tarea diaria 12-17: huecos TikTok 14:00Z y 20:00Z ya ocupados.
