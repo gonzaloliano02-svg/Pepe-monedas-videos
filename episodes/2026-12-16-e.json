@@ -1,0 +1,517 @@
+{
+ "format": "story",
+ "vertical": true,
+ "look": "mundo",
+ "scenePad": 0.1,
+ "id": "2026-12-16-e",
+ "title": "¿Y si te CRUJES los DEDOS? 🫰",
+ "description": "¿Y si te crujes los dedos? 🫰\n\nDatos reales: el chasquido viene del líquido que lubrica la articulación. Al estirarla baja la presión y se forma de golpe una burbuja de gas, y eso es lo que suena. Los estudios que lo han comparado no han encontrado que crujirse los dedos cause artritis. Si te duele o se hincha, consulta con tu médico. Lo del calcetín da igual.\n\nVídeo creado con ayuda de IA.",
+ "tags": [
+  "cuerpo",
+  "dedos",
+  "curiosidades",
+  "humor",
+  "datos",
+  "shorts"
+ ],
+ "scenes": [
+  {
+   "type": "lp",
+   "narration": "¿Sabías que si duermes con un calcetín puesto y el otro no,",
+   "keys": [
+    "calcetín",
+    "puesto",
+    "otro",
+    "no,"
+   ],
+   "lp": {
+    "set": "coast",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       2
+      ],
+      "brows": -1,
+      "look": [
+       0.3,
+       -0.5
+      ]
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "tag",
+      "text": "UN CALCETÍN SÍ, OTRO NO",
+      "at": 0.8,
+      "y": 1400,
+      "color": "#ff5e8a",
+      "tilt": -3
+     }
+    ],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       0.4,
+       2.1,
+       7.2
+      ],
+      "to": [
+       0.4,
+       2.0,
+       6.4
+      ],
+      "look": [
+       0,
+       1.35,
+       2
+      ]
+     },
+     {
+      "at": 1.3,
+      "from": [
+       0.3,
+       2.0,
+       5.8
+      ],
+      "to": [
+       0.3,
+       2.0,
+       5.4
+      ],
+      "look": [
+       0,
+       1.5,
+       2
+      ],
+      "fov": 42
+     }
+    ]
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "y un lunes por la mañana, en una oficina de Bilbao,",
+   "keys": [
+    "lunes",
+    "mañana,",
+    "oficina",
+    "Bilbao,"
+   ],
+   "lp": {
+    "set": "coast",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       2
+      ],
+      "brows": -0.4
+     }
+    ],
+    "objects": [
+     {
+      "kind": "chair",
+      "from": [
+       0,
+       0,
+       1.6
+      ],
+      "rotY": 0
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "tag",
+      "text": "LUNES",
+      "at": 0.3,
+      "y": 1300,
+      "color": "#ffd23f",
+      "tilt": -3
+     },
+     {
+      "kind": "tag",
+      "text": "BILBAO",
+      "at": 1.9,
+      "y": 1470,
+      "color": "#4cc3ff"
+     }
+    ],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       0.6,
+       2.1,
+       8.5
+      ],
+      "to": [
+       0.4,
+       2.0,
+       7.6
+      ],
+      "look": [
+       0,
+       1.3,
+       2
+      ],
+      "fov": 42
+     },
+     {
+      "at": 1.8,
+      "from": [
+       0,
+       6,
+       18
+      ],
+      "to": [
+       0,
+       5,
+       15
+      ],
+      "look": [
+       0,
+       1.5,
+       -2
+      ],
+      "fov": 45
+     }
+    ]
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "te crujes todos los dedos de golpe,",
+   "keys": [
+    "crujes",
+    "dedos",
+    "golpe,"
+   ],
+   "lp": {
+    "set": "coast",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       2
+      ],
+      "brows": -1,
+      "look": [
+       0.2,
+       -0.5
+      ]
+     }
+    ],
+    "objects": [
+     {
+      "kind": "chair",
+      "from": [
+       0,
+       0,
+       1.6
+      ],
+      "rotY": 0
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "tag",
+      "text": "¡CRAC!",
+      "at": 1.0,
+      "y": 1430,
+      "color": "#ffd23f",
+      "tilt": -5
+     }
+    ],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       0.4,
+       2.1,
+       7.2
+      ],
+      "to": [
+       0.4,
+       2.0,
+       6.4
+      ],
+      "look": [
+       0,
+       1.35,
+       2
+      ]
+     },
+     {
+      "at": 1.3,
+      "from": [
+       0.3,
+       2.0,
+       5.8
+      ],
+      "to": [
+       0.3,
+       2.0,
+       5.4
+      ],
+      "look": [
+       0,
+       1.5,
+       2
+      ],
+      "fov": 42
+     }
+    ],
+    "cam": {
+     "shake": [
+      1.0,
+      1.4,
+      0.2
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "ese ruido es una burbuja de gas dentro del líquido de la articulación,",
+   "keys": [
+    "ruido",
+    "burbuja",
+    "gas",
+    "líquido",
+    "articulación,"
+   ],
+   "lp": {
+    "set": "coast",
+    "cast": [],
+    "objects": [
+     {
+      "kind": "ball",
+      "color": "#bfe9ff",
+      "from": [
+       0,
+       0.6,
+       0
+      ],
+      "scale": 1.6,
+      "spin": 0.4
+     },
+     {
+      "kind": "ball",
+      "color": "#ffffff",
+      "from": [
+       0.5,
+       1.1,
+       0.9
+      ],
+      "scale": 0.4
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "tag",
+      "text": "BURBUJA DE GAS",
+      "at": 0.9,
+      "y": 1350,
+      "color": "#4cc3ff",
+      "tilt": -3
+     }
+    ],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       0,
+       2.4,
+       7
+      ],
+      "to": [
+       0,
+       2.2,
+       6
+      ],
+      "look": [
+       0,
+       1.6,
+       0
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "y los estudios no han encontrado que te dé artritis,",
+   "keys": [
+    "estudios",
+    "artritis,"
+   ],
+   "lp": {
+    "set": "coast",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       2
+      ],
+      "brows": 0.3,
+      "look": [
+       0.3,
+       0.2
+      ]
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "stamp",
+      "text": "MITO",
+      "at": 1.2
+     }
+    ],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       1.2,
+       2.1,
+       9.4
+      ],
+      "to": [
+       1.0,
+       2.0,
+       8.6
+      ],
+      "look": [
+       0.3,
+       1.3,
+       2
+      ],
+      "fov": 44
+     }
+    ]
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "lo más probable es que solo molestes a tus compañeros?",
+   "keys": [
+    "probable",
+    "molestes",
+    "compañeros?"
+   ],
+   "lp": {
+    "set": "coast",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       2
+      ],
+      "brows": -1,
+      "look": [
+       0.4,
+       0.3
+      ]
+     }
+    ],
+    "objects": [
+     {
+      "kind": "chair",
+      "from": [
+       0,
+       0,
+       1.6
+      ],
+      "rotY": 0
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "tag",
+      "text": "COMPAÑEROS HARTOS",
+      "at": 0.9,
+      "y": 1430,
+      "color": "#ff5e8a",
+      "tilt": -4
+     }
+    ],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       0.5,
+       2.4,
+       9.6
+      ],
+      "to": [
+       0.5,
+       2.3,
+       8.6
+      ],
+      "look": [
+       0,
+       1.7,
+       2
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Sígueme para más datos.",
+   "keys": [
+    "Sígueme",
+    "datos."
+   ],
+   "lp": {
+    "set": "coast",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       2
+      ],
+      "brows": -1,
+      "look": [
+       0.3,
+       0.2
+      ]
+     }
+    ],
+    "objects": [],
+    "overlays": [],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       1,
+       2.2,
+       7
+      ],
+      "to": [
+       3,
+       4,
+       11
+      ],
+      "look": [
+       0,
+       1.5,
+       2
+      ],
+      "fov": 45
+     }
+    ]
+   }
+  }
+ ]
+}
