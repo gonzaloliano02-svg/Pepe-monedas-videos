@@ -381,11 +381,12 @@
   },
   {
    "type": "lp",
-   "narration": "lo más probable es que te toque lavarte el pelo?",
+   "narration": "lo más probable es que tengas que ducharte otra vez?",
    "keys": [
     "probable",
-    "lavarte",
-    "pelo?"
+    "ducharte",
+    "otra",
+    "vez?"
    ],
    "lp": {
     "set": "coast",

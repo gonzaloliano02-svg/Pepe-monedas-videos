@@ -370,3 +370,7 @@
   - b gota de lluvia (21.0 s) uploadId 9265d905-e66b-498d-ac13-86271085432a — TikTok PROGRAMADO 11:00Z (postId 869e5c8f-2293-4503-8975-53b60984f67e).
   - c RETO móvil "pon pausa" (15.0 s) uploadId e393e095-405c-48c6-9e1a-1e2fd826008d — TikTok PROGRAMADO 17:00Z (postId 33b9335a-2ee5-4952-ab17-6e08d81043df). Próximo reto: 12-18.
 - Cola YouTube pendiente: móvil-agua (dfa7d6ae), medusa (2315f9ba), sandía (55621535), guindilla (b9a9b635), abeja, gota, reto móvil.
+
+### 2026-12-15 extras (TikTok)
+- 12-15-d "pie dormido": uploadId 703e980b-2061-4e84-9ec7-77fc7bde1127, TikTok postId 688d3380-519d-453e-8061-bd749d5650af → scheduled 14:00Z (15:00 Madrid). QA: 21.6 s, pico −1.3 dB, ASR OK.
+- 12-15-e "caca de paloma": uploadId eba7fe7a-4959-4c60-aa37-fb10cc414c16, TikTok postId 6f12b66d-ae44-4d4a-b4b7-399dc313687c → scheduled 20:00Z (21:00 Madrid). QA: 22.6 s, pico −1.1 dB, ASR OK (frase final cambiada a "tengas que ducharte otra vez").
