@@ -374,3 +374,8 @@
 ### 2026-12-15 extras (TikTok)
 - 12-15-d "pie dormido": uploadId 703e980b-2061-4e84-9ec7-77fc7bde1127, TikTok postId 688d3380-519d-453e-8061-bd749d5650af → scheduled 14:00Z (15:00 Madrid). QA: 21.6 s, pico −1.3 dB, ASR OK.
 - 12-15-e "caca de paloma": uploadId eba7fe7a-4959-4c60-aa37-fb10cc414c16, TikTok postId 6f12b66d-ae44-4d4a-b4b7-399dc313687c → scheduled 20:00Z (21:00 Madrid). QA: 22.6 s, pico −1.1 dB, ASR OK (frase final cambiada a "tengas que ducharte otra vez").
+
+### 2026-12-16 extras (preparados el 12-15)
+- 12-16-d "hipo": uploadId 2870b15f-0a65-4d74-949b-2e90c714ed04, TikTok postId f688f2b5-2d51-41fb-ab76-329d24768d2e → scheduled 2026-12-16 14:00Z (15:00 Madrid). QA: pico −1.3 dB, ASR OK. La frase «y suena: ¡hip!» no salía en el ASR → cambiada a «y hace ese ruidito» (el rótulo ¡HIP! se queda).
+- 12-16-e "crujir dedos": uploadId 9426fb66-606c-4a9a-a6fd-d410f9b60a2b, TikTok postId 3c4f52d4-0911-41f0-8986-b8909ef2f9f7 → scheduled 2026-12-16 20:00Z (21:00 Madrid). QA: pico −1.0 dB, ASR OK.
+- Nota para la tarea diaria del 12-16: los huecos de TikTok de 14:00Z y 20:00Z ya están ocupados; usar 09/11/17Z como siempre.

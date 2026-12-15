@@ -328,11 +328,11 @@
   },
   {
    "type": "lp",
-   "narration": "y la garganta se cierra de golpe y suena: ¡hip!",
+   "narration": "y la garganta se cierra de golpe y hace ese ruidito,",
    "keys": [
     "garganta",
     "golpe",
-    "hip!"
+    "ruidito,"
    ],
    "lp": {
     "set": "coast",
