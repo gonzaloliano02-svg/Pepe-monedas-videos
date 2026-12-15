@@ -361,3 +361,12 @@
   - c guindilla (21.6 s) uploadId b9a9b635-42aa-4927-873e-65aa459ec2ea — TikTok PROGRAMADO 17:00Z (postId 2f5a9a7e-1e6d-4af8-8588-254742725ee8).
 - Arreglo build_episode.py: solo "E", "E+N" o "E-N" cuentan como tiempo relativo (antes cualquier texto que empezara por "E", p. ej. "EN UNOS DÍAS", rompía el render).
 - YouTube 12-14, borradores listos para publicar tras las 08:00Z: billete 09:00Z (d964a30f-3660-4ce5-b971-9eb3033648b2), F1 11:00Z (4456de92-9ed3-40a2-863a-e7920bc06994), agua del mar 15:00Z (1ebcdcd0-cdc6-487f-9004-d09ba18be2f0). Cola YouTube para el 12-15: móvil, medusa, sandía, guindilla (+ reto del 12-15).
+
+## 2026-12-15
+- Ayer (12-14) TikTok todo "completed": medusa 7719082201085791521, sandía 7719113432573758759, guindilla 7719207337088601383.
+- PROBLEMA 12-14: la publicación de YouTube (billete/F1/agua) se cortó por un reinicio del worker; los 3 siguen en borrador. Se publican hoy tras las 08:00Z (recordatorio trig_012KHrGwHK4P7jX199S7X1yr).
+- Nuevos Shorts (QA OK: hoja, ASR, picos −1.0/−1.2/−1.3 dB):
+  - a abeja (20.5 s) uploadId e5ad387a-edf4-4fa0-b5ab-06b2bd79becf — TikTok PROGRAMADO 09:00Z (postId 9b59f4fb-60f5-459d-b9fb-a8dec41b86ab).
+  - b gota de lluvia (21.0 s) uploadId 9265d905-e66b-498d-ac13-86271085432a — TikTok PROGRAMADO 11:00Z (postId 869e5c8f-2293-4503-8975-53b60984f67e).
+  - c RETO móvil "pon pausa" (15.0 s) uploadId e393e095-405c-48c6-9e1a-1e2fd826008d — TikTok PROGRAMADO 17:00Z (postId 33b9335a-2ee5-4952-ab17-6e08d81043df). Próximo reto: 12-18.
+- Cola YouTube pendiente: móvil-agua (dfa7d6ae), medusa (2315f9ba), sandía (55621535), guindilla (b9a9b635), abeja, gota, reto móvil.
