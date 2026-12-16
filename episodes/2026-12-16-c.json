@@ -1,0 +1,482 @@
+{
+ "format": "story",
+ "vertical": true,
+ "look": "mundo",
+ "scenePad": 0.1,
+ "id": "2026-12-16-c",
+ "title": "¿Y si subes a la TORRE de HÉRCULES? 🗼",
+ "description": "¿Y si subes a la Torre de Hércules? 🗼\n\nDatos reales: la Torre de Hércules, en A Coruña, es un faro de origen romano construido hace casi 2.000 años (hacia el siglo I-II) y se considera el faro romano más antiguo del mundo que sigue funcionando. Es Patrimonio de la Humanidad desde 2009. Lo de las palomitas da igual.\n\nVídeo creado con ayuda de IA.",
+ "tags": [
+  "faro",
+  "historia",
+  "españa",
+  "curiosidades",
+  "humor",
+  "datos",
+  "shorts"
+ ],
+ "scenes": [
+  {
+   "type": "lp",
+   "narration": "¿Sabías que si te comes las palomitas de una en una,",
+   "keys": [
+    "palomitas",
+    "una",
+    "una,"
+   ],
+   "lp": {
+    "set": "coast",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       2
+      ],
+      "brows": -1,
+      "look": [
+       0.3,
+       -0.5
+      ]
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "tag",
+      "text": "PALOMITAS DE UNA EN UNA",
+      "at": 0.8,
+      "y": 1400,
+      "color": "#ffd23f",
+      "tilt": -3
+     }
+    ],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       0.4,
+       2.1,
+       7.2
+      ],
+      "to": [
+       0.4,
+       2.0,
+       6.4
+      ],
+      "look": [
+       0,
+       1.35,
+       2
+      ]
+     },
+     {
+      "at": 1.3,
+      "from": [
+       0.3,
+       2.0,
+       5.8
+      ],
+      "to": [
+       0.3,
+       2.0,
+       5.4
+      ],
+      "look": [
+       0,
+       1.5,
+       2
+      ],
+      "fov": 42
+     }
+    ]
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "y un sábado por la mañana, en A Coruña,",
+   "keys": [
+    "sábado",
+    "mañana,",
+    "Coruña,"
+   ],
+   "lp": {
+    "set": "coast",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       2
+      ],
+      "brows": -0.4
+     }
+    ],
+    "objects": [
+     {
+      "kind": "lighthouse",
+      "from": [
+       -3,
+       0,
+       -6
+      ]
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "tag",
+      "text": "SÁBADO",
+      "at": 0.3,
+      "y": 1300,
+      "color": "#ffd23f",
+      "tilt": -3
+     },
+     {
+      "kind": "tag",
+      "text": "A CORUÑA",
+      "at": 1.9,
+      "y": 1470,
+      "color": "#4cc3ff"
+     }
+    ],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       0.6,
+       2.1,
+       8.5
+      ],
+      "to": [
+       0.4,
+       2.0,
+       7.6
+      ],
+      "look": [
+       0,
+       1.3,
+       2
+      ],
+      "fov": 42
+     },
+     {
+      "at": 1.8,
+      "from": [
+       0,
+       6,
+       18
+      ],
+      "to": [
+       0,
+       5,
+       15
+      ],
+      "look": [
+       0,
+       1.5,
+       -2
+      ],
+      "fov": 45
+     }
+    ]
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "subes a lo alto de la Torre de Hércules,",
+   "keys": [
+    "subes",
+    "alto",
+    "Torre",
+    "Hércules,"
+   ],
+   "lp": {
+    "set": "coast",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       2
+      ],
+      "look": [
+       -0.5,
+       0.6
+      ],
+      "brows": 0.3
+     }
+    ],
+    "objects": [
+     {
+      "kind": "lighthouse",
+      "from": [
+       -3,
+       0,
+       -6
+      ]
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "tag",
+      "text": "TORRE DE HÉRCULES",
+      "at": 0.9,
+      "y": 1430,
+      "color": "#ffd23f",
+      "tilt": -3
+     }
+    ],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       2.5,
+       2.5,
+       12
+      ],
+      "to": [
+       2.2,
+       3.0,
+       11
+      ],
+      "look": [
+       -1.5,
+       3.5,
+       -3
+      ],
+      "fov": 50
+     }
+    ]
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "estás en el faro romano más antiguo que sigue funcionando,",
+   "keys": [
+    "faro",
+    "romano",
+    "antiguo",
+    "funcionando,"
+   ],
+   "lp": {
+    "set": "coast",
+    "cast": [],
+    "objects": [
+     {
+      "kind": "lighthouse",
+      "from": [
+       0,
+       0,
+       -2
+      ]
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "tag",
+      "text": "FARO ROMANO",
+      "at": 0.6,
+      "y": 1330,
+      "color": "#4cc3ff",
+      "tilt": -3
+     },
+     {
+      "kind": "tag",
+      "text": "¡Y SIGUE FUNCIONANDO!",
+      "at": 1.8,
+      "y": 1480,
+      "color": "#7ee07e",
+      "tilt": 3
+     }
+    ],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       0,
+       4,
+       20
+      ],
+      "to": [
+       0,
+       4.5,
+       18
+      ],
+      "look": [
+       0,
+       5,
+       -2
+      ],
+      "fov": 50
+     }
+    ]
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "que lleva casi dos mil años avisando a los barcos,",
+   "keys": [
+    "casi",
+    "dos",
+    "mil",
+    "años",
+    "barcos,"
+   ],
+   "lp": {
+    "set": "coast",
+    "cast": [],
+    "objects": [
+     {
+      "kind": "lighthouse",
+      "from": [
+       0,
+       0,
+       -2
+      ]
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "tag",
+      "text": "CASI 2.000 AÑOS",
+      "at": 0.9,
+      "y": 1430,
+      "color": "#ffd23f",
+      "tilt": -4
+     }
+    ],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       8,
+       4,
+       18
+      ],
+      "to": [
+       6,
+       5,
+       19
+      ],
+      "look": [
+       0,
+       5,
+       -2
+      ],
+      "fov": 50
+     }
+    ]
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "lo más probable es que bajes con las piernas temblando?",
+   "keys": [
+    "probable",
+    "bajes",
+    "piernas",
+    "temblando?"
+   ],
+   "lp": {
+    "set": "coast",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       2
+      ],
+      "brows": 0.6,
+      "scared": 0.4
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "tag",
+      "text": "PIERNAS DE GELATINA",
+      "at": 0.9,
+      "y": 1430,
+      "color": "#ff5e8a",
+      "tilt": -4
+     }
+    ],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       0.5,
+       2.4,
+       9.6
+      ],
+      "to": [
+       0.5,
+       2.3,
+       8.6
+      ],
+      "look": [
+       0,
+       1.7,
+       2
+      ]
+     }
+    ],
+    "cam": {
+     "shake": [
+      0.5,
+      2.0,
+      0.08
+     ]
+    }
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Sígueme para más datos.",
+   "keys": [
+    "Sígueme",
+    "datos."
+   ],
+   "lp": {
+    "set": "coast",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       2
+      ],
+      "brows": -1,
+      "look": [
+       0.3,
+       0.2
+      ]
+     }
+    ],
+    "objects": [],
+    "overlays": [],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       1,
+       2.2,
+       7
+      ],
+      "to": [
+       3,
+       4,
+       11
+      ],
+      "look": [
+       0,
+       1.5,
+       2
+      ],
+      "fov": 45
+     }
+    ]
+   }
+  }
+ ]
+}

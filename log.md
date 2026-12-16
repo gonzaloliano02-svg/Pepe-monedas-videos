@@ -386,3 +386,10 @@
 - 12-17-e "piel de gallina": uploadId 95e9f2e7-2410-46df-9661-7dbb3f0a89ef, TikTok postId f92afec3-fcda-4f58-baf0-7e3874ccbbc1 → scheduled 2026-12-17 20:00Z. QA: pico −1.4 dB, ASR OK. Arreglos: quitado el salto (la cabeza tapaba los subtítulos) y el sello «PELOS DE PUNTA» pasado a rótulo (tapaba la cara).
 - Backlog YouTube (uploadIds listos): móvil-agua, medusa, sandía, guindilla, abeja, gota, reto móvil, pie dormido, paloma, hipo, dedos, estornudo, piel de gallina.
 - Nota tarea diaria 12-17: huecos TikTok 14:00Z y 20:00Z ya ocupados.
+
+## 2026-12-16 (tarea diaria)
+- TikTok 12-15 todos completed: abeja 7719453140851952935, gota 7719484592142470433, pie dormido 7719531118797573415, reto móvil 7719578697887468839, paloma 7719623296370658593.
+- Nuevos (humor básico): 12-16-a tostada (kitchen), 12-16-b botella en el congelador (kitchen), 12-16-c Torre de Hércules (faro).
+  - QA: picos −1.3/−1.3/−1.4 dB, ASR OK. Arreglos: tostada (sello tapaba subtítulo → rótulo; cámara más alta), botella (cabeza rozaba subtítulos → cámara más lejos), faro (cámara más lejos para ver la torre entera).
+  - uploadIds: a ac14e9d2-ad23-4117-ba65-193075501977, b c6621492-a276-4acf-8361-033bb36c2534, c 6f0b7e3a-167a-494a-9019-46e9364e6db2.
+  - TikTok scheduled: a 09:00Z (57f82202-9008-4559-8516-11512afce668), b 11:00Z (b09fa8b2-a572-486b-9a08-fa3737e42378), c 17:00Z (88d11022-cc39-45ab-9f72-14e91332de6d). Extras ya programados: hipo 14:00Z, dedos 20:00Z.
