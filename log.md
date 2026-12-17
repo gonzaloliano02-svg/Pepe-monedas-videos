@@ -404,14 +404,14 @@
 - móvil-agua dfa7d6ae-cb26-4097-a88b-a21b50d32883
 - sandía 55621535-47dd-4158-9d1d-befd4a738985
 - guindilla b9a9b635-42aa-4927-873e-65aa459ec2ea
-- gota 9265d905-e66b-498d-ac13-86271085432a
+- ~~gota~~ → YouTube g9rnW3jCowA (12-17 10:00)
 - pie dormido 703e980b-2061-4e84-9ec7-77fc7bde1127
 - paloma eba7fe7a-4959-4c60-aa37-fb10cc414c16
-- hipo 2870b15f-0a65-4d74-949b-2e90c714ed04
+- ~~hipo~~ → YouTube x7d4m55HNsc (12-17 12:00)
 - dedos 9426fb66-606c-4a9a-a6fd-d410f9b60a2b
 - estornudo 51b58510-770a-46b2-b99a-3e3a10898c94
 - piel de gallina 95e9f2e7-2410-46df-9661-7dbb3f0a89ef
-- tostada ac14e9d2-ad23-4117-ba65-193075501977
+- ~~tostada~~ → YouTube 8Mp7tr_ZVhA (12-17 16:00)
 - botella c6621492-a276-4acf-8361-033bb36c2534
 - faro 6f0b7e3a-167a-494a-9019-46e9364e6db2
 (Título/descr./tags: del JSON del episodio, título + " #shorts". Tachar los que se publiquen.)
