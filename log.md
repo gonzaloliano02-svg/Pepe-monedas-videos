@@ -395,3 +395,23 @@
   - TikTok scheduled: a 09:00Z (57f82202-9008-4559-8516-11512afce668), b 11:00Z (b09fa8b2-a572-486b-9a08-fa3737e42378), c 17:00Z (88d11022-cc39-45ab-9f72-14e91332de6d). Extras ya programados: hipo 14:00Z, dedos 20:00Z.
 - YouTube 12-16 completed: medusa FjCcqiYwHb4 (publishAt 09:00Z), abeja 0mjMxp9Xa6k (11:00Z), reto móvil Jf8LgAnD_uw (15:00Z). Cupo 3/3, reset 2026-12-17 08:00Z.
 - Backlog YouTube: móvil-agua dfa7d6ae, sandía 55621535, guindilla b9a9b635, gota 9265d905, pie dormido 703e980b, paloma eba7fe7a, hipo 2870b15f, dedos 9426fb66, estornudo 51b58510, piel de gallina 95e9f2e7, tostada ac14e9d2, botella c6621492, faro 6f0b7e3a.
+
+## 2026-12-17 diario — ElevenLabs sin créditos
+- Guiones escritos: 2026-12-17-a (rayo en el coche), -b (desierto de Tabernas), -c (diez plátanos). NO montados: la cuenta ElevenLabs (plan gratuito, 10.000 créditos/mes) se agotó (9.994 usados; renovación 2027-01-05 10:45Z). Solo se generaron s0 y s4 de -a (en caché).
+- Sin TikTok nuevo hoy. YouTube: 3 del backlog tras 08:00Z.
+
+### YouTube backlog (uploadId vidIQ, ya publicados en TikTok)
+- móvil-agua dfa7d6ae-cb26-4097-a88b-a21b50d32883
+- sandía 55621535-47dd-4158-9d1d-befd4a738985
+- guindilla b9a9b635-42aa-4927-873e-65aa459ec2ea
+- gota 9265d905-e66b-498d-ac13-86271085432a
+- pie dormido 703e980b-2061-4e84-9ec7-77fc7bde1127
+- paloma eba7fe7a-4959-4c60-aa37-fb10cc414c16
+- hipo 2870b15f-0a65-4d74-949b-2e90c714ed04
+- dedos 9426fb66-606c-4a9a-a6fd-d410f9b60a2b
+- estornudo 51b58510-770a-46b2-b99a-3e3a10898c94
+- piel de gallina 95e9f2e7-2410-46df-9661-7dbb3f0a89ef
+- tostada ac14e9d2-ad23-4117-ba65-193075501977
+- botella c6621492-a276-4acf-8361-033bb36c2534
+- faro 6f0b7e3a-167a-494a-9019-46e9364e6db2
+(Título/descr./tags: del JSON del episodio, título + " #shorts". Tachar los que se publiquen.)
