@@ -496,3 +496,7 @@ Episode field `"look": "mundo"` on a vertical `story` with `lp` scenes:
 - overlays `tag` (tilted pill with coloured border) and `num` (big counting number + unit);
 - props `table`, `chair`, `sign`, `lighthouse`, `balance` (tilt [from,to,at,end]), `tape` (len, unroll);
 - script: open with a stacked absurd situation ("¿Sabías que si un sábado por la tarde, en …"), real conservative fact, last line "Sígueme para más datos.", ~20–25 s.
+
+## 2026-12-18 — owner feedback
+- "El de pausar el vídeo para ver si salvas el móvil es el que más triunfa" (RETO móvil 12-15: 403 views, 5 comments, vs ~220 views / 0 comments for the rest). → Make Short c a RETO EVERY DAY (vary object, height and game type; always end with a comment CTA).
+- "Mejórame un poco las figuras 3D": Person (src/lowpoly/LowPoly.tsx) now has a smooth round head, ears, nose, blush, eye whites with pupils and highlights, neck, collar, rounded tapered torso with belt, sleeves + forearms + hands, round legs and red sneakers. The phone prop has a lit screen with app icons. Props otherwise unchanged (still faceted).

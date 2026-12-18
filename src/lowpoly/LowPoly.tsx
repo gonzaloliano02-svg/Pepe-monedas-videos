@@ -30,28 +30,59 @@ export const Person: React.FC<PersonProps> = ({
   blink = 0, look = [0, 0], brows = 0, mouth = 0, headYaw = 0, walk, wave = 0, bodyless = false,
 }) => {
   const sw = walk === undefined ? 0 : Math.sin(walk) * 0.6;
-  const eyeY = 0.08 + look[1] * 0.04;
-  const eyeX = look[0] * 0.05;
+  const eyeY = 0.08 + look[1] * 0.025;
+  const eyeX = look[0] * 0.03;
+  const soft = { roughness: 0.7 } as const; // smooth shading for the character (props stay faceted)
   return (
     <group>
       {/* head */}
       <group position={[0, 1.95, 0]} rotation={[0, headYaw, 0]}>
-        <mesh>
-          <icosahedronGeometry args={[0.42, 2]} />
-          <meshStandardMaterial color={skin} {...flat} />
+        <mesh scale={[1, 1.04, 0.96]}>
+          <sphereGeometry args={[0.42, 32, 24]} />
+          <meshStandardMaterial color={skin} {...soft} />
         </mesh>
+        {/* ears */}
+        {[-1, 1].map((s) => (
+          <mesh key={`e${s}`} position={[s * 0.41, 0.02, 0]} scale={[0.5, 1, 0.75]}>
+            <sphereGeometry args={[0.1, 14, 10]} />
+            <meshStandardMaterial color={skin} {...soft} />
+          </mesh>
+        ))}
+        {/* nose */}
+        <mesh position={[0, -0.04, 0.41]} scale={[1, 0.9, 0.9]}>
+          <sphereGeometry args={[0.065, 14, 10]} />
+          <meshStandardMaterial color={skin} {...soft} />
+        </mesh>
+        {/* cheeks */}
+        {[-1, 1].map((s) => (
+          <mesh key={`c${s}`} position={[s * 0.24, -0.1, 0.33]} scale={[1, 0.6, 0.3]}>
+            <sphereGeometry args={[0.07, 10, 8]} />
+            <meshStandardMaterial color="#e8857a" transparent opacity={0.45} />
+          </mesh>
+        ))}
         {hair && (
           <mesh position={[0, 0.08, -0.04]} scale={[1.07, 1.0, 1.08]}>
-            <sphereGeometry args={[0.42, 10, 8, 0, Math.PI * 2, 0, Math.PI * 0.62]} />
-            <meshStandardMaterial color={hair} {...flat} />
+            <sphereGeometry args={[0.42, 24, 16, 0, Math.PI * 2, 0, Math.PI * 0.62]} />
+            <meshStandardMaterial color={hair} {...soft} />
           </mesh>
         )}
         {[-1, 1].map((s) => (
           <group key={s}>
-            <mesh position={[s * 0.15 + eyeX, eyeY, 0.38]} scale={[1, Math.max(0.08, 1 - blink), 0.5]}>
-              <sphereGeometry args={[0.065, 10, 8]} />
+            {/* eye white + pupil + highlight */}
+            <mesh position={[s * 0.15, 0.08, 0.36]} scale={[1, Math.max(0.08, 1 - blink), 0.5]}>
+              <sphereGeometry args={[0.085, 16, 12]} />
+              <meshStandardMaterial color="#ffffff" roughness={0.4} />
+            </mesh>
+            <mesh position={[s * 0.15 + eyeX, eyeY, 0.4]} scale={[1, Math.max(0.08, 1 - blink), 0.5]}>
+              <sphereGeometry args={[0.05, 14, 10]} />
               <meshStandardMaterial color="#141414" roughness={0.3} />
             </mesh>
+            {blink < 0.5 && (
+              <mesh position={[s * 0.15 + eyeX + 0.018, eyeY + 0.02, 0.43]}>
+                <sphereGeometry args={[0.013, 8, 6]} />
+                <meshBasicMaterial color="#ffffff" />
+              </mesh>
+            )}
             <mesh position={[s * 0.15, 0.25 + brows * 0.04, 0.37]} rotation={[0, 0, -s * brows * 0.35]}>
               <boxGeometry args={[0.17, 0.035, 0.03]} />
               <meshStandardMaterial color="#2a1d14" />
@@ -77,30 +108,63 @@ export const Person: React.FC<PersonProps> = ({
       </group>
       {!bodyless && (
         <>
-          <mesh position={[0, 1.2, 0]}>
-            <boxGeometry args={[0.72, 0.85, 0.42]} />
-            <meshStandardMaterial color={shirt} {...flat} />
+          {/* neck */}
+          <mesh position={[0, 1.62, 0]}>
+            <cylinderGeometry args={[0.1, 0.12, 0.2, 14]} />
+            <meshStandardMaterial color={skin} {...soft} />
+          </mesh>
+          {/* torso: rounded, slightly tapered, with a collar and a belt */}
+          <mesh position={[0, 1.2, 0]} scale={[1, 1, 0.62]}>
+            <cylinderGeometry args={[0.36, 0.33, 0.82, 20]} />
+            <meshStandardMaterial color={shirt} {...soft} />
+          </mesh>
+          <mesh position={[0, 1.61, 0]} scale={[1, 0.5, 0.62]}>
+            <sphereGeometry args={[0.36, 20, 10, 0, Math.PI * 2, 0, Math.PI / 2]} />
+            <meshStandardMaterial color={shirt} {...soft} />
+          </mesh>
+          <mesh position={[0, 1.62, 0.02]} rotation={[Math.PI / 2, 0, 0]} scale={[1, 0.8, 1]}>
+            <torusGeometry args={[0.13, 0.035, 8, 20]} />
+            <meshStandardMaterial color="#ffffff" {...soft} />
+          </mesh>
+          <mesh position={[0, 0.82, 0]} scale={[1, 1, 0.64]}>
+            <cylinderGeometry args={[0.34, 0.34, 0.08, 20]} />
+            <meshStandardMaterial color="#3a2a1e" {...soft} />
           </mesh>
           {[-1, 1].map((s) => {
             const armRot = s === 1 && wave ? -wave * 2.6 + Math.sin(wave * 20) * 0.15 * wave : s * sw;
             return (
-              <group key={s} position={[s * 0.47, 1.55, 0]} rotation={[armRot, 0, s * 0.08 + (s === 1 ? wave * 0.3 : 0)]}>
-                <mesh position={[0, -0.36, 0]}>
-                  <boxGeometry args={[0.2, 0.72, 0.22]} />
-                  <meshStandardMaterial color={skin} {...flat} />
+              <group key={s} position={[s * 0.44, 1.52, 0]} rotation={[armRot, 0, s * 0.1 + (s === 1 ? wave * 0.3 : 0)]}>
+                <mesh><sphereGeometry args={[0.13, 14, 10]} /><meshStandardMaterial color={shirt} {...soft} /></mesh>
+                {/* sleeve, forearm, hand */}
+                <mesh position={[0, -0.17, 0]}>
+                  <cylinderGeometry args={[0.13, 0.115, 0.34, 12]} />
+                  <meshStandardMaterial color={shirt} {...soft} />
+                </mesh>
+                <mesh position={[0, -0.47, 0]}>
+                  <cylinderGeometry args={[0.085, 0.075, 0.34, 12]} />
+                  <meshStandardMaterial color={skin} {...soft} />
+                </mesh>
+                <mesh position={[0, -0.69, 0.01]} scale={[0.9, 1.1, 0.75]}>
+                  <sphereGeometry args={[0.105, 14, 10]} />
+                  <meshStandardMaterial color={skin} {...soft} />
                 </mesh>
               </group>
             );
           })}
           {[-1, 1].map((s) => (
-            <group key={s} position={[s * 0.18, 0.78, 0]} rotation={[-s * sw, 0, 0]}>
-              <mesh position={[0, -0.38, 0]}>
-                <boxGeometry args={[0.26, 0.78, 0.3]} />
-                <meshStandardMaterial color={pants} {...flat} />
+            <group key={s} position={[s * 0.17, 0.8, 0]} rotation={[-s * sw, 0, 0]}>
+              <mesh position={[0, -0.36, 0]}>
+                <cylinderGeometry args={[0.15, 0.12, 0.74, 14]} />
+                <meshStandardMaterial color={pants} {...soft} />
               </mesh>
-              <mesh position={[0, -0.78, 0.06]}>
-                <boxGeometry args={[0.28, 0.1, 0.42]} />
-                <meshStandardMaterial color="#f2f2f2" {...flat} />
+              {/* sneaker: rounded toe + white sole */}
+              <mesh position={[0, -0.74, 0.07]} scale={[0.85, 0.55, 1.35]}>
+                <sphereGeometry args={[0.17, 14, 10, 0, Math.PI * 2, 0, Math.PI / 2]} />
+                <meshStandardMaterial color="#e63946" {...soft} />
+              </mesh>
+              <mesh position={[0, -0.765, 0.07]} scale={[0.85, 1, 1.35]}>
+                <cylinderGeometry args={[0.17, 0.17, 0.05, 16]} />
+                <meshStandardMaterial color="#f4f4f4" {...soft} />
               </mesh>
             </group>
           ))}
