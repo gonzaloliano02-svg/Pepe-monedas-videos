@@ -3,6 +3,7 @@ import { Scale3D } from "./three/Scale3D";
 import { Avatar } from "./three/Avatar";
 import { Mascot } from "./three/Mascot";
 import { LowPolyPilot } from "./lowpoly/LowPoly";
+import { PepeTest } from "./lowpoly/RealPerson";
 import { LogoA, LogoB } from "./Logo";
 import { Short } from "./Short";
 import { Doc, type DocEpisode } from "./Doc";
@@ -13,6 +14,7 @@ import sample from "../episodes/sample.json";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+    <Composition id="PepeTest" component={PepeTest} width={1080} height={1080} fps={30} durationInFrames={1} defaultProps={{}} />
     <Composition id="LogoA" component={LogoA} width={1080} height={1080} fps={30} durationInFrames={1} />
     <Composition id="LogoB" component={LogoB} width={1080} height={1080} fps={30} durationInFrames={1} />
     <Composition id="Mascot" component={Mascot} width={1080} height={1080} fps={30} durationInFrames={1} />

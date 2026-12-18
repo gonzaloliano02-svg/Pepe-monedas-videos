@@ -2,6 +2,7 @@ import React from "react";
 import * as THREE from "three";
 import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import { ThreeCanvas } from "@remotion/three";
+import { RealPerson } from "./RealPerson";
 import { Badge, Cam, Gauge, Ground, Lights, Person, Stamp, Track, Train, Trees, blinkAt, flat } from "./LowPoly";
 import { FONT_DISPLAY } from "../theme";
 import { Hippo, Plate, Balance, BigNum, CafeTable, Chair, CoastSet, Lighthouse, MUNDO_SKY, MundoLights, ShadowAll, SignBoard, Tag, Tape, useMundo } from "./Mundo";
@@ -339,8 +340,9 @@ const Actor: React.FC<{ c: LpCast; t: number; f: number; speaking: boolean; i: n
   const scared = c.scared !== undefined && t > c.scared;
   const scaredK = scared ? Math.min(1, (t - c.scared!) * 5) : 0;
   const lookV: [number, number] = c.look ?? (talking ? [Math.sin(f / 30 + i) * 0.3, 0] : [Math.sin(f / 22 + i * 2) * 0.6, 0]);
+  const Fig = (c.who ?? "pepe") === "pepe" && !c.lie ? RealPerson : Person;
   const p = (
-    <Person {...look} shirt={c.color ?? look.shirt} blink={blinkAt(f, 50 + i * 13, i * 17)} look={lookV}
+    <Fig {...look} shirt={c.color ?? look.shirt} blink={blinkAt(f, 50 + i * 13, i * 17)} look={lookV}
       brows={scared ? 1 : c.brows ?? 0.2} mouth={scared ? 0.9 : mouth} walk={walking ? t * 9 : undefined}
       wave={wave} headYaw={talking ? Math.sin(f / 14) * 0.12 : 0} bodyless={!!c.lie} />
   );
