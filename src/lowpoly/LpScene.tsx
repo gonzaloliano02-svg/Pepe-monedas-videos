@@ -5,7 +5,8 @@ import { ThreeCanvas } from "@remotion/three";
 import { RealPerson } from "./RealPerson";
 import { Badge, Cam, Gauge, Ground, Lights, Person, Stamp, Track, Train, Trees, blinkAt, flat } from "./LowPoly";
 import { FONT_DISPLAY } from "../theme";
-import { Hippo, Plate, Balance, BigNum, CafeTable, Chair, CoastSet, Lighthouse, MUNDO_SKY, MundoLights, ShadowAll, SignBoard, Tag, Tape, useMundo } from "./Mundo";
+import { CafeSet, CitySet, ClassroomSet, DEFAULT_TIME, ForestSet, GymSet, INDOOR, LivingSet, MountainSet, PALETTES, ParkSet, RooftopSet, SnowSet, SupermarketSet, TimeLights, TimeOfDay } from "./Sets";
+import { Hippo, Plate, Balance, BigNum, CafeTable, Chair, CoastSet, Lighthouse, MundoLights, ShadowAll, SignBoard, Tag, Tape, useMundo } from "./Mundo";
 
 // Scene type "lp" (2026-11-23, owner: "me gusta… mucho mejor"): data-driven low-poly 3D.
 // All times are in SECONDS from the scene start. Positions are [x, z] on the floor (y up),
@@ -67,7 +68,9 @@ export type LpOverlay =
   | { kind: "pause"; at: number; end?: number }
   | { kind: "ranks"; at: number; h0?: number };
 export type LpSpec = {
-  set?: "coast" | "tracks" | "bed" | "room" | "street" | "field" | "desert" | "kitchen" | "beach" | "space" | "office" | "night";
+  set?: "coast" | "tracks" | "bed" | "room" | "street" | "field" | "desert" | "kitchen" | "beach" | "space" | "office" | "night"
+    | "park" | "city" | "snow" | "forest" | "mountain" | "rooftop" | "supermarket" | "classroom" | "gym" | "living" | "cafe";
+  time?: TimeOfDay; // mundo look: sky + light palette (default per set, see Sets.tsx DEFAULT_TIME)
   cam?: { from?: V3; to?: V3; look?: V3; fov?: number; shake?: [number, number, number] };
   // hard cuts inside one narration line: each shot holds from `at` (s) until the next one
   shots?: { at: number; from: V3; to?: V3; look?: V3; fov?: number }[];
@@ -108,8 +111,19 @@ const Buildings: React.FC = () => (
   </>
 );
 
-const Set: React.FC<{ set: LpSpec["set"]; moon?: boolean }> = ({ set, moon = true }) => {
+const Set: React.FC<{ set: LpSpec["set"]; moon?: boolean; night?: boolean }> = ({ set, moon = true, night }) => {
   switch (set) {
+    case "park": return <ParkSet night={night} />;
+    case "city": return <CitySet night={night} />;
+    case "snow": return <SnowSet />;
+    case "forest": return <ForestSet />;
+    case "mountain": return <MountainSet />;
+    case "rooftop": return <RooftopSet />;
+    case "supermarket": return <SupermarketSet />;
+    case "classroom": return <ClassroomSet />;
+    case "gym": return <GymSet />;
+    case "living": return <LivingSet />;
+    case "cafe": return <CafeSet />;
     case "coast":
       return <CoastSet />;
     case "tracks":
@@ -509,6 +523,9 @@ const DEFAULT_CAM: Record<string, { from: V3; look: V3; fov?: number }> = {
   room: { from: [0, 2.4, 7], look: [0, 1.5, 0] },
   office: { from: [0, 2.4, 7], look: [0, 1.5, 0] },
   kitchen: { from: [0, 2.4, 7], look: [0, 1.5, 0] },
+  supermarket: { from: [0, 2.4, 7], look: [0, 1.5, 0] }, classroom: { from: [0, 2.4, 7], look: [0, 1.5, 0] },
+  gym: { from: [0, 2.4, 7], look: [0, 1.5, 0] }, living: { from: [0, 2.4, 7], look: [0, 1.5, 0] }, cafe: { from: [0, 2.4, 7], look: [0, 1.5, 0] },
+  rooftop: { from: [0.8, 2.2, 7], look: [0, 1.4, -2] },
   tracks: { from: [0.4, 1.1, 8], look: [0, 2.2, -30], fov: 55 },
   space: { from: [0, 2, 8], look: [0, 1.5, 0] },
 };
@@ -533,20 +550,22 @@ export const LpSceneView: React.FC<{ spec: LpSpec; words?: { w: string; t: numbe
     fov = sh.fov ?? fov;
   }
   const mundo = useMundo();
+  const time: TimeOfDay = spec.time ?? DEFAULT_TIME[set] ?? "golden";
+  const pal = PALETTES[time];
   const sh = spec.cam?.shake;
   const amp = sh && t > sh[0] && t < sh[1] ? sh[2] : 0;
   const shk: V3 = [Math.sin(f * 2.1) * amp, Math.cos(f * 2.7) * amp, 0];
   const speaking = !words?.length || words.some((w, i) => t >= w.t && t < (words[i + 1]?.t ?? w.t + 0.4) && t < w.t + 0.55);
   return (
-    <AbsoluteFill style={{ background: mundo && set !== "space" && set !== "night" ? MUNDO_SKY : SKY[set] ?? "#3b2a22" }}>
+    <AbsoluteFill style={{ background: mundo && set !== "space" ? (INDOOR.has(set) ? "#3b2a22" : pal.sky) : SKY[set] ?? "#3b2a22" }}>
       <ThreeCanvas width={width} height={height} shadows>
         <Cam pos={[pos[0] + shk[0], pos[1] + shk[1], pos[2]]} target={look} fov={fov} />
-        {mundo ? <MundoLights /> : set === "bed" || set === "room" || set === "office" || set === "kitchen" ? (
+        {mundo && set !== "space" ? <TimeLights p={pal} indoor={INDOOR.has(set)} /> : mundo ? <MundoLights /> : set === "bed" || set === "room" || set === "office" || set === "kitchen" ? (
           <><ambientLight intensity={0.65} /><directionalLight position={[2, 8, 5]} intensity={1.8} color="#fff1dc" /></>
         ) : set === "space" || set === "night" ? (
           <><ambientLight intensity={0.5} /><directionalLight position={[5, 6, 5]} intensity={1.6} color="#cfd8ff" /></>
         ) : <Lights />}
-        <Set set={set} moon={spec.moon} />
+        <Set set={set} moon={spec.moon} night={time === "night" || time === "dusk"} />
         {(spec.objects ?? []).map((o, i) => <Obj key={i} o={o} t={t} />)}
         {(spec.cast ?? []).map((c, i) => <Actor key={i} c={c} t={t} f={f} speaking={speaking} i={i} />)}
         {mundo ? <ShadowAll /> : null}

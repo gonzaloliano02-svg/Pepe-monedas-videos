@@ -509,3 +509,12 @@ Episode field `"look": "mundo"` on a vertical `story` with `lp` scenes:
   and drives morphs (blink, mouthOpen, browsUp/Down, smile). `Actor` uses it for `who: "pepe"` unless `lie` (bed scenes keep the low-poly Person).
 - QA stills: composition `PepeTest` (`--props='{"cam":"face"}'` or `"body"`, plus wave/walk/mouth/blink).
 - Gotcha: GLTFLoader sets depthWrite=false on BLEND materials → eyebrows/eyelashes vanished behind the skin; RealPerson forces depthWrite=true + alphaTest.
+
+### 2026-12-18 — backgrounds must keep changing (owner: "vete cambiando de fondos, que parece siempre el mismo")
+- New sets in `src/lowpoly/Sets.tsx`: park, city, snow, forest, mountain, rooftop (night skyline), supermarket, classroom, gym, living, cafe
+  (plus the old coast, kitchen, beach, desert, street, field, tracks, bed, room, office, space, night).
+- New per-scene field `time`: day | golden | dusk | night | overcast | morning → sky gradient + lights + fog (mundo look).
+  Defaults per set in `DEFAULT_TIME` (coast golden, park day, city overcast, forest morning, rooftop night…). park/city light up lamps & windows at dusk/night.
+- RULES: pick the set that fits the topic (food → kitchen/cafe/supermarket, body → gym/living, school facts → classroom, cold → snow…).
+  Never the same main set+time as either of the two previous shorts — `build_episode.py` refuses it (`allowSameSet: true` to override).
+  Inside one short, change set at least once when the story moves (e.g. living → street → park), and vary `time`.

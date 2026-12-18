@@ -529,9 +529,41 @@ def build_story(ep: dict, adir: Path) -> None:
     print(f"OK {out} {total / fps / 60:.1f} min {out.stat().st_size / 1e6:.0f} MB", flush=True)
 
 
+def _sets_of(ep) -> list:
+    out = []
+    def walk(o):
+        if isinstance(o, dict):
+            if isinstance(o.get("set"), str):
+                out.append(o["set"] + ("/" + o["time"] if isinstance(o.get("time"), str) else ""))
+            for v in o.values():
+                walk(v)
+        elif isinstance(o, list):
+            for v in o:
+                walk(v)
+    walk(ep)
+    return out
+
+
+def check_set_variety(ep):
+    """Owner 2026-12-18: backgrounds must keep changing. Refuse a short whose main set
+    (set/time) is the same as in either of the two previously built shorts."""
+    mine = _sets_of(ep)
+    if not mine:
+        return
+    main_set = max(set(mine), key=mine.count)
+    prev = sorted(p for p in (ROOT / "build").glob("*.props.json") if not p.name.startswith(ep["id"]))[-2:]
+    for p in prev:
+        theirs = _sets_of(json.loads(p.read_text()))
+        if theirs and max(set(theirs), key=theirs.count) == main_set and not ep.get("allowSameSet"):
+            sys.exit(f"SET VARIETY: {ep['id']} uses '{main_set}' like {p.name.split(".")[0]}. Pick another set/time "
+                     f"(park, city, snow, forest, mountain, rooftop, supermarket, classroom, gym, living, cafe, "
+                     f"kitchen, beach, desert, street, coast...; time: day/golden/dusk/night/overcast/morning).")
+
+
 def main(path: str):
     ep = json.loads(Path(path).read_text())
     eid = ep["id"]
+    check_set_variety(ep)
     adir = ROOT / "public" / "episodes" / eid
     adir.mkdir(parents=True, exist_ok=True)
     (ROOT / "build").mkdir(exist_ok=True)
