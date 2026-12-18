@@ -88,6 +88,7 @@ export type StoryEpisode = {
   tags: string[];
   scenes: StoryScene[];
   look?: "mundo"; // owner reference 2026-12-10: golden-hour world, top captions, fast cuts
+  danceEnd?: boolean | number; // mundo: Pepe dances in the last scene (default on); a number picks the style
   music?: string;
   musicVolume?: number;
   vertical?: boolean;
@@ -688,6 +689,23 @@ const Brand: React.FC = () => (
   </div>
 );
 
+// owner 2026-12-18: "que baile el muñequillo ... cuando estés diciendo el plot final".
+// In mundo Shorts, Pepe dances through the last two scenes (punchline + CTA) (unless danceEnd: false
+// or the cast already sets "dance"). The style changes from episode to episode.
+const withEndDance = (ep: StoryEpisode): StoryScene[] => {
+  if (ep.look !== "mundo" || ep.danceEnd === false) return ep.scenes;
+  const isPepe = (c: any) => (c.who ?? "pepe") === "pepe" && !c.lie;
+  // the punchline line + the closing "Sígueme…" line: the last two scenes with Pepe on screen
+  const withPepe = ep.scenes.map((s, i) => (s.type === "lp" && s.lp?.cast?.some(isPepe) ? i : -1)).filter((i) => i >= 0);
+  const dancing = new Set(withPepe.slice(-2).filter((i) => i >= ep.scenes.length - 2));
+  if (!dancing.size) return ep.scenes;
+  const style = typeof ep.danceEnd === "number" ? ep.danceEnd : [...ep.id].reduce((a, ch) => a + ch.charCodeAt(0), 0) % 4;
+  return ep.scenes.map((s, i) => !dancing.has(i) ? s : {
+    ...s,
+    lp: { ...s.lp, cast: s.lp!.cast!.map((c) => isPepe(c) && !c.dance ? { ...c, dance: [0.25, 999] as [number, number], danceStyle: c.danceStyle ?? style } : c) },
+  });
+};
+
 export const Story: React.FC<StoryEpisode> = (ep) => {
   const [handle] = useState(() => delayRender("fonts"));
   useEffect(() => {
@@ -697,7 +715,7 @@ export const Story: React.FC<StoryEpisode> = (ep) => {
     <MundoCtx.Provider value={ep.look === "mundo"}>
     <AbsoluteFill style={{ background: "#000", color: "#fff", fontFamily: FONT_BODY }}>
       <Series>
-        {ep.scenes.map((s, i) => (
+        {withEndDance(ep).map((s, i) => (
           <Series.Sequence key={i} durationInFrames={s.durationInFrames ?? 120}>
             <SceneView s={s} />
           </Series.Sequence>

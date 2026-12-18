@@ -21,6 +21,8 @@ export type LpCast = {
   rot?: number; // facing, radians (0 = towards camera)
   talk?: boolean | [number, number][]; // true = while the narration speaks; or time ranges
   wave?: [number, number];
+  dance?: [number, number]; // dance between these times (Pepe only)
+  danceStyle?: number; // 0 raise-the-roof, 1 twist, 2 disco, 3 robot
   armUp?: number; // 0..1 right arm held forward/up (no waving), e.g. holding a coin
   look?: [number, number];
   brows?: number;
@@ -355,10 +357,12 @@ const Actor: React.FC<{ c: LpCast; t: number; f: number; speaking: boolean; i: n
   const scaredK = scared ? Math.min(1, (t - c.scared!) * 5) : 0;
   const lookV: [number, number] = c.look ?? (talking ? [Math.sin(f / 30 + i) * 0.3, 0] : [Math.sin(f / 22 + i * 2) * 0.6, 0]);
   const Fig = (c.who ?? "pepe") === "pepe" && !c.lie ? RealPerson : Person;
+  const danceK = c.dance ? ease(t, c.dance[0], c.dance[0] + 0.35) * (1 - ease(t, c.dance[1] - 0.3, c.dance[1])) : 0;
+  const dance = danceK > 0 ? { k: danceK, t: t - c.dance![0], style: c.danceStyle ?? 0 } : undefined;
   const p = (
     <Fig {...look} shirt={c.color ?? look.shirt} blink={blinkAt(f, 50 + i * 13, i * 17)} look={lookV}
       brows={scared ? 1 : c.brows ?? 0.2} mouth={scared ? 0.9 : mouth} walk={walking ? t * 9 : undefined}
-      wave={wave} headYaw={talking ? Math.sin(f / 14) * 0.12 : 0} bodyless={!!c.lie} />
+      wave={dance ? 0 : wave} dance={dance} headYaw={talking && !dance ? Math.sin(f / 14) * 0.12 : 0} bodyless={!!c.lie} />
   );
   if (c.lie) {
     const sx = c.lie === "left" ? -0.52 : 0.52;

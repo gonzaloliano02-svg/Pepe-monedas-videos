@@ -518,3 +518,9 @@ Episode field `"look": "mundo"` on a vertical `story` with `lp` scenes:
 - RULES: pick the set that fits the topic (food → kitchen/cafe/supermarket, body → gym/living, school facts → classroom, cold → snow…).
   Never the same main set+time as either of the two previous shorts — `build_episode.py` refuses it (`allowSameSet: true` to override).
   Inside one short, change set at least once when the story moves (e.g. living → street → park), and vary `time`.
+
+### 2026-12-18 — Pepe dances at the end (owner: "que baile el muñequillo ... cuando estés diciendo el plot final")
+- Automatic in every "mundo" Short: Pepe dances through the last two scenes (punchline + "Sígueme…"), see `withEndDance` in Story.tsx.
+  Style rotates per episode id: 0 raise-the-roof, 1 twist, 2 disco point, 3 robot (`applyDance` in RealPerson.tsx, 120 bpm).
+- Episode `"danceEnd": false` turns it off, a number forces the style. Per cast member: `"dance": [start, end]`, `"danceStyle": n`
+  (use it e.g. for a celebration mid-video). QA stills: PepeTest `--props='{"cam":"body","dance":2,"danceT":0.4}'`.

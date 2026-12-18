@@ -22,6 +22,7 @@ export type PersonProps = {
   headYaw?: number;
   walk?: number; // phase in radians; arms/legs swing when set
   wave?: number; // 0..1 right arm raised
+  dance?: { k: number; t: number; style: number }; // k 0..1 blend, t seconds since start (RealPerson only)
   bodyless?: boolean;
 };
 
