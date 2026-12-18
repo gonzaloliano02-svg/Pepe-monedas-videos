@@ -408,10 +408,15 @@
 - pie dormido 703e980b-2061-4e84-9ec7-77fc7bde1127
 - paloma eba7fe7a-4959-4c60-aa37-fb10cc414c16
 - ~~hipo~~ → YouTube x7d4m55HNsc (12-17 12:00)
-- dedos 9426fb66-606c-4a9a-a6fd-d410f9b60a2b
+- ~~dedos~~ → YouTube -dxLxvGu7lg (12-18 16:00)
 - estornudo 51b58510-770a-46b2-b99a-3e3a10898c94
 - piel de gallina 95e9f2e7-2410-46df-9661-7dbb3f0a89ef
 - ~~tostada~~ → YouTube 8Mp7tr_ZVhA (12-17 16:00)
-- botella c6621492-a276-4acf-8361-033bb36c2534
-- faro 6f0b7e3a-167a-494a-9019-46e9364e6db2
+- ~~botella~~ → YouTube UrkFXKJpY3Y (12-18 10:00)
+- ~~faro~~ → YouTube C3LAdedcD70 (12-18 12:00)
 (Título/descr./tags: del JSON del episodio, título + " #shorts". Tachar los que se publiquen.)
+
+## 2026-12-18 — ElevenLabs sigue sin créditos
+- Sin Shorts nuevos (9.994/10.000; reset 2027-01-05).
+- TikTok 12-17: estornudo (dce6dd33-b407-4b0a-a353-2ec1bd66a670) y piel de gallina (f92afec3-fcda-4f58-baf0-7e3874ccbbc1) quedaron en reconciliationRequired y no aparecen en el perfil público el 12-18 06:40Z. No se republican para evitar duplicados; pedido al dueño que lo revise en la app.
+- YouTube 12-18: botella UrkFXKJpY3Y (10:00), faro C3LAdedcD70 (12:00), dedos -dxLxvGu7lg (16:00).
