@@ -420,3 +420,6 @@
 - Sin Shorts nuevos (9.994/10.000; reset 2027-01-05).
 - TikTok 12-17: estornudo (dce6dd33-b407-4b0a-a353-2ec1bd66a670) y piel de gallina (f92afec3-fcda-4f58-baf0-7e3874ccbbc1) quedaron en reconciliationRequired y no aparecen en el perfil público el 12-18 06:40Z. No se republican para evitar duplicados; pedido al dueño que lo revise en la app.
 - YouTube 12-18: botella UrkFXKJpY3Y (10:00), faro C3LAdedcD70 (12:00), dedos -dxLxvGu7lg (16:00).
+
+## 2026-12-19 — ElevenLabs sigue sin créditos (9.994/10.000)
+- vidIQ confirma que los TikTok del 12-17 fallaron (retriesExhausted: "TikTok never published the video") → sin riesgo de duplicado, reprogramados: estornudo 11:00Z (pub 915df168-c4af-4ed7-83be-066cfd177213), piel de gallina 17:00Z (pub 3d212478-9efa-4d70-83da-cdaa4b80cc61), mismos postIds.
