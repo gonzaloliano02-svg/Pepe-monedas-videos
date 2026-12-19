@@ -401,9 +401,9 @@
 - Sin TikTok nuevo hoy. YouTube: 3 del backlog tras 08:00Z.
 
 ### YouTube backlog (uploadId vidIQ, ya publicados en TikTok)
-- móvil-agua dfa7d6ae-cb26-4097-a88b-a21b50d32883
-- sandía 55621535-47dd-4158-9d1d-befd4a738985
-- guindilla b9a9b635-42aa-4927-873e-65aa459ec2ea
+- ~~móvil-agua~~ → YouTube rhjk0L8iFF8 (12-19 10:00)
+- ~~sandía~~ → YouTube kTDbhAu_3Ts (12-19 12:00)
+- ~~guindilla~~ → YouTube 8niNJQJlgZA (12-19 16:00)
 - ~~gota~~ → YouTube g9rnW3jCowA (12-17 10:00)
 - pie dormido 703e980b-2061-4e84-9ec7-77fc7bde1127
 - paloma eba7fe7a-4959-4c60-aa37-fb10cc414c16
@@ -423,3 +423,4 @@
 
 ## 2026-12-19 — ElevenLabs sigue sin créditos (9.994/10.000)
 - vidIQ confirma que los TikTok del 12-17 fallaron (retriesExhausted: "TikTok never published the video") → sin riesgo de duplicado, reprogramados: estornudo 11:00Z (pub 915df168-c4af-4ed7-83be-066cfd177213), piel de gallina 17:00Z (pub 3d212478-9efa-4d70-83da-cdaa4b80cc61), mismos postIds.
+- YouTube 12-19 (backlog, cuota 3/3): móvil-agua rhjk0L8iFF8 (09:00Z), sandía kTDbhAu_3Ts (11:00Z), guindilla 8niNJQJlgZA (15:00Z). Quedan en backlog: pie dormido, paloma, estornudo, piel de gallina.
