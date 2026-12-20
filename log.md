@@ -441,3 +441,18 @@
 - rayo 07accc58-cd23-49e7-a817-ae8b8e6b23c0 (episodes/2026-12-17-a.json)
 - desierto c51d38b6-8787-45a2-9c04-bbea866b9ccd (episodes/2026-12-17-b.json)
 - piel de gallina 95e9f2e7-2410-46df-9661-7dbb3f0a89ef
+
+## 2026-12-20 (c) — 3 Shorts más, adelantados para el 12-21 (voz vidIQ Antonio, 14 créditos los 3 juntos)
+- 2026-12-17-c plátanos (23.1 s; cocina/súper, mañana): upload d2a56a33-735d-4c8a-9e01-128b47edd1f0, TikTok post 48ce31bf-6774-4c13-abb7-5d62d2a58c7a → 12-21 09:00Z.
+- 2026-12-21-a ventisca Sierra Nevada (24.2 s; salón → montaña → nieve atardecer/noche → cafetería): upload 82b155d3-400a-4e42-8498-fa70c907cdc5, TikTok post 257abdd3-13b9-48f2-8e2a-5667708fe501 → 12-21 11:00Z.
+- 2026-12-21-reto tarta de cumpleaños (salón, noche, cámara lenta ×2): upload 0f032823-4a64-40ec-a6ce-68d67985bb74, TikTok post 6ca728a5-9a75-4ada-943f-928604bea4cc → 12-21 17:00Z.
+- Créditos vidIQ: 137 − 14 = 123.
+
+### TikTok programados
+- 12-20: rayo 09:00Z, desierto 11:00Z, reto hamburguesa 17:00Z.
+- 12-21: plátanos 09:00Z, ventisca 11:00Z, reto tarta 17:00Z (LLENO → los Shorts nuevos del 12-21 van a TikTok el 12-22).
+
+### YouTube pendientes (actualizado; RETO primero)
+- 12-21: reto hamburguesa 8fe06f20-6884-41f4-8202-65aabedd3a2f, piel de gallina 95e9f2e7-2410-46df-9661-7dbb3f0a89ef, rayo 07accc58-cd23-49e7-a817-ae8b8e6b23c0
+- 12-22: reto tarta 0f032823-4a64-40ec-a6ce-68d67985bb74, desierto c51d38b6-8787-45a2-9c04-bbea866b9ccd, ventisca 82b155d3-400a-4e42-8498-fa70c907cdc5
+- 12-23: plátanos d2a56a33-735d-4c8a-9e01-128b47edd1f0 (+ los nuevos)
