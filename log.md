@@ -424,3 +424,6 @@
 ## 2026-12-19 — ElevenLabs sigue sin créditos (9.994/10.000)
 - vidIQ confirma que los TikTok del 12-17 fallaron (retriesExhausted: "TikTok never published the video") → sin riesgo de duplicado, reprogramados: estornudo 11:00Z (pub 915df168-c4af-4ed7-83be-066cfd177213), piel de gallina 17:00Z (pub 3d212478-9efa-4d70-83da-cdaa4b80cc61), mismos postIds.
 - YouTube 12-19 (backlog, cuota 3/3): móvil-agua rhjk0L8iFF8 (09:00Z), sandía kTDbhAu_3Ts (11:00Z), guindilla 8niNJQJlgZA (15:00Z). Quedan en backlog: pie dormido, paloma, estornudo, piel de gallina.
+
+## 2026-12-20 — ElevenLabs sigue sin créditos (9.994/10.000)
+- TikTok reintentados el 12-19: estornudo https://www.tiktok.com/@pepe.monedass/video/7720969073168895271 y piel de gallina https://www.tiktok.com/@pepe.monedass/video/7721063291006586151 (completed en vidIQ).
