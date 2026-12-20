@@ -524,3 +524,12 @@ Episode field `"look": "mundo"` on a vertical `story` with `lp` scenes:
   Style rotates per episode id: 0 raise-the-roof, 1 twist, 2 disco point, 3 robot (`applyDance` in RealPerson.tsx, 120 bpm).
 - Episode `"danceEnd": false` turns it off, a number forces the style. Per cast member: `"dance": [start, end]`, `"danceStyle": n`
   (use it e.g. for a celebration mid-video). QA stills: PepeTest `--props='{"cam":"body","dance":2,"danceT":0.4}'`.
+
+### 2026-12-20 — voice through vidIQ while ElevenLabs is out (owner: "busca otro sitio gratis para crear voz")
+- vidIQ `vidiq_voiceover_generate` uses ElevenLabs voices and charges vidIQ credits (claim `vidiq_daily_credits_claim` daily, +20).
+  Batch ALL lines of the day's Shorts in ONE call with `scriptLines` (17 lines / 841 chars = 14 credits). Always `quoteOnly` first.
+- Voice: **Antonio** `9iaRiYAiGlZImkI1Ruyh` (young Spanish/Castilian male). Juanjo's id is NOT accepted: vidIQ silently falls back to
+  "Brian" (English) even though the quote looks fine — never pass an id that `vidiq_voiceover_list_voices` (language "es") doesn't list.
+- Import: save the tool's `result` JSON, then `python3 scripts/vidiq_voice_import.py result.json <id> [<id>...]`
+  (lines in scene order; needs assets.vidiq.com, allowed in the environment 12-20). It writes s<i>.wav and sets `"voice": "vidiq"`,
+  then build as usual. Also new: `"voice": "none"` = text + music only (reading time per scene, or "secs").

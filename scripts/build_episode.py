@@ -448,6 +448,7 @@ def build_story(ep: dict, adir: Path) -> None:
     fps = 24
     total = 0
     gen_ai_images(ep, adir)
+    silent = ep.get("voice") == "none"  # text-on-screen + music only (no voice at all; never a substitute voice)
     eleven = ep.get("voice", "eleven") == "eleven"
     if eleven:  # one ElevenLabs session for every line of the episode
         eleven_batch([(sc["narration"], adir / f"s{i}.wav") for i, sc in enumerate(ep["scenes"])])
@@ -458,12 +459,22 @@ def build_story(ep: dict, adir: Path) -> None:
                 subprocess.run(["curl", "-sSfL", "-o", str(clip), sc["src"]], check=True)
             sc["src"] = f"episodes/{eid}/clip{i}.mp4"
         wav = adir / f"s{i}.wav"
-        secs = tts(sc["narration"], wav, ELEVEN_TAG if eleven else None)
-        sc["audio"] = f"episodes/{eid}/s{i}.wav"
+        if ep.get("voice") == "vidiq":  # lines voiced through vidIQ voiceover, imported by scripts/vidiq_voice_import.py
+            if not wav.exists():
+                sys.exit(f"VOICE: {wav} missing — generate the lines with vidiq_voiceover_generate and run scripts/vidiq_voice_import.py")
+            with wave.open(str(wav), "rb") as wf:
+                secs = wf.getnframes() / wf.getframerate()
+            sc["audio"] = f"episodes/{eid}/s{i}.wav"
+        elif silent:  # reading time: ~0.36 s per word, at least 1.6 s (override with "secs")
+            secs = float(sc.get("secs") or max(1.6, 0.36 * len(sc["narration"].split()) + 0.4))
+            sc.pop("audio", None)
+        else:
+            secs = tts(sc["narration"], wav, ELEVEN_TAG if eleven else None)
+            sc["audio"] = f"episodes/{eid}/s{i}.wav"
         # VIRAL V2 (2026-11-22): Shorts talk faster and cut tighter (less dead air).
         # ElevenLabs "Juanjo" already talks fast: no speed-up unless "elevenTempo" is set.
         tempo = float(ep.get("elevenTempo", 1.0)) if eleven else float(ep.get("tempo", 1.0))
-        if tempo != 1.0:
+        if tempo != 1.0 and not silent:
             fast = adir / f"t{i}.wav"
             if not fast.exists() or fast.stat().st_mtime < wav.stat().st_mtime:
                 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(wav), "-af", f"atempo={tempo}", str(fast)], check=True)
@@ -484,14 +495,14 @@ def build_story(ep: dict, adir: Path) -> None:
         total += sc["durationInFrames"]
     print(f"narration {total / fps / 60:.1f} min, {len(ep['scenes'])} scenes", flush=True)
     stop_tts()
-    if ep.get("vertical"):
+    if ep.get("vertical") and not silent:
         add_word_times(ep)
     make_parallax_clips(ep, adir)
     make_long_music(total / fps, adir / "music.wav", seed=sum(map(ord, eid)))
     ep["music"] = f"episodes/{eid}/music.wav"
     vertical = bool(ep.get("vertical"))
     if vertical:  # animated Short (1080x1920): music a bit louder, as in the other Shorts
-        ep.setdefault("musicVolume", 0.25)
+        ep.setdefault("musicVolume", 0.55 if silent else 0.25)
     props = ROOT / "build" / f"{eid}.props.json"
     props.write_text(json.dumps(ep, ensure_ascii=False))
     out = ROOT / "videos" / f"{eid}.mp4"
