@@ -405,11 +405,11 @@
 - ~~sandía~~ → YouTube kTDbhAu_3Ts (12-19 12:00)
 - ~~guindilla~~ → YouTube 8niNJQJlgZA (12-19 16:00)
 - ~~gota~~ → YouTube g9rnW3jCowA (12-17 10:00)
-- pie dormido 703e980b-2061-4e84-9ec7-77fc7bde1127
-- paloma eba7fe7a-4959-4c60-aa37-fb10cc414c16
+- ~~pie dormido~~ → YouTube uuJE0oH3_h4 (12-20 10:00)
+- ~~paloma~~ → YouTube la3v4c7-Ipk (12-20 12:00)
 - ~~hipo~~ → YouTube x7d4m55HNsc (12-17 12:00)
 - ~~dedos~~ → YouTube -dxLxvGu7lg (12-18 16:00)
-- estornudo 51b58510-770a-46b2-b99a-3e3a10898c94
+- ~~estornudo~~ → YouTube 8hTLzFtHQOI (12-20 16:00)
 - piel de gallina 95e9f2e7-2410-46df-9661-7dbb3f0a89ef
 - ~~tostada~~ → YouTube 8Mp7tr_ZVhA (12-17 16:00)
 - ~~botella~~ → YouTube UrkFXKJpY3Y (12-18 10:00)
@@ -427,3 +427,4 @@
 
 ## 2026-12-20 — ElevenLabs sigue sin créditos (9.994/10.000)
 - TikTok reintentados el 12-19: estornudo https://www.tiktok.com/@pepe.monedass/video/7720969073168895271 y piel de gallina https://www.tiktok.com/@pepe.monedass/video/7721063291006586151 (completed en vidIQ).
+- YouTube 12-20 (backlog, 3/3): pie dormido uuJE0oH3_h4 (09:00Z), paloma la3v4c7-Ipk (11:00Z), estornudo 8hTLzFtHQOI (15:00Z). Backlog restante: solo piel de gallina (95e9f2e7-2410-46df-9661-7dbb3f0a89ef) → 12-21.
