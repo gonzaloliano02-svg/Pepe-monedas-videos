@@ -428,3 +428,16 @@
 ## 2026-12-20 — ElevenLabs sigue sin créditos (9.994/10.000)
 - TikTok reintentados el 12-19: estornudo https://www.tiktok.com/@pepe.monedass/video/7720969073168895271 y piel de gallina https://www.tiktok.com/@pepe.monedass/video/7721063291006586151 (completed en vidIQ).
 - YouTube 12-20 (backlog, 3/3): pie dormido uuJE0oH3_h4 (09:00Z), paloma la3v4c7-Ipk (11:00Z), estornudo 8hTLzFtHQOI (15:00Z). Backlog restante: solo piel de gallina (95e9f2e7-2410-46df-9661-7dbb3f0a89ef) → 12-21.
+
+## 2026-12-20 (b) — Voz nueva: vidIQ voiceover (Antonio) + 3 Shorts nuevos
+- Voz: ElevenLabs agotado → vidIQ `vidiq_voiceover_generate` con scriptLines (todas las líneas en 1 job), voz **Antonio 9iaRiYAiGlZImkI1Ruyh** (castellano). Juanjo NO es aceptado por vidIQ (cae a "Brian", inglés). Import: `python3 scripts/vidiq_voice_import.py result.json <id>` → `"voice":"vidiq"`. ~14 créditos vidIQ por Short; claim diario +20.
+- 2026-12-17-a rayo en el coche (20.0 s, QA ok): upload 07accc58-cd23-49e7-a817-ae8b8e6b23c0, TikTok post 9b976be8-b261-4988-af64-f1d1975c0af6 programado 12-20 09:00Z.
+- 2026-12-17-b desierto Tabernas (22.9 s, QA ok): upload c51d38b6-8787-45a2-9c04-bbea866b9ccd, TikTok post 15579bbd-6c36-4a85-81c5-fbcee449acae programado 11:00Z.
+- 2026-12-20-reto hamburguesa en la cafetería (14.6 s, QA ok, baile robot): upload 8fe06f20-6884-41f4-8202-65aabedd3a2f, TikTok post cf95b1c4-ad57-44a5-a952-b95194ae923c programado 17:00Z.
+- YouTube 12-21 (cuota reset 08:00Z): RETO hamburguesa 09:00Z, piel de gallina (backlog) 11:00Z, rayo 15:00Z. Desierto → 12-22.
+
+### YouTube pendientes (uploadId)
+- reto hamburguesa 8fe06f20-6884-41f4-8202-65aabedd3a2f (episodes/2026-12-20-reto.json)
+- rayo 07accc58-cd23-49e7-a817-ae8b8e6b23c0 (episodes/2026-12-17-a.json)
+- desierto c51d38b6-8787-45a2-9c04-bbea866b9ccd (episodes/2026-12-17-b.json)
+- piel de gallina 95e9f2e7-2410-46df-9661-7dbb3f0a89ef
