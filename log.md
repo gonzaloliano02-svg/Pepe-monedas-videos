@@ -473,3 +473,5 @@
 - 12-22: reto tarta 0f032823-4a64-40ec-a6ce-68d67985bb74, desierto c51d38b6-8787-45a2-9c04-bbea866b9ccd, ventisca 82b155d3-400a-4e42-8498-fa70c907cdc5
 - 12-23: reto bola/pelota e16060c5-89d5-4e94-b07f-74125418ac79, plátanos d2a56a33-735d-4c8a-9e01-128b47edd1f0, café 55627f3d-1a9e-402f-ab40-8f2d54df813d
 - 12-24: mosquito 3de6c2bb-609b-4a7e-ba7d-4219f4952b98 (+ nuevos)
+- (12-21, 11:30Z tras reinicio del worker) YouTube 12-21 publicado con horas movidas: reto hamburguesa https://www.youtube.com/watch?v=BTYZop-xOqk (12:00Z) · piel de gallina https://www.youtube.com/watch?v=CrhNfoKe_RQ (14:00Z) · rayo https://www.youtube.com/watch?v=EuB18wJHh-o (16:00Z). Cuota 3/3. Backlog antiguo agotado.
+- TikTok 12-21 entregados: plátanos https://www.tiktok.com/@pepe.monedass/video/7721679814620400935 · ventisca https://www.tiktok.com/@pepe.monedass/video/7721710723918794023 · reto tarta 17:00Z programado.
