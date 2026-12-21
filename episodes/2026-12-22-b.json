@@ -1,0 +1,483 @@
+{
+ "format": "story",
+ "vertical": true,
+ "look": "mundo",
+ "scenePad": 0.1,
+ "id": "2026-12-22-b",
+ "title": "¿Y si te pica un MOSQUITO? 🦟",
+ "description": "¿Y si te pica un mosquito? 🦟\n\nDato real: solo pican las hembras, porque necesitan la sangre para poder poner huevos; los machos se alimentan de néctar. Para encontrarte se guían sobre todo por el dióxido de carbono que sueltas al respirar y por el calor y el olor del cuerpo. Lo de dormir con un calcetín da igual.\n\nVídeo creado con ayuda de IA.",
+ "tags": [
+  "mosquito",
+  "picadura",
+  "verano",
+  "curiosidades",
+  "humor",
+  "datos",
+  "shorts"
+ ],
+ "scenes": [
+  {
+   "type": "lp",
+   "narration": "¿Sabías que si duermes con un calcetín puesto y el otro no,",
+   "keys": [
+    "duermes",
+    "calcetín",
+    "otro",
+    "no,"
+   ],
+   "lp": {
+    "set": "room",
+    "time": "night",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       2
+      ],
+      "brows": -1,
+      "look": [
+       0.3,
+       -0.5
+      ]
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "tag",
+      "text": "UN CALCETÍN SÍ, OTRO NO",
+      "at": 0.9,
+      "y": 1400,
+      "color": "#ff5e8a",
+      "tilt": -3
+     }
+    ],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       0.4,
+       2.1,
+       7.2
+      ],
+      "to": [
+       0.4,
+       2.0,
+       6.4
+      ],
+      "look": [
+       0,
+       1.35,
+       2
+      ]
+     },
+     {
+      "at": 1.3,
+      "from": [
+       0.3,
+       2.0,
+       5.8
+      ],
+      "to": [
+       0.3,
+       2.0,
+       5.4
+      ],
+      "look": [
+       0,
+       1.5,
+       2
+      ],
+      "fov": 42
+     }
+    ]
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "y un miércoles de agosto por la noche, en Valencia,",
+   "keys": [
+    "miércoles",
+    "agosto",
+    "noche,",
+    "Valencia,"
+   ],
+   "lp": {
+    "set": "city",
+    "time": "dusk",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       2
+      ],
+      "brows": -0.4
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "tag",
+      "text": "MIÉRCOLES",
+      "at": 0.3,
+      "y": 1300,
+      "color": "#ffd23f",
+      "tilt": -3
+     },
+     {
+      "kind": "tag",
+      "text": "VALENCIA",
+      "at": 2.0,
+      "y": 1470,
+      "color": "#4cc3ff",
+      "tilt": 3
+     }
+    ],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       0.6,
+       2.1,
+       8.5
+      ],
+      "to": [
+       0.4,
+       2.0,
+       7.6
+      ],
+      "look": [
+       0,
+       1.3,
+       2
+      ],
+      "fov": 42
+     },
+     {
+      "at": 1.7,
+      "from": [
+       0,
+       6,
+       18
+      ],
+      "to": [
+       0,
+       5,
+       15
+      ],
+      "look": [
+       0,
+       1.5,
+       -2
+      ],
+      "fov": 45
+     }
+    ]
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "te pica un mosquito,",
+   "keys": [
+    "pica",
+    "mosquito,"
+   ],
+   "lp": {
+    "set": "room",
+    "time": "night",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       2
+      ],
+      "scared": 0.5,
+      "brows": 0.8
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "tag",
+      "text": "¡ZZZZZ! MOSQUITO",
+      "at": 0.3,
+      "y": 1430,
+      "color": "#ff5e8a",
+      "tilt": -3
+     }
+    ],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       0.5,
+       2.4,
+       9.6
+      ],
+      "to": [
+       0.5,
+       2.3,
+       8.6
+      ],
+      "look": [
+       0,
+       1.7,
+       2
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "que solo pican las hembras, porque necesitan sangre para sus huevos,",
+   "keys": [
+    "hembras,",
+    "sangre",
+    "huevos,"
+   ],
+   "lp": {
+    "set": "park",
+    "time": "dusk",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       2
+      ],
+      "look": [
+       0.4,
+       -0.3
+      ]
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "tag",
+      "text": "SOLO LAS HEMBRAS",
+      "at": 0.9,
+      "y": 1430,
+      "color": "#ff5e8a",
+      "tilt": 3
+     }
+    ],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       2.4,
+       1.7,
+       8.0
+      ],
+      "to": [
+       2.3,
+       1.6,
+       7.4
+      ],
+      "look": [
+       0.8,
+       0.9,
+       2.3
+      ],
+      "fov": 46
+     }
+    ]
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "y te encuentran por el aire que sueltas al respirar y por tu calor,",
+   "keys": [
+    "encuentran",
+    "respirar",
+    "calor,"
+   ],
+   "lp": {
+    "set": "park",
+    "time": "dusk",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       2
+      ],
+      "brows": 0.4
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "tag",
+      "text": "CO₂",
+      "at": 0.9,
+      "y": 1350,
+      "color": "#7ee07e",
+      "tilt": -3
+     },
+     {
+      "kind": "tag",
+      "text": "+ CALOR",
+      "at": 2.6,
+      "y": 1500,
+      "color": "#ff9f43",
+      "tilt": 3
+     }
+    ],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       0.4,
+       2.1,
+       7.2
+      ],
+      "to": [
+       0.4,
+       2.0,
+       6.4
+      ],
+      "look": [
+       0,
+       1.35,
+       2
+      ]
+     },
+     {
+      "at": 1.3,
+      "from": [
+       0.3,
+       2.0,
+       5.8
+      ],
+      "to": [
+       0.3,
+       2.0,
+       5.4
+      ],
+      "look": [
+       0,
+       1.5,
+       2
+      ],
+      "fov": 42
+     }
+    ]
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "lo más probable es que te pases la noche dando manotazos a oscuras?",
+   "keys": [
+    "probable",
+    "noche",
+    "manotazos",
+    "oscuras?"
+   ],
+   "lp": {
+    "set": "room",
+    "time": "night",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       2
+      ],
+      "brows": 0.8,
+      "wave": [
+       0.6,
+       3.2
+      ]
+     }
+    ],
+    "objects": [],
+    "overlays": [
+     {
+      "kind": "tag",
+      "text": "MANOTAZOS",
+      "at": 1.6,
+      "y": 1430,
+      "color": "#ffd23f",
+      "tilt": -4
+     }
+    ],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       0.5,
+       2.4,
+       9.6
+      ],
+      "to": [
+       0.5,
+       2.3,
+       8.6
+      ],
+      "look": [
+       0,
+       1.7,
+       2
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Sígueme para más datos.",
+   "keys": [
+    "Sígueme",
+    "datos."
+   ],
+   "lp": {
+    "set": "room",
+    "time": "night",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       2
+      ],
+      "brows": -1,
+      "look": [
+       0.3,
+       0.2
+      ]
+     }
+    ],
+    "objects": [],
+    "overlays": [],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       1,
+       2.2,
+       7
+      ],
+      "to": [
+       3,
+       4,
+       11
+      ],
+      "look": [
+       0,
+       1.5,
+       2
+      ],
+      "fov": 45
+     }
+    ]
+   }
+  }
+ ],
+ "voice": "vidiq"
+}

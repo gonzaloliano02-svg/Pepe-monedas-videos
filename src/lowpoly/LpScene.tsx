@@ -62,7 +62,7 @@ export type LpOverlay =
   | { kind: "gauge"; from: number; to: number; at: number; end: number; unit: string; y?: number }
   | { kind: "stamp"; text: string; at: number }
   | { kind: "counter"; text: string; at?: number }
-  | { kind: "choice"; a: string; b: string; at: number; pick?: "a" | "b"; pickAt?: number }
+  | { kind: "choice"; a: string; b: string; at: number; pick?: "a" | "b"; pickAt?: number; y?: number }
   | { kind: "label"; text: string; at: number; y?: number }
   | { kind: "tag"; text: string; at: number; x?: number; y?: number; color?: string; tilt?: number }
   | { kind: "num"; value: number; unit: string; at: number; x?: number; y?: number; color?: string; decimals?: number; dur?: number }
@@ -478,7 +478,7 @@ const Counter: React.FC<{ text: string; at: number }> = ({ text, at }) => {
   );
 };
 
-const Choice: React.FC<{ a: string; b: string; at: number; pick?: "a" | "b"; pickAt?: number }> = ({ a, b, at, pick, pickAt }) => {
+const Choice: React.FC<{ a: string; b: string; at: number; pick?: "a" | "b"; pickAt?: number; y?: number }> = ({ a, b, at, pick, pickAt, y = 300 }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const s = spring({ frame: f - at * fps, fps, config: { damping: 10 } });
@@ -490,7 +490,7 @@ const Choice: React.FC<{ a: string; b: string; at: number; pick?: "a" | "b"; pic
   );
   if (f < at * fps) return null;
   return (
-    <div style={{ position: "absolute", top: 300, left: 0, right: 0, display: "flex", justifyContent: "center", gap: 60, transform: `scale(${s})` }}>
+    <div style={{ position: "absolute", top: y, left: 0, right: 0, display: "flex", justifyContent: "center", gap: 40, transform: `scale(${s})` }}>
       {btn(a, "a")}{btn(b, "b")}
     </div>
   );

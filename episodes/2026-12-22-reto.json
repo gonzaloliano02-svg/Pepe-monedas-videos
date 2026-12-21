@@ -1,0 +1,301 @@
+{
+ "format": "story",
+ "vertical": true,
+ "look": "mundo",
+ "scenePad": 0.1,
+ "danceEnd": false,
+ "id": "2026-12-22-reto",
+ "title": "¿Qué llega ANTES al suelo: la BOLA o la PELOTA? 🎳⏸️",
+ "description": "Pepe suelta a la vez una bola de bolos y una pelota de tenis desde 1,3 m. ¿Cuál llega antes? Contesta en comentarios antes de ver la respuesta 👇\n\nDato real: sin aire, todos los objetos caen con la misma aceleración (lo comprobó Galileo y lo repitieron en la Luna con un martillo y una pluma). Desde 1,3 m el aire apenas frena a una bola de bolos o a una pelota de tenis, así que llegan prácticamente a la vez, en algo más de medio segundo. La caída va a cámara lenta ×3.\n\nVídeo creado con ayuda de IA.",
+ "tags": [
+  "reto",
+  "física",
+  "galileo",
+  "juego",
+  "caída libre",
+  "shorts"
+ ],
+ "scenes": [
+  {
+   "type": "lp",
+   "narration": "Pepe suelta a la vez una bola de bolos y una pelota de tenis. ¿Cuál llega antes al suelo?",
+   "keys": [
+    "bola",
+    "pelota",
+    "antes",
+    "suelo?"
+   ],
+   "lp": {
+    "set": "gym",
+    "time": "day",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       2
+      ],
+      "armUp": 0.55,
+      "look": [
+       0,
+       -0.3
+      ],
+      "brows": -0.6
+     }
+    ],
+    "objects": [
+     {
+      "kind": "ball",
+      "color": "#1d1d3a",
+      "from": [
+       -0.74,
+       1.4,
+       2.85
+      ],
+      "scale": 0.32
+     },
+     {
+      "kind": "ball",
+      "color": "#d4f53a",
+      "from": [
+       0.74,
+       1.4,
+       2.85
+      ],
+      "scale": 0.14
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "tag",
+      "text": "BOLA DE BOLOS",
+      "at": 0.9,
+      "y": 1350,
+      "color": "#ff5e8a",
+      "tilt": -3
+     },
+     {
+      "kind": "tag",
+      "text": "PELOTA DE TENIS",
+      "at": 2.2,
+      "y": 1500,
+      "color": "#d4f53a",
+      "tilt": 3
+     },
+     {
+      "kind": "choice",
+      "a": "BOLA",
+      "b": "PELOTA",
+      "at": 3.6,
+      "y": 335
+     }
+    ],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       0,
+       1.75,
+       7.6
+      ],
+      "to": [
+       0,
+       1.7,
+       7.1
+      ],
+      "look": [
+       0,
+       1.3,
+       2.2
+      ],
+      "fov": 48
+     }
+    ]
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "Elige ya: bola o pelota. Y pon pausa si quieres mirar bien.",
+   "keys": [
+    "Elige",
+    "bola",
+    "pelota.",
+    "pausa"
+   ],
+   "hold": 2.8,
+   "lp": {
+    "set": "gym",
+    "time": "day",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       2
+      ],
+      "armUp": 0.55,
+      "look": [
+       0,
+       -0.3
+      ]
+     }
+    ],
+    "objects": [
+     {
+      "kind": "ball",
+      "color": "#1d1d3a",
+      "from": [
+       -0.74,
+       1.4,
+       2.85
+      ],
+      "scale": 0.32,
+      "drop": [
+       "E+0.8",
+       3.0,
+       130
+      ]
+     },
+     {
+      "kind": "ball",
+      "color": "#d4f53a",
+      "from": [
+       0.74,
+       1.4,
+       2.85
+      ],
+      "scale": 0.14,
+      "drop": [
+       "E+0.8",
+       3.0,
+       130
+      ]
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "pause",
+      "at": 2.0,
+      "end": "E+0.3"
+     },
+     {
+      "kind": "drop",
+      "at": "E+0.8",
+      "slow": 3.0,
+      "h0": 130,
+      "y": 1610
+     }
+    ],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       0,
+       1.75,
+       7.6
+      ],
+      "to": [
+       0,
+       1.7,
+       7.1
+      ],
+      "look": [
+       0,
+       1.3,
+       2.2
+      ],
+      "fov": 48
+     }
+    ]
+   }
+  },
+  {
+   "type": "lp",
+   "narration": "¡Llegan prácticamente a la vez! Desde esta altura el aire casi no las frena. ¿Tú qué habías dicho? Dímelo en comentarios.",
+   "keys": [
+    "vez!",
+    "aire",
+    "frena.",
+    "comentarios."
+   ],
+   "hold": 0.6,
+   "lp": {
+    "set": "gym",
+    "time": "day",
+    "cast": [
+     {
+      "who": "pepe",
+      "pos": [
+       0,
+       0
+      ],
+      "look": [
+       0,
+       0.4
+      ],
+      "brows": -1,
+      "dance": [
+       2.5,
+       99
+      ],
+      "danceStyle": 1
+     }
+    ],
+    "objects": [
+     {
+      "kind": "ball",
+      "color": "#1d1d3a",
+      "from": [
+       -0.9,
+       0.16,
+       1.2
+      ],
+      "scale": 0.32
+     },
+     {
+      "kind": "ball",
+      "color": "#d4f53a",
+      "from": [
+       0.9,
+       0.07,
+       1.2
+      ],
+      "scale": 0.14
+     }
+    ],
+    "overlays": [
+     {
+      "kind": "tag",
+      "text": "¡A LA VEZ!",
+      "at": 0.5,
+      "y": 1350,
+      "color": "#7ee07e",
+      "tilt": -3
+     }
+    ],
+    "shots": [
+     {
+      "at": 0,
+      "from": [
+       0,
+       1.6,
+       7
+      ],
+      "to": [
+       0,
+       1.7,
+       6.4
+      ],
+      "look": [
+       0,
+       1.0,
+       0
+      ],
+      "fov": 50
+     }
+    ]
+   }
+  }
+ ],
+ "voice": "vidiq"
+}

@@ -456,3 +456,20 @@
 - 12-21: reto hamburguesa 8fe06f20-6884-41f4-8202-65aabedd3a2f, piel de gallina 95e9f2e7-2410-46df-9661-7dbb3f0a89ef, rayo 07accc58-cd23-49e7-a817-ae8b8e6b23c0
 - 12-22: reto tarta 0f032823-4a64-40ec-a6ce-68d67985bb74, desierto c51d38b6-8787-45a2-9c04-bbea866b9ccd, ventisca 82b155d3-400a-4e42-8498-fa70c907cdc5
 - 12-23: plátanos d2a56a33-735d-4c8a-9e01-128b47edd1f0 (+ los nuevos)
+
+## 2026-12-21 — run diario (voz vidIQ Antonio; +20 créditos diarios, −14 → ~129)
+- TikTok 12-20 completados: rayo https://www.tiktok.com/@pepe.monedass/video/7721308641697041697 · desierto https://www.tiktok.com/@pepe.monedass/video/7721339765462715681 · reto hamburguesa https://www.tiktok.com/@pepe.monedass/video/7721433479963069735
+- Nuevos (para TikTok 12-22, porque 12-21 ya estaba lleno):
+  - 2026-12-22-a café por la noche (21.5 s; cocina → calle noche → cafetería → oficina → cama): upload 55627f3d-1a9e-402f-ab40-8f2d54df813d, TikTok post de3c94e2-9912-4420-a7c4-4022c3d122e8 → 12-22 09:00Z.
+  - 2026-12-22-b mosquito (23.2 s; habitación noche → ciudad atardecer → parque): upload 3de6c2bb-609b-4a7e-ba7d-4219f4952b98, TikTok post 6210f498-9429-4fa0-8abe-bd13e0fd69fb → 12-22 11:00Z.
+  - 2026-12-22-reto ¿bola de bolos o pelota? (20.7 s, gimnasio; juego nuevo "¿cuál llega antes?" con botones choice, caída real ×3): upload e16060c5-89d5-4e94-b07f-74125418ac79, TikTok post 087ff84f-2b77-4f82-b376-c925c8b0ed8c → 12-22 17:00Z.
+- Choice overlay ahora acepta `y` (px desde arriba); 335 queda bajo subtítulos de 1 línea. No mostrarlo durante frases de 2 líneas.
+- YouTube 12-21 (drafts creados, publicar tras 08:00Z): reto hamburguesa 8d4905d7-cbb6-47c6-814c-2302d9837660 (09:00Z), piel de gallina 31bdcce2-f15f-45b7-a276-4e95a1f86fff (11:00Z), rayo 2846f7ed-f2dc-430a-addd-757e52a041fd (15:00Z).
+
+### TikTok programados
+- 12-22: café 09:00Z, mosquito 11:00Z, reto bola/pelota 17:00Z (LLENO → los nuevos del run 12-22 van al 12-23).
+
+### YouTube pendientes (RETO primero)
+- 12-22: reto tarta 0f032823-4a64-40ec-a6ce-68d67985bb74, desierto c51d38b6-8787-45a2-9c04-bbea866b9ccd, ventisca 82b155d3-400a-4e42-8498-fa70c907cdc5
+- 12-23: reto bola/pelota e16060c5-89d5-4e94-b07f-74125418ac79, plátanos d2a56a33-735d-4c8a-9e01-128b47edd1f0, café 55627f3d-1a9e-402f-ab40-8f2d54df813d
+- 12-24: mosquito 3de6c2bb-609b-4a7e-ba7d-4219f4952b98 (+ nuevos)
