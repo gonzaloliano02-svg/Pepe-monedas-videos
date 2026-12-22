@@ -475,3 +475,14 @@
 - 12-24: mosquito 3de6c2bb-609b-4a7e-ba7d-4219f4952b98 (+ nuevos)
 - (12-21, 11:30Z tras reinicio del worker) YouTube 12-21 publicado con horas movidas: reto hamburguesa https://www.youtube.com/watch?v=BTYZop-xOqk (12:00Z) · piel de gallina https://www.youtube.com/watch?v=CrhNfoKe_RQ (14:00Z) · rayo https://www.youtube.com/watch?v=EuB18wJHh-o (16:00Z). Cuota 3/3. Backlog antiguo agotado.
 - TikTok 12-21 entregados: plátanos https://www.tiktok.com/@pepe.monedass/video/7721679814620400935 · ventisca https://www.tiktok.com/@pepe.monedass/video/7721710723918794023 · reto tarta 17:00Z programado.
+
+## 2026-12-22 — run diario (voz vidIQ Antonio; +20 créditos diarios, −14 → ~135)
+- TikTok 12-21 reto tarta completado: https://www.tiktok.com/@pepe.monedass/video/7721804097065602343
+- Nuevos (para TikTok 12-23, porque 12-22 ya estaba lleno; QA ok, ASR en español):
+  - 2026-12-23-a helado de un bocado (21.3 s, −2.0 dB; salón → playa Benidorm → calle → playa atardecer): upload 24ee8c70-ec12-4f43-8cd4-d33858e41aae, TikTok post bf6ad651-ced0-4a3d-aada-f4571c46f6d7 → 12-23 09:00Z (scheduled).
+  - 2026-12-23-b bostezo contagioso (−1.7 dB; aula → ciudad → oficina → parque → salón noche): upload ee41f6e4-7b11-4867-b891-d76451f84934, TikTok post b90b0a62-4e40-4877-9d34-5f0de3fb73a2 → 12-23 11:00Z (scheduled).
+  - 2026-12-23-reto pizza en la cocina (130 cm, cámara lenta ×3 / ×2,5; −1.6 dB): upload 703e69d8-3003-4ac7-b950-3470c92158b1, TikTok post 983bf73f-0ce1-4319-b82e-4cdf98d3fca2 → 12-23 17:00Z (scheduled).
+- Generador: scripts/gen/gen23.py
+### TikTok programados
+- 12-22: café 09Z, mosquito 11Z, reto bola 17Z
+- 12-23: helado 09Z, bostezo 11Z, reto pizza 17Z (lleno → próximos nuevos van al 12-24)

@@ -1,0 +1,252 @@
+{
+  "format": "story",
+  "vertical": true,
+  "look": "mundo",
+  "scenePad": 0.1,
+  "danceEnd": false,
+  "id": "2026-12-23-reto",
+  "title": "¿Salvas la PIZZA antes de que toque el suelo? 🍕⏸️",
+  "description": "Pon pausa justo cuando a Pepe se le escape la pizza de la mano. ¿A cuántos centímetros del suelo la has salvado? 👇\n\nDato real: desde 1,3 m un objeto tarda algo más de medio segundo en llegar al suelo en caída libre (t = √(2h/g) ≈ 0,51 s), y el tiempo de reacción medio de una persona ronda 0,2–0,25 s. La segunda caída va a cámara lenta ×2,5 para que se pueda jugar.\n\nVídeo creado con ayuda de IA.",
+  "tags": [
+    "reto",
+    "reflejos",
+    "pon pausa",
+    "juego",
+    "pizza",
+    "shorts"
+  ],
+  "scenes": [
+    {
+      "type": "lp",
+      "narration": "Es noche de pizza y a Pepe se le escapa de la mano. ¿La salvas antes de que toque el suelo?",
+      "keys": [
+        "pizza",
+        "escapa",
+        "salvas",
+        "suelo?"
+      ],
+      "lp": {
+        "set": "kitchen",
+        "cast": [
+          {
+            "who": "pepe",
+            "pos": [
+              0,
+              2
+            ],
+            "armUp": 0.55,
+            "look": [
+              0.5,
+              -0.3
+            ],
+            "scared": 2.4
+          }
+        ],
+        "objects": [
+          {
+            "kind": "pizza",
+            "from": [
+              -0.74,
+              1.4,
+              2.85
+            ],
+            "scale": 0.2,
+            "drop": [
+              1.0,
+              3.0,
+              130
+            ],
+            "color": "#c0392b",
+            "rotZ": 0.35
+          }
+        ],
+        "overlays": [
+          {
+            "kind": "drop",
+            "at": 1.0,
+            "slow": 3.0,
+            "h0": 130,
+            "y": 1610
+          }
+        ],
+        "shots": [
+          {
+            "at": 0,
+            "from": [
+              -1.9,
+              1.5,
+              7.4
+            ],
+            "to": [
+              -1.8,
+              1.45,
+              7.0
+            ],
+            "look": [
+              -0.3,
+              1.05,
+              2.2
+            ],
+            "fov": 46
+          }
+        ],
+        "time": "night"
+      }
+    },
+    {
+      "type": "lp",
+      "narration": "Pon pausa justo cuando se le escape de la mano.",
+      "keys": [
+        "pausa",
+        "escape",
+        "mano."
+      ],
+      "hold": 3.2,
+      "lp": {
+        "set": "kitchen",
+        "cast": [
+          {
+            "who": "pepe",
+            "pos": [
+              0,
+              2
+            ],
+            "armUp": 0.55,
+            "look": [
+              0.6,
+              -0.2
+            ]
+          }
+        ],
+        "objects": [
+          {
+            "kind": "pizza",
+            "from": [
+              -0.74,
+              1.4,
+              2.85
+            ],
+            "scale": 0.2,
+            "drop": [
+              "E+1.4",
+              2.5,
+              130
+            ],
+            "color": "#c0392b",
+            "rotZ": 0.35
+          }
+        ],
+        "overlays": [
+          {
+            "kind": "pause",
+            "at": 0.5,
+            "end": "E+0.3"
+          },
+          {
+            "kind": "drop",
+            "at": "E+1.4",
+            "slow": 2.5,
+            "h0": 130,
+            "y": 1610
+          }
+        ],
+        "shots": [
+          {
+            "at": 0,
+            "from": [
+              -1.9,
+              1.5,
+              7.4
+            ],
+            "to": [
+              -1.8,
+              1.45,
+              7.0
+            ],
+            "look": [
+              -0.3,
+              1.05,
+              2.2
+            ],
+            "fov": 46
+          }
+        ],
+        "time": "night"
+      }
+    },
+    {
+      "type": "lp",
+      "narration": "¿A cuántos centímetros del suelo la has salvado? Dímelo en comentarios.",
+      "keys": [
+        "centímetros",
+        "salvado?",
+        "comentarios."
+      ],
+      "hold": 0.6,
+      "lp": {
+        "set": "kitchen",
+        "cast": [
+          {
+            "who": "pepe",
+            "pos": [
+              0,
+              0
+            ],
+            "look": [
+              0,
+              0.4
+            ],
+            "brows": -1,
+            "dance": [
+              0.6,
+              99
+            ],
+            "danceStyle": 0
+          }
+        ],
+        "objects": [
+          {
+            "kind": "pizza",
+            "from": [
+              -0.9,
+              0,
+              1.2
+            ],
+            "scale": 0.2,
+            "color": "#c0392b",
+            "rotZ": 0
+          }
+        ],
+        "overlays": [
+          {
+            "kind": "ranks",
+            "at": 0.4
+          }
+        ],
+        "shots": [
+          {
+            "at": 0,
+            "from": [
+              0,
+              1.2,
+              9
+            ],
+            "to": [
+              0,
+              1.3,
+              8.6
+            ],
+            "look": [
+              0,
+              4.6,
+              0
+            ],
+            "fov": 50
+          }
+        ],
+        "time": "night"
+      }
+    }
+  ],
+  "voice": "vidiq"
+}
