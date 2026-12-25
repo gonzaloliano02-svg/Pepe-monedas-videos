@@ -486,3 +486,20 @@
 ### TikTok programados
 - 12-22: café 09Z, mosquito 11Z, reto bola 17Z
 - 12-23: helado 09Z, bostezo 11Z, reto pizza 17Z (lleno → próximos nuevos van al 12-24)
+
+## 2026-12-23 / 12-24 / 12-25 — BLOQUEO: publicar necesita aprobación
+- Desde el 12-22 por la tarde, cada llamada a vidiq_social_post_publish se queda esperando una aprobación que nadie contesta, y la sesión se reinicia. Nada nuevo se ha publicado desde entonces.
+- TikTok 12-23 completados: helado https://www.tiktok.com/@pepe.monedass/video/7722421962789768487 · bostezo https://www.tiktok.com/@pepe.monedass/video/7722452925045558567 · reto pizza https://www.tiktok.com/@pepe.monedass/video/7722546452622216487
+- TikTok 12-22 completados: café https://www.tiktok.com/@pepe.monedass/video/7722050766063537441 · mosquito https://www.tiktok.com/@pepe.monedass/video/7722081769675181345 · reto bola https://www.tiktok.com/@pepe.monedass/video/7722175215463107873
+- YouTube 12-22: solo salió el reto tarta https://www.youtube.com/watch?v=HxQlBD0gxjo. El draft de desierto (26f581bb-a437-472c-b0bb-6160170d813b) no se publicó; ventisca no llegó a draft.
+- Hechos y subidos el 12-23 (QA ok), SIN publicar (los drafts TikTok de 12-24 se quedaron en draft, su hora ya pasó):
+  - 2026-12-24-a arcoíris: upload bb41a229-b596-47ad-9cee-4d337e4590e9, draft TikTok 16ddb3fd-0850-498c-86a5-52af6470f7d7
+  - 2026-12-24-b uñas: upload 236622ec-9e1e-4768-9878-7a6a54595d74, draft TikTok a2b4ad85-9e9c-462f-aa40-6613683484a5
+  - 2026-12-24-reto botella: upload 90f96c66-510b-41cb-857c-d7b6e19495d8, draft TikTok fe3bb6e4-da32-40fb-aae5-66fbb1d6acd1
+- 12-24 y 12-25: no se hicieron Shorts nuevos para no gastar créditos en vídeos que no se pueden publicar.
+### TikTok listos para reprogramar (cuando se pueda publicar): reto botella, arcoíris, uñas
+### YouTube pendientes (RETO primero)
+- reto bola e16060c5-89d5-4e94-b07f-74125418ac79 · desierto c51d38b6-8787-45a2-9c04-bbea866b9ccd (draft 26f581bb…) · ventisca 82b155d3-400a-4e42-8498-fa70c907cdc5
+- plátanos d2a56a33-735d-4c8a-9e01-128b47edd1f0 · café 55627f3d-1a9e-402f-ab40-8f2d54df813d · mosquito 3de6c2bb-609b-4a7e-ba7d-4219f4952b98
+- reto pizza 703e69d8-3003-4ac7-b950-3470c92158b1 · helado 24ee8c70-ec12-4f43-8cd4-d33858e41aae · bostezo ee41f6e4-7b11-4867-b891-d76451f84934
+- reto botella 90f96c66… · arcoíris bb41a229… · uñas 236622ec…
