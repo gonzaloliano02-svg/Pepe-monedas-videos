@@ -503,3 +503,5 @@
 - plátanos d2a56a33-735d-4c8a-9e01-128b47edd1f0 · café 55627f3d-1a9e-402f-ab40-8f2d54df813d · mosquito 3de6c2bb-609b-4a7e-ba7d-4219f4952b98
 - reto pizza 703e69d8-3003-4ac7-b950-3470c92158b1 · helado 24ee8c70-ec12-4f43-8cd4-d33858e41aae · bostezo ee41f6e4-7b11-4867-b891-d76451f84934
 - reto botella 90f96c66… · arcoíris bb41a229… · uñas 236622ec…
+
+## 2026-12-26 — sigue el bloqueo de aprobación al publicar; sin Shorts nuevos, solo +20 créditos diarios.
