@@ -517,3 +517,12 @@
 - 12-28: reto pizza 703e69d8-3003-4ac7-b950-3470c92158b1 · plátanos d2a56a33-735d-4c8a-9e01-128b47edd1f0 · café 55627f3d-1a9e-402f-ab40-8f2d54df813d
 - 12-29: reto botella 90f96c66-510b-41cb-857c-d7b6e19495d8 · mosquito 3de6c2bb-609b-4a7e-ba7d-4219f4952b98 · helado 24ee8c70-ec12-4f43-8cd4-d33858e41aae
 - 12-30: bostezo ee41f6e4-7b11-4867-b891-d76451f84934 · arcoíris bb41a229-b596-47ad-9cee-4d337e4590e9 · uñas 236622ec-9e1e-4768-9878-7a6a54595d74
+
+## 2026-12-27 (tarde) — QA OK + programación
+- Subidos a vidIQ (QA ok: pico −1,6/−2,1/−1,8 dB, ASR español correcto, Pepe en plano):
+  - 2026-12-28-f1 uploadId 82e0af34-44e8-4961-8972-0d0683e4c016 → TikTok postId e451df1f-3684-4d70-8613-66378938b787 **programado 12-28 17:00Z**
+  - 2026-12-28-reto2 (móvil azotea) uploadId c358c40f-868e-4df9-affc-2f7ce2c01a0a → TikTok postId eaa14fd5-6db9-4698-a840-c341770fb62d **programado 12-29 17:00Z**
+  - 2026-12-28-a (zanahorias) uploadId 670e47d4-84f7-4be2-aae1-04db750138aa → sin TikTok aún (backlog YouTube / hueco libre)
+- TikTok programados: 12-28 09:00Z arcoíris · 11:00Z uñas · 17:00Z F1 · 12-29 17:00Z reto móvil. Libres: 12-29 09:00Z y 11:00Z (→ palomas1, numero1).
+- YouTube pendientes añadidos: F1 82e0af34…, reto móvil c358c40f…, zanahorias 670e47d4….
+- Mix nuevo (dueño): 2 historias por partes + 1 reto al día. Series en research/series.md.
