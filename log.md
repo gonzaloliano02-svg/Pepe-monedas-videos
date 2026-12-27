@@ -526,3 +526,4 @@
 - TikTok programados: 12-28 09:00Z arcoíris · 11:00Z uñas · 17:00Z F1 · 12-29 17:00Z reto móvil. Libres: 12-29 09:00Z y 11:00Z (→ palomas1, numero1).
 - YouTube pendientes añadidos: F1 82e0af34…, reto móvil c358c40f…, zanahorias 670e47d4….
 - Mix nuevo (dueño): 2 historias por partes + 1 reto al día. Series en research/series.md.
+- palomas1 uploadId 35da2e6d-355c-4eb8-bfe2-a1e13b3e0113 → TikTok postId 76c1274e-788f-4fc5-92cc-f4a968a71237 **programado 12-29 09:00Z**
