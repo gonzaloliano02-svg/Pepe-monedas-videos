@@ -506,3 +506,14 @@
 
 ## 2026-12-26 — sigue el bloqueo de aprobación al publicar; sin Shorts nuevos, solo +20 créditos diarios.
 ## 2026-12-27 — sigue el bloqueo de aprobación al publicar; sin Shorts nuevos, solo +20 créditos diarios.
+
+## 2026-12-27 (tarde) — el dueño aprobó publicar; desbloqueado
+- TikTok programados (status "scheduled"): reto botella fe3bb6e4-da32-40fb-aae5-66fbb1d6acd1 → 12-27 17:00Z · arcoíris 16ddb3fd-0850-498c-86a5-52af6470f7d7 → 12-28 09:00Z · uñas a2b4ad85-9e9c-462f-aa40-6613683484a5 → 12-28 11:00Z
+- YouTube subidos (completed; públicos a su hora): reto bola https://www.youtube.com/watch?v=GH8Nm10223w (15:00Z) · desierto https://www.youtube.com/watch?v=DvshCxgr18I (16:30Z) · ventisca https://www.youtube.com/watch?v=kLRag3LY22U (18:30Z). Cuota 3/3.
+### TikTok programados
+- 12-27: reto botella 17Z · 12-28: arcoíris 09Z, uñas 11Z (17Z libre)
+### YouTube pendientes (RETO primero)
+- ~~reto bola~~ · ~~desierto~~ · ~~ventisca~~
+- 12-28: reto pizza 703e69d8-3003-4ac7-b950-3470c92158b1 · plátanos d2a56a33-735d-4c8a-9e01-128b47edd1f0 · café 55627f3d-1a9e-402f-ab40-8f2d54df813d
+- 12-29: reto botella 90f96c66-510b-41cb-857c-d7b6e19495d8 · mosquito 3de6c2bb-609b-4a7e-ba7d-4219f4952b98 · helado 24ee8c70-ec12-4f43-8cd4-d33858e41aae
+- 12-30: bostezo ee41f6e4-7b11-4867-b891-d76451f84934 · arcoíris bb41a229-b596-47ad-9cee-4d337e4590e9 · uñas 236622ec-9e1e-4768-9878-7a6a54595d74
