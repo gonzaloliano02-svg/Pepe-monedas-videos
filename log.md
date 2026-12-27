@@ -505,3 +505,4 @@
 - reto botella 90f96c66… · arcoíris bb41a229… · uñas 236622ec…
 
 ## 2026-12-26 — sigue el bloqueo de aprobación al publicar; sin Shorts nuevos, solo +20 créditos diarios.
+## 2026-12-27 — sigue el bloqueo de aprobación al publicar; sin Shorts nuevos, solo +20 créditos diarios.
