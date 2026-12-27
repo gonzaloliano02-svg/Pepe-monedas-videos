@@ -3,8 +3,10 @@ import * as THREE from "three";
 import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import { ThreeCanvas } from "@remotion/three";
 import { RealPerson } from "./RealPerson";
+import { Studio } from "./Studio";
 import { Badge, Cam, Gauge, Ground, Lights, Person, Stamp, Track, Train, Trees, blinkAt, flat } from "./LowPoly";
 import { FONT_DISPLAY } from "../theme";
+import { emojiUrl } from "../story/emoji";
 import { CafeSet, CitySet, ClassroomSet, DEFAULT_TIME, ForestSet, GymSet, INDOOR, LivingSet, MountainSet, PALETTES, ParkSet, RooftopSet, SnowSet, SupermarketSet, TimeLights, TimeOfDay } from "./Sets";
 import { Hippo, Plate, Balance, BigNum, CafeTable, Chair, CoastSet, Lighthouse, MundoLights, ShadowAll, SignBoard, Tag, Tape, useMundo } from "./Mundo";
 
@@ -34,7 +36,7 @@ export type LpCast = {
   color?: string; // shirt
 };
 export type LpObject = {
-  kind: "train" | "car" | "box" | "coin" | "ball" | "rock" | "pizza" | "burger" | "cake" | "phone" | "money" | "bottle" | "tv" | "bag" | "tree" | "house" | "meteor" | "cube" | "moon" | "earth" | "bolt" | "balance" | "tape" | "sign" | "table" | "chair" | "lighthouse" | "hippo" | "plate" | "f1";
+  kind: "train" | "car" | "box" | "coin" | "ball" | "rock" | "pizza" | "burger" | "cake" | "phone" | "money" | "bottle" | "tv" | "bag" | "tree" | "house" | "meteor" | "cube" | "moon" | "earth" | "bolt" | "balance" | "tape" | "sign" | "table" | "chair" | "lighthouse" | "hippo" | "plate" | "f1" | "calc";
   mouth?: [number, number]; // hippo: open between these times
   run?: [number, number]; // hippo: gallop between these times
   land?: number; // bounce + dust when it hits the ground at this time
@@ -68,7 +70,9 @@ export type LpOverlay =
   | { kind: "num"; value: number; unit: string; at: number; x?: number; y?: number; color?: string; decimals?: number; dur?: number }
   | { kind: "drop"; at: number; slow?: number; h0: number; y?: number; from?: number }
   | { kind: "pause"; at: number; end?: number }
-  | { kind: "ranks"; at: number; h0?: number };
+  | { kind: "ranks"; at: number; h0?: number; f1?: boolean }
+  | { kind: "lights"; at: number; out: number; y?: number }
+  | { kind: "emoji"; e: string; at: number; end?: number; x?: number; y?: number; size?: number; tilt?: number; to?: [number, number]; move?: [number, number] };
 export type LpSpec = {
   set?: "coast" | "tracks" | "bed" | "room" | "street" | "field" | "desert" | "kitchen" | "beach" | "space" | "office" | "night"
     | "park" | "city" | "snow" | "forest" | "mountain" | "rooftop" | "supermarket" | "classroom" | "gym" | "living" | "cafe";
@@ -293,6 +297,32 @@ const Obj: React.FC<{ o: LpObject; t: number }> = ({ o, t }) => {
       case "tv": return (<><Box p={[0, 1.2, 0]} s={[2, 1.2, 0.12]} c="#111" /><Box p={[0, 1.2, 0.07]} s={[1.85, 1.05, 0.01]} c={c ?? "#3a86ff"} /></>);
       case "bag": return <Box p={[0, 0.45, 0]} s={[0.8, 0.9, 0.4]} c={c ?? "#8d6e63"} />;
       case "tree": return (<><mesh position={[0, 0.8, 0]}><cylinderGeometry args={[0.2, 0.25, 1.6, 6]} /><meshStandardMaterial color="#7a5a3a" {...flat} /></mesh><mesh position={[0, 2.3, 0]}><icosahedronGeometry args={[1.2, 0]} /><meshStandardMaterial color={c ?? "#5f9c4a"} {...flat} /></mesh></>);
+      case "calc": {
+        // Calculator monster (2026-12-27 "En mi pueblo" series): blocky on purpose, ~3.4 m tall at scale 1.
+        // color = screen colour (LCD green; red for ERROR). Eyes blink, teeth under the screen.
+        const scr = c ?? "#9fe870";
+        const blink = blinkAt(Math.round(t * 30), 75) > 0.5 ? 0.15 : 1;
+        const btn = ["#d9dce3", "#d9dce3", "#d9dce3", "#ff8c1a"];
+        return (<>
+          <Box p={[0, 1.75, 0]} s={[1.9, 2.7, 0.7]} c="#2b2f3a" />
+          <Box p={[0, 3.12, 0]} s={[1.9, 0.08, 0.72]} c="#1c1f27" />
+          <mesh position={[0, 2.62, 0.36]}><planeGeometry args={[1.5, 0.62]} /><meshStandardMaterial color={scr} emissive={scr} emissiveIntensity={0.55} /></mesh>
+          {[-0.55, -0.33, -0.11, 0.11, 0.33, 0.55].map((x, i) => (
+            <mesh key={i} position={[x, 2.2, 0.38]} rotation={[0, 0, Math.PI]}><coneGeometry args={[0.1, 0.2, 4]} /><meshStandardMaterial color="#f4f4f0" {...flat} /></mesh>
+          ))}
+          {[0, 1, 2, 3, 4].map((r) => [0, 1, 2, 3].map((k) => (
+            <Box key={`${r}-${k}`} p={[-0.6 + k * 0.4, 1.8 - r * 0.3, 0.38]} s={[0.3, 0.2, 0.08]} c={btn[k]} />
+          )))}
+          {[-0.45, 0.45].map((x, i) => (
+            <group key={i} position={[x, 3.42, 0.15]} scale={[1, blink, 1]}>
+              <mesh><sphereGeometry args={[0.24, 16, 12]} /><meshStandardMaterial color="#ffffff" /></mesh>
+              <mesh position={[0, -0.02, 0.2]}><sphereGeometry args={[0.09, 12, 8]} /><meshStandardMaterial color="#d10f2f" emissive="#d10f2f" emissiveIntensity={0.6} /></mesh>
+            </group>
+          ))}
+          {[-1.15, 1.15].map((x, i) => <Box key={i} p={[x, 2.0, 0]} s={[0.25, 1.4, 0.25]} c="#2b2f3a" />)}
+          {[-0.5, 0.5].map((x, i) => <Box key={i} p={[x, 0.2, 0]} s={[0.4, 0.4, 0.45]} c="#1c1f27" />)}
+        </>);
+      }
       case "house": return (<><Box p={[0, 1.2, 0]} s={[3, 2.4, 3]} c={c ?? "#f2e3c6"} /><mesh position={[0, 3.0, 0]} rotation={[0, Math.PI / 4, 0]}><coneGeometry args={[2.4, 1.4, 4]} /><meshStandardMaterial color="#b5473a" {...flat} /></mesh></>);
       case "balance": { const tl = o.tilt ?? [0, 0, 0, 0]; const mini = (k?: string, n = 1) => k ? <group scale={k === "hippo" ? 0.3 : 0.22}>{Array.from({ length: n }).map((_, j) => <group key={j} position={[(j - (n - 1) / 2) * 2.0, 0, 0]}><Obj o={{ kind: k as any, from: [0, 0, 0], rotY: Math.PI / 2 }} t={0} /></group>)}</group> : undefined; return <Balance left={mini(o.left, o.leftN)} right={mini(o.right, o.rightN)} tilt={interpolate(t, [tl[2], tl[3] || tl[2] + 0.01], [tl[0], tl[1]], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: (x) => 1 - Math.pow(1 - x, 3) }) + (t > (tl[3] || 0) ? Math.sin((t - (tl[3] || 0)) * 9) * 0.04 * Math.exp(-(t - (tl[3] || 0)) * 3) : 0)} />; }
       case "tape": return <Tape len={o.len ?? 10} k={ease(t, o.unroll?.[0] ?? 0, o.unroll?.[1] ?? 1)} />;
@@ -466,6 +496,81 @@ const RankTable: React.FC<{ at: number }> = ({ at }) => {
   );
 };
 
+// Big Twemoji illustration of what the narration talks about (2026-12-27: the topic must be ON screen, not only in text).
+// Pops in with a spring, bobs gently, can slide to `to` during `move` [start, end] s, and pops out at `end`.
+const EmojiPop: React.FC<{ e: string; at: number; end?: number; x?: number; y?: number; size?: number; tilt?: number; to?: [number, number]; move?: [number, number] }> = ({ e, at, end = 999, x = 790, y = 700, size = 300, tilt = 8, to, move }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const t = f / fps;
+  if (t < at || t > end + 0.3) return null;
+  const sIn = spring({ frame: f - at * fps, fps, config: { damping: 9, stiffness: 140 } });
+  const sOut = t > end ? Math.max(0, 1 - (t - end) / 0.25) : 1;
+  const k = move && to ? interpolate(t, move, [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: (v) => v * v * (3 - 2 * v) }) : 0;
+  const px = to ? x + (to[0] - x) * k : x;
+  const py = (to ? y + (to[1] - y) * k : y) + Math.sin((t - at) * 2.6) * 14;
+  const rot = Math.sin((t - at) * 1.9) * tilt;
+  return (
+    <img src={emojiUrl(e)} style={{ position: "absolute", left: px, top: py, width: size, height: size,
+      transform: `translate(-50%,-50%) scale(${sIn * sOut}) rotate(${rot}deg)`, filter: "drop-shadow(0 18px 18px rgba(0,0,0,0.35))" }} />
+  );
+};
+
+// F1 start: 5 red lights come on one per second, then all go out; the timer counts the viewer's reaction from lights-out.
+const F1_TIERS: [number, number, string, string][] = [
+  [0, 0.1, "ADIVINASTE", "#ff4d5e"],
+  [0.1, 0.22, "PILOTO DE F1", "#3ddc84"],
+  [0.22, 0.3, "NORMAL", "#ffd23f"],
+  [0.3, 0.5, "LENTO", "#ff9f1c"],
+  [0.5, 99, "¿TE DORMISTE?", "#ff4d5e"],
+];
+const LightsHud: React.FC<{ at: number; out: number; y?: number }> = ({ at, out, y = 1290 }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const t = f / fps;
+  if (t < at - 0.3) return null;
+  const on = t >= out ? 0 : Math.max(0, Math.min(5, Math.floor(t - at) + 1));
+  const rt = t < out ? 0 : Math.min(t - out, 1.5);
+  const tier = F1_TIERS.find(([a, b]) => rt >= a && rt < b) ?? F1_TIERS[4];
+  const label = t < out ? "SALIDA NULA" : tier[2];
+  const color = t < out ? "#ff4d5e" : tier[3];
+  return (
+    <>
+      <div style={{ position: "absolute", left: 540, top: 470, transform: "translate(-50%,-50%)", display: "flex", gap: 22, padding: "26px 34px", borderRadius: 30, background: "#111", border: "8px solid #333", boxShadow: "0 12px 30px rgba(0,0,0,0.5)" }}>
+        {[0, 1, 2, 3, 4].map((i) => (
+          <div key={i} style={{ width: 140, height: 140, borderRadius: 70, background: i < on ? "#ff1e2d" : "#3a1416", boxShadow: i < on ? "0 0 46px #ff1e2dcc, inset 0 -10px 0 #b3001a" : "inset 0 6px 12px #000" }} />
+        ))}
+      </div>
+      <div style={{ position: "absolute", left: 540, top: y, transform: "translate(-50%,-50%)" }}>
+        <div style={{ padding: "8px 34px 14px", borderRadius: 24, background: "rgba(20,22,36,0.92)", border: `7px solid ${color}`, boxShadow: `0 0 28px ${color}88`, minWidth: 460, textAlign: "center" }}>
+          <div style={{ fontFamily: FONT_DISPLAY, fontSize: 120, color: "#fff", lineHeight: 1 }}>{rt.toFixed(3).replace(".", ",")} s</div>
+          <div style={{ fontFamily: FONT_DISPLAY, fontSize: 60, color, marginTop: 2, whiteSpace: "nowrap" }}>{label}</div>
+        </div>
+      </div>
+    </>
+  );
+};
+const F1Ranks: React.FC<{ at: number }> = ({ at }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const t = f / fps;
+  if (t < at) return null;
+  const rows: [string, string, string][] = [["Antes de 0", "SALIDA NULA", "#ff4d5e"], ...F1_TIERS.map(([a, b, l, c]) => [b > 50 ? `+${a.toFixed(1).replace(".", ",")} s` : `${a.toFixed(2).replace(".", ",")}–${b.toFixed(2).replace(".", ",")}`, l, c] as [string, string, string])];
+  return (
+    <div style={{ position: "absolute", left: 0, right: 0, top: 520, display: "flex", flexDirection: "column", alignItems: "center", gap: 24 }}>
+      {rows.map(([range, label, color], i) => {
+        const k = Math.max(0, Math.min(1, (t - at - i * 0.12) * 5));
+        return (
+          <div key={i} style={{ opacity: k, transform: `translateX(${(1 - k) * -60}px)`, display: "flex", gap: 30, alignItems: "center", width: 980, whiteSpace: "nowrap",
+            padding: "12px 30px", borderRadius: 22, background: "rgba(20,22,36,0.9)", border: `6px solid ${color}` }}>
+            <span style={{ fontFamily: FONT_DISPLAY, fontSize: 54, color: "#fff", width: 330 }}>{range}</span>
+            <span style={{ fontFamily: FONT_DISPLAY, fontSize: 54, color }}>{label}</span>
+          </div>
+        );
+      })}
+    </div>
+  );
+};
+
 // ---------- 2D overlays ----------
 const Counter: React.FC<{ text: string; at: number }> = ({ text, at }) => {
   const f = useCurrentFrame();
@@ -513,7 +618,9 @@ const Overlays: React.FC<{ list: LpOverlay[] }> = ({ list }) => {
           case "num": return <BigNum key={i} {...o} />;
           case "drop": return <DropHud key={i} {...o} />;
           case "pause": return <PauseIcon key={i} {...o} />;
-          case "ranks": return <RankTable key={i} at={o.at} />;
+          case "ranks": return o.f1 ? <F1Ranks key={i} at={o.at} /> : <RankTable key={i} at={o.at} />;
+          case "lights": return <LightsHud key={i} {...o} />;
+          case "emoji": return <EmojiPop key={i} {...o} />;
           default: return null;
         }
       })}
@@ -563,6 +670,7 @@ export const LpSceneView: React.FC<{ spec: LpSpec; words?: { w: string; t: numbe
   return (
     <AbsoluteFill style={{ background: mundo && set !== "space" ? (INDOOR.has(set) ? "#3b2a22" : pal.sky) : SKY[set] ?? "#3b2a22" }}>
       <ThreeCanvas width={width} height={height} shadows>
+        <Studio intensity={INDOOR.has(set) ? 0.16 : 0.1} exposure={1.0} />
         <Cam pos={[pos[0] + shk[0], pos[1] + shk[1], pos[2]]} target={look} fov={fov} />
         {mundo && set !== "space" ? <TimeLights p={pal} indoor={INDOOR.has(set)} /> : mundo ? <MundoLights /> : set === "bed" || set === "room" || set === "office" || set === "kitchen" ? (
           <><ambientLight intensity={0.65} /><directionalLight position={[2, 8, 5]} intensity={1.8} color="#fff1dc" /></>

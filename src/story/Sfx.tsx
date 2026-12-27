@@ -23,7 +23,7 @@ type SceneLike = CartoonScene & {
   lp?: {
     cam?: { shake?: [number, number, number] };
     objects?: { kind: string; to?: unknown; move?: [number, number]; appear?: number }[];
-    overlays?: { kind: string; at?: number; end?: number; pickAt?: number }[];
+    overlays?: { kind: string; at?: number; end?: number; pickAt?: number; slow?: number; h0?: number; out?: number; f1?: boolean }[];
     cast?: { scared?: number; jump?: number; to?: unknown; move?: [number, number] }[];
   };
 };
@@ -137,6 +137,21 @@ export const SceneSfx: React.FC<{ s: SceneLike }> = ({ s }) => {
       if (o.kind === "stamp") ev.push({ at, name: "hit", vol: 0.42 });
       else if (o.kind === "gauge") { ev.push({ at, name: "riser", vol: 0.2 }); ev.push({ at: o.end ?? at + 2, name: "ding", vol: 0.28 }); }
       else if (o.kind === "choice") { ev.push({ at, name: "pop", vol: 0.3 }); if (o.pickAt !== undefined) ev.push({ at: o.pickAt, name: "ding", vol: 0.3 }); }
+      else if (o.kind === "drop") {
+        // reflex game: tension tick until the release, whoosh as it falls, a heavy hit on the floor (2026-12-27 viral study)
+        const land = at + (o.slow ?? 1) * Math.sqrt((2 * (o.h0 ?? 130)) / 981);
+        if (at > 1) ev.push({ at: 0.2, name: "ticktock", vol: 0.2, dur: at - 0.2 });
+        ev.push({ at, name: "swoosh", vol: 0.32 });
+        ev.push({ at: land, name: "hit", vol: 0.5 }, { at: land, name: "boom", vol: 0.2, dur: 1.0 });
+      } else if (o.kind === "lights") {
+        // F1 start: one beep per red light; lights-out is silent, as on a real grid
+        for (let k = 0; k < 5; k++) if (at + k < (o.out ?? 99)) ev.push({ at: at + k, name: "blip", vol: 0.45 });
+        ev.push({ at: 0.2, name: "hum", vol: 0.1, dur: Math.max(0.5, (o.out ?? at + 5) - 0.2) });
+      } else if (o.kind === "ranks") {
+        for (let k = 0; k < (o.f1 ? 6 : 5); k++) ev.push({ at: at + k * 0.12, name: "pop", vol: 0.26 });
+        ev.push({ at: at + 0.8, name: "ding", vol: 0.25 });
+      } else if (o.kind === "emoji") ev.push({ at, name: "pop", vol: 0.32 });
+      else if (o.kind === "pause") ev.push({ at, name: "blip", vol: 0.3 });
       else ev.push({ at, name: "pop", vol: 0.3 });
     }
     for (const c of lp.cast ?? []) {
