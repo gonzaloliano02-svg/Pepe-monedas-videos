@@ -544,3 +544,5 @@
 ### YouTube pendientes (historias en orden, luego RETO, luego backlog)
 - 12-29: palomas2, numero2, reto móvil c358c40f-868e-4df9-affc-2f7ce2c01a0a
 - 12-30+: reto ensalada 4ad9f02f-8122-4c96-bb2a-ff5b2d4ce420 · reto pizza 703e69d8… · reto botella 90f96c66… · zanahorias 670e47d4… · plátanos d2a56a33… · café 55627f3d… · mosquito 3de6c2bb… · helado 24ee8c70… · bostezo ee41f6e4… · arcoíris bb41a229… · uñas 236622ec…
+- palomas2 uploadId a9d22fc4-a8df-450b-9df4-1749f05df1a4 → TikTok postId 044b91c6-58a7-4c8d-bfe6-cd2771289633 **programado 12-30 09:00Z**
+- YouTube 12-28 COMPLETADOS: palomas1 https://www.youtube.com/watch?v=VNewXDEbTZ0 · numero1 https://www.youtube.com/watch?v=G3twxnmsRps · F1 https://www.youtube.com/watch?v=sP4kHX7qhCk (publishAt 09/11/15Z; el rateLimit se resolvió solo tras reintentos).
