@@ -530,3 +530,17 @@
 - numero1 uploadId faf9de89-7e49-4b82-a1e5-e02e136c7bcc → TikTok postId f430539b-7294-4ff0-98d0-ef2080b0f6b8 **programado 12-29 11:00Z**
 - TikTok 12-29 completo (09:00 palomas1 · 11:00 numero1 · 17:00 reto móvil). Próximo libre: 12-30.
 - YouTube pendientes añadidos: palomas1 35da2e6d…, numero1 faf9de89… (publicar en orden, antes que backlog).
+- reto ensalada uploadId 4ad9f02f-8122-4c96-bb2a-ff5b2d4ce420 → TikTok postId 5b02622f-ac60-4d2d-bb14-efdfe0aeb346 **programado 12-30 17:00Z**
+
+## 2026-12-28 run diario
+- Ayer: reto botella TikTok completado https://www.tiktok.com/@pepe.monedass/video/7724032289616989479 (781 vistas en 13 h).
+- Créditos: +20 → 136; −5 analítica −5 outliers −28 voz = ~98.
+- Voz: palomas2 + numero2 + reto ensalada (33 líneas, 1900 car., 28 cr.).
+- YouTube (cuota 12-28, 3/3) enviados ~08:02Z: palomas1 postId 1ea65cf6-3603-4acd-be87-034810c643ee (publishAt 09:00Z) · numero1 a7e4cd19-19bc-491b-b222-5dee986f7568 (11:00Z) · F1 24beda95-9a0c-44fe-adac-be854e8c6456 (15:00Z). Estado a 08:06Z: "submitted", YouTube rateLimitExceeded, vidIQ reintentando.
+### TikTok programados
+- 12-28: arcoíris 09Z · uñas 11Z · F1 17Z
+- 12-29: palomas1 09Z · numero1 11Z · reto móvil 17Z
+- 12-30: palomas2 09Z · numero2 11Z (pendientes de build) · reto ensalada 17Z (postId 5b02622f…, scheduled)
+### YouTube pendientes (historias en orden, luego RETO, luego backlog)
+- 12-29: palomas2, numero2, reto móvil c358c40f-868e-4df9-affc-2f7ce2c01a0a
+- 12-30+: reto ensalada 4ad9f02f-8122-4c96-bb2a-ff5b2d4ce420 · reto pizza 703e69d8… · reto botella 90f96c66… · zanahorias 670e47d4… · plátanos d2a56a33… · café 55627f3d… · mosquito 3de6c2bb… · helado 24ee8c70… · bostezo ee41f6e4… · arcoíris bb41a229… · uñas 236622ec…
