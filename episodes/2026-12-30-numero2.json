@@ -1,0 +1,1124 @@
+{
+  "format": "story",
+  "vertical": true,
+  "look": "mundo",
+  "scenePad": 0.1,
+  "id": "2026-12-30-numero2",
+  "title": "A todo el pueblo le quedan 2 días… pero mi NÚMERO acaba de cambiar ⏳ (Parte 2)",
+  "description": "Ayer: en mi pueblo todos nacemos con un número en la muñeca que baja uno cada día, y esta mañana el de todo el pueblo ponía 3. Mi abuela dijo que esto ya pasó hace cien años. ⏳\n\nHistoria inventada. Parte 2 de 3. TÚ DECIDES la Parte 3: comenta ABUELA o SECRETO 👇\n\nVídeo creado con ayuda de IA.",
+  "tags": [
+    "historia",
+    "en mi pueblo",
+    "misterio",
+    "serie",
+    "parte 2",
+    "tú decides",
+    "shorts"
+  ],
+  "scenes": [
+    {
+      "type": "lp",
+      "narration": "Ayer os conté que en mi pueblo todos tenemos un número en la muñeca, y que hoy el de todo el pueblo ponía tres.",
+      "keys": [
+        "Ayer",
+        "número",
+        "muñeca,",
+        "tres."
+      ],
+      "lp": {
+        "set": "street",
+        "time": "morning",
+        "cast": [
+          {
+            "who": "pepe",
+            "pos": [
+              0,
+              2
+            ],
+            "armUp": 0.6,
+            "look": [
+              0.3,
+              -0.2
+            ]
+          }
+        ],
+        "objects": [],
+        "overlays": [
+          {
+            "kind": "tag",
+            "text": "PARTE 2",
+            "at": 0.2,
+            "y": 1300,
+            "color": "#ffd23f",
+            "tilt": 3
+          },
+          {
+            "kind": "num",
+            "value": 3,
+            "unit": "",
+            "at": 3.0,
+            "dur": 0.3,
+            "y": 1480,
+            "color": "#ff4d5e"
+          }
+        ],
+        "shots": [
+          {
+            "at": 0,
+            "from": [
+              0.4,
+              2.1,
+              7.2
+            ],
+            "to": [
+              0.4,
+              2.0,
+              6.4
+            ],
+            "look": [
+              0,
+              1.35,
+              2
+            ]
+          },
+          {
+            "at": 1.3,
+            "from": [
+              0.3,
+              2.0,
+              5.8
+            ],
+            "to": [
+              0.3,
+              2.0,
+              5.4
+            ],
+            "look": [
+              0,
+              1.5,
+              2
+            ],
+            "fov": 42
+          }
+        ]
+      }
+    },
+    {
+      "type": "lp",
+      "narration": "Hoy pone dos.",
+      "keys": [
+        "Hoy",
+        "dos."
+      ],
+      "lp": {
+        "set": "bed",
+        "time": "morning",
+        "cast": [
+          {
+            "who": "pepe",
+            "pos": [
+              0,
+              2
+            ],
+            "lie": "left"
+          }
+        ],
+        "objects": [],
+        "overlays": [
+          {
+            "kind": "num",
+            "value": 2,
+            "unit": "",
+            "at": 0.3,
+            "dur": 0.3,
+            "y": 1480,
+            "color": "#ff4d5e"
+          },
+          {
+            "kind": "emoji",
+            "e": "😰",
+            "at": 0.6,
+            "x": 800,
+            "y": 560,
+            "size": 200
+          }
+        ],
+        "shots": [
+          {
+            "at": 0,
+            "from": [
+              0.5,
+              2.4,
+              9.6
+            ],
+            "to": [
+              0.5,
+              2.3,
+              8.6
+            ],
+            "look": [
+              0,
+              1.7,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "lp",
+      "narration": "Mi abuela me contó lo que pasó hace cien años.",
+      "keys": [
+        "abuela",
+        "cien",
+        "años."
+      ],
+      "lp": {
+        "set": "kitchen",
+        "time": "day",
+        "cast": [
+          {
+            "who": "granny",
+            "pos": [
+              0.7,
+              2
+            ],
+            "talk": true
+          },
+          {
+            "who": "pepe",
+            "pos": [
+              -0.7,
+              2
+            ],
+            "look": [
+              0.5,
+              0.1
+            ]
+          }
+        ],
+        "objects": [],
+        "overlays": [
+          {
+            "kind": "tag",
+            "text": "HACE 100 AÑOS",
+            "at": 1.6,
+            "y": 1430,
+            "color": "#ffd23f",
+            "tilt": -3
+          }
+        ],
+        "shots": [
+          {
+            "at": 0,
+            "from": [
+              0.6,
+              2.1,
+              8.5
+            ],
+            "to": [
+              0.4,
+              2.0,
+              7.6
+            ],
+            "look": [
+              0,
+              1.3,
+              2
+            ],
+            "fov": 42
+          },
+          {
+            "at": 1.7,
+            "from": [
+              0,
+              6,
+              18
+            ],
+            "to": [
+              0,
+              5,
+              15
+            ],
+            "look": [
+              0,
+              1.5,
+              -2
+            ],
+            "fov": 45
+          }
+        ]
+      }
+    },
+    {
+      "type": "lp",
+      "narration": "Cuando los números llegaron a cero, todo el pueblo se quedó dormido.",
+      "keys": [
+        "cero,",
+        "pueblo",
+        "dormido."
+      ],
+      "lp": {
+        "set": "bed",
+        "time": "night",
+        "cast": [
+          {
+            "who": "man",
+            "pos": [
+              0,
+              2
+            ],
+            "lie": "left"
+          },
+          {
+            "who": "woman",
+            "pos": [
+              0,
+              2
+            ],
+            "lie": "right"
+          }
+        ],
+        "objects": [],
+        "overlays": [
+          {
+            "kind": "num",
+            "value": 0,
+            "unit": "",
+            "at": 0.4,
+            "dur": 0.3,
+            "y": 1480,
+            "color": "#ff4d5e"
+          },
+          {
+            "kind": "emoji",
+            "e": "💤",
+            "at": 1.8,
+            "x": 540,
+            "y": 560,
+            "size": 220
+          }
+        ],
+        "shots": [
+          {
+            "at": 0,
+            "from": [
+              0.5,
+              2.4,
+              9.6
+            ],
+            "to": [
+              0.5,
+              2.3,
+              8.6
+            ],
+            "look": [
+              0,
+              1.7,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "lp",
+      "narration": "Y al despertar, nadie recordaba nada. Ni sus nombres.",
+      "keys": [
+        "despertar,",
+        "nadie",
+        "nombres."
+      ],
+      "lp": {
+        "set": "city",
+        "time": "morning",
+        "cast": [
+          {
+            "who": "man",
+            "pos": [
+              -1.0,
+              2
+            ],
+            "brows": 0.8
+          },
+          {
+            "who": "woman",
+            "pos": [
+              1.0,
+              2
+            ],
+            "brows": 0.8
+          }
+        ],
+        "objects": [],
+        "overlays": [
+          {
+            "kind": "emoji",
+            "e": "❓",
+            "at": 0.5,
+            "x": 280,
+            "y": 560,
+            "size": 180
+          },
+          {
+            "kind": "emoji",
+            "e": "❓",
+            "at": 0.9,
+            "x": 800,
+            "y": 560,
+            "size": 180
+          },
+          {
+            "kind": "tag",
+            "text": "NI SUS NOMBRES",
+            "at": 2.2,
+            "y": 1430,
+            "color": "#ff4d5e",
+            "tilt": 3
+          }
+        ],
+        "shots": [
+          {
+            "at": 0,
+            "from": [
+              0.6,
+              2.1,
+              8.5
+            ],
+            "to": [
+              0.4,
+              2.0,
+              7.6
+            ],
+            "look": [
+              0,
+              1.3,
+              2
+            ],
+            "fov": 42
+          },
+          {
+            "at": 1.7,
+            "from": [
+              0,
+              6,
+              18
+            ],
+            "to": [
+              0,
+              5,
+              15
+            ],
+            "look": [
+              0,
+              1.5,
+              -2
+            ],
+            "fov": 45
+          }
+        ]
+      }
+    },
+    {
+      "type": "lp",
+      "narration": "Nadie, menos una persona.",
+      "keys": [
+        "Nadie,",
+        "menos",
+        "una",
+        "persona."
+      ],
+      "lp": {
+        "set": "kitchen",
+        "time": "dusk",
+        "cast": [
+          {
+            "who": "granny",
+            "pos": [
+              0,
+              2
+            ],
+            "talk": true,
+            "brows": -1
+          }
+        ],
+        "objects": [],
+        "overlays": [
+          {
+            "kind": "tag",
+            "text": "MENOS UNA",
+            "at": 0.8,
+            "y": 1430,
+            "color": "#ffd23f",
+            "tilt": -3
+          }
+        ],
+        "shots": [
+          {
+            "at": 0,
+            "from": [
+              0.3,
+              1.9,
+              5.4
+            ],
+            "to": [
+              0.25,
+              1.9,
+              4.9
+            ],
+            "look": [
+              0,
+              1.55,
+              2
+            ],
+            "fov": 40
+          }
+        ]
+      }
+    },
+    {
+      "type": "lp",
+      "narration": "Subí al desván a buscar fotos de aquella época.",
+      "keys": [
+        "desván",
+        "fotos",
+        "época."
+      ],
+      "lp": {
+        "set": "room",
+        "time": "night",
+        "cast": [
+          {
+            "who": "pepe",
+            "pos": [
+              0,
+              2
+            ],
+            "look": [
+              0.3,
+              -0.3
+            ]
+          }
+        ],
+        "objects": [
+          {
+            "kind": "box",
+            "from": [
+              0.9,
+              0.25,
+              2.4
+            ],
+            "scale": 0.5,
+            "color": "#8a6a4a"
+          }
+        ],
+        "overlays": [
+          {
+            "kind": "emoji",
+            "e": "🔦",
+            "at": 0.5,
+            "x": 800,
+            "y": 600,
+            "size": 200
+          }
+        ],
+        "shots": [
+          {
+            "at": 0,
+            "from": [
+              2.4,
+              1.7,
+              8.0
+            ],
+            "to": [
+              2.3,
+              1.6,
+              7.4
+            ],
+            "look": [
+              0.8,
+              0.9,
+              2.3
+            ],
+            "fov": 46
+          }
+        ]
+      }
+    },
+    {
+      "type": "lp",
+      "narration": "Y encontré una de hace cien años, con todo el pueblo en la plaza.",
+      "keys": [
+        "encontré",
+        "cien",
+        "plaza."
+      ],
+      "lp": {
+        "set": "room",
+        "time": "night",
+        "cast": [
+          {
+            "who": "pepe",
+            "pos": [
+              0,
+              2
+            ],
+            "armUp": 0.6,
+            "look": [
+              0,
+              -0.2
+            ]
+          }
+        ],
+        "objects": [],
+        "overlays": [
+          {
+            "kind": "emoji",
+            "e": "🖼️",
+            "at": 0.6,
+            "x": 540,
+            "y": 640,
+            "size": 260
+          }
+        ],
+        "shots": [
+          {
+            "at": 0,
+            "from": [
+              0.3,
+              1.9,
+              5.4
+            ],
+            "to": [
+              0.25,
+              1.9,
+              4.9
+            ],
+            "look": [
+              0,
+              1.55,
+              2
+            ],
+            "fov": 40
+          }
+        ]
+      }
+    },
+    {
+      "type": "lp",
+      "narration": "En el centro había un chico idéntico a mí.",
+      "keys": [
+        "centro",
+        "idéntico",
+        "mí."
+      ],
+      "lp": {
+        "set": "park",
+        "time": "overcast",
+        "cast": [
+          {
+            "who": "pepe",
+            "pos": [
+              0,
+              2
+            ],
+            "look": [
+              0,
+              0
+            ]
+          },
+          {
+            "who": "man",
+            "pos": [
+              -1.5,
+              1.4
+            ]
+          },
+          {
+            "who": "woman",
+            "pos": [
+              1.5,
+              1.4
+            ]
+          },
+          {
+            "who": "granny",
+            "pos": [
+              -0.8,
+              3.0
+            ]
+          },
+          {
+            "who": "kid",
+            "pos": [
+              0.8,
+              3.0
+            ]
+          }
+        ],
+        "objects": [],
+        "overlays": [
+          {
+            "kind": "tag",
+            "text": "IDÉNTICO A MÍ",
+            "at": 1.2,
+            "y": 1430,
+            "color": "#ff4d5e",
+            "tilt": 3
+          }
+        ],
+        "shots": [
+          {
+            "at": 0,
+            "from": [
+              0,
+              2.3,
+              10.5
+            ],
+            "to": [
+              0,
+              2.2,
+              9.6
+            ],
+            "look": [
+              0,
+              1.4,
+              1.5
+            ],
+            "fov": 48
+          },
+          {
+            "at": 1.6,
+            "from": [
+              1.2,
+              1.9,
+              7.2
+            ],
+            "to": [
+              1.0,
+              1.9,
+              6.8
+            ],
+            "look": [
+              0,
+              1.4,
+              2
+            ],
+            "fov": 44
+          }
+        ]
+      }
+    },
+    {
+      "type": "lp",
+      "narration": "Con las mismas gafas. Y en la muñeca, un uno.",
+      "keys": [
+        "mismas",
+        "gafas.",
+        "muñeca,",
+        "uno."
+      ],
+      "lp": {
+        "set": "park",
+        "time": "overcast",
+        "cast": [
+          {
+            "who": "pepe",
+            "pos": [
+              0,
+              2
+            ],
+            "armUp": 0.6,
+            "look": [
+              0,
+              0
+            ]
+          }
+        ],
+        "objects": [],
+        "overlays": [
+          {
+            "kind": "emoji",
+            "e": "👓",
+            "at": 0.3,
+            "x": 800,
+            "y": 520,
+            "size": 180
+          },
+          {
+            "kind": "num",
+            "value": 1,
+            "unit": "",
+            "at": 2.2,
+            "dur": 0.3,
+            "y": 1480,
+            "color": "#ff4d5e"
+          }
+        ],
+        "shots": [
+          {
+            "at": 0,
+            "from": [
+              0.3,
+              1.9,
+              5.4
+            ],
+            "to": [
+              0.25,
+              1.9,
+              4.9
+            ],
+            "look": [
+              0,
+              1.55,
+              2
+            ],
+            "fov": 40
+          }
+        ]
+      }
+    },
+    {
+      "type": "lp",
+      "narration": "Esta noche, me miré la muñeca.",
+      "keys": [
+        "noche,",
+        "muñeca."
+      ],
+      "lp": {
+        "set": "bed",
+        "time": "night",
+        "cast": [
+          {
+            "who": "pepe",
+            "pos": [
+              0,
+              2
+            ],
+            "armUp": 0.6,
+            "look": [
+              0.3,
+              -0.3
+            ]
+          }
+        ],
+        "objects": [],
+        "overlays": [
+          {
+            "kind": "emoji",
+            "e": "⌚",
+            "at": 0.8,
+            "x": 800,
+            "y": 600,
+            "size": 180
+          }
+        ],
+        "shots": [
+          {
+            "at": 0,
+            "from": [
+              2.4,
+              1.7,
+              8.0
+            ],
+            "to": [
+              2.3,
+              1.6,
+              7.4
+            ],
+            "look": [
+              0.8,
+              0.9,
+              2.3
+            ],
+            "fov": 46
+          }
+        ]
+      }
+    },
+    {
+      "type": "lp",
+      "narration": "El mío ya no pone dos. Pone uno.",
+      "keys": [
+        "dos.",
+        "Pone",
+        "uno."
+      ],
+      "lp": {
+        "set": "bed",
+        "time": "night",
+        "cast": [
+          {
+            "who": "pepe",
+            "pos": [
+              0,
+              2
+            ],
+            "scared": 0.8,
+            "armUp": 0.6
+          }
+        ],
+        "objects": [],
+        "overlays": [
+          {
+            "kind": "num",
+            "value": 1,
+            "unit": "",
+            "at": 1.2,
+            "dur": 0.3,
+            "y": 1480,
+            "color": "#ff4d5e"
+          },
+          {
+            "kind": "tag",
+            "text": "😱",
+            "at": 1.6,
+            "y": 1300,
+            "color": "#ff4d5e",
+            "tilt": 3
+          }
+        ],
+        "shots": [
+          {
+            "at": 0,
+            "from": [
+              0.3,
+              1.9,
+              5.4
+            ],
+            "to": [
+              0.25,
+              1.9,
+              4.9
+            ],
+            "look": [
+              0,
+              1.55,
+              2
+            ],
+            "fov": 40
+          }
+        ]
+      }
+    },
+    {
+      "type": "lp",
+      "narration": "Y el de todos los demás, sigue en dos.",
+      "keys": [
+        "todos",
+        "demás,",
+        "dos."
+      ],
+      "lp": {
+        "set": "street",
+        "time": "night",
+        "cast": [
+          {
+            "who": "man",
+            "pos": [
+              -1.2,
+              1.8
+            ]
+          },
+          {
+            "who": "woman",
+            "pos": [
+              1.2,
+              1.8
+            ]
+          },
+          {
+            "who": "pepe",
+            "pos": [
+              0,
+              1.0
+            ],
+            "look": [
+              0,
+              0.1
+            ]
+          }
+        ],
+        "objects": [],
+        "overlays": [
+          {
+            "kind": "tag",
+            "text": "ELLOS: 2 · YO: 1",
+            "at": 0.8,
+            "y": 1430,
+            "color": "#ff4d5e",
+            "tilt": -3
+          }
+        ],
+        "shots": [
+          {
+            "at": 0,
+            "from": [
+              0,
+              2.3,
+              10.5
+            ],
+            "to": [
+              0,
+              2.2,
+              9.6
+            ],
+            "look": [
+              0,
+              1.4,
+              1.5
+            ],
+            "fov": 48
+          },
+          {
+            "at": 1.6,
+            "from": [
+              1.2,
+              1.9,
+              7.2
+            ],
+            "to": [
+              1.0,
+              1.9,
+              6.8
+            ],
+            "look": [
+              0,
+              1.4,
+              2
+            ],
+            "fov": 44
+          }
+        ]
+      }
+    },
+    {
+      "type": "lp",
+      "narration": "¿Qué hago? ¿Se lo cuento a mi abuela, o lo guardo en secreto?",
+      "keys": [
+        "hago?",
+        "abuela,",
+        "secreto?"
+      ],
+      "lp": {
+        "set": "night",
+        "time": "night",
+        "cast": [
+          {
+            "who": "pepe",
+            "pos": [
+              0,
+              2
+            ],
+            "look": [
+              0,
+              0.3
+            ]
+          }
+        ],
+        "objects": [],
+        "overlays": [
+          {
+            "kind": "tag",
+            "text": "👵 ABUELA",
+            "at": 0.8,
+            "y": 1300,
+            "color": "#b8e04a",
+            "tilt": -3
+          },
+          {
+            "kind": "tag",
+            "text": "🤫 SECRETO",
+            "at": 2.4,
+            "y": 1430,
+            "color": "#ff9f43",
+            "tilt": 3
+          }
+        ],
+        "shots": [
+          {
+            "at": 0,
+            "from": [
+              1,
+              2.2,
+              7
+            ],
+            "to": [
+              3,
+              4,
+              11
+            ],
+            "look": [
+              0,
+              1.5,
+              2
+            ],
+            "fov": 45
+          }
+        ]
+      }
+    },
+    {
+      "type": "lp",
+      "narration": "Comenta abuela o secreto. Lo que más votéis, pasa en la parte tres.",
+      "keys": [
+        "Comenta",
+        "abuela",
+        "secreto.",
+        "tres."
+      ],
+      "lp": {
+        "set": "night",
+        "time": "night",
+        "cast": [
+          {
+            "who": "pepe",
+            "pos": [
+              0,
+              2
+            ],
+            "look": [
+              0,
+              0.3
+            ],
+            "brows": -1
+          }
+        ],
+        "objects": [],
+        "overlays": [
+          {
+            "kind": "tag",
+            "text": "TÚ DECIDES 👇",
+            "at": 0.3,
+            "y": 1300,
+            "color": "#ffd23f",
+            "tilt": 3
+          }
+        ],
+        "shots": [
+          {
+            "at": 0,
+            "from": [
+              1,
+              2.2,
+              7
+            ],
+            "to": [
+              3,
+              4,
+              11
+            ],
+            "look": [
+              0,
+              1.5,
+              2
+            ],
+            "fov": 45
+          }
+        ]
+      }
+    }
+  ],
+  "danceEnd": false,
+  "voice": "vidiq"
+}
