@@ -21,3 +21,14 @@
   - @expedienteoscuro1 "Mi madre me midió y dijo: todavía cabes | Parte 2" 112k (76x): terror cotidiano con frase inquietante de un familiar. Idea de serie futura (terror suave).
   - @memoriaentinta "Pies al revés POST 1" 5M; @melmabel14 fantasía "Parte 8 final" 168k (594x): series largas que se mantienen.
 - Ideas de series nuevas (originales): "En mi pueblo está prohibido dormir más de 8 h", "Mi sombra empezó a llegar tarde", "Cada año el ascensor del edificio sube un piso más", "La calculadora del pueblo" (monstruo que hace cuentas, prop calc listo).
+
+## 2026-12-29 análisis
+- Nuestro TikTok: F1 (12-28) 824 vistas y **11 comentarios** en ~13 h → el mejor en comentarios. Botella 787, pizza 810. Los retos siguen siendo nuestra base. Arcoíris/uñas (12-28 09/11Z) no aparecen en el perfil (vidIQ: reconciliationRequired) → revisar a mano.
+- Outliers IG/TikTok en español (historias por partes): confirmado el formato "En mi mundo/pueblo…" con mundo low-poly y narrador 1ª persona:
+  - @elrochaaaa_ "EN MI MUNDO, EL SOL ESTÁ ENCADENADO PT.3" 3,2M (317x), ciudad low-poly, cortes rápidos.
+  - @jeffreylopezniotec "En este pueblo a cada héroe que va a vencer…" 479k (2310x).
+  - Elige-tú-aventura: @mr.schattenx "Santa ya llegó (Parte 1)" 1,8M (71x, terror suave navideño, varias opciones); @endatalle "Compras un sofá de segunda mano… y dentro hay 90.000 €" 174k (70x, **cuenta atrás antes de la elección**); @expediente_.x 487x.
+  - "¿Qué pasaría si…? / ¿Y si aprendieras todo mientras duermes? Part 01" 1M–4,5M (formatos largos 9 min).
+- Aplicar: (1) en P3 y series nuevas, cerrar con 2 opciones + **cuenta atrás 3-2-1** visual; (2) hooks tipo "En mi mundo, X está prohibido/encadenado" en la 1ª frase; (3) siguientes series: terror suave cotidiano y "dinero encontrado" con dilema.
+- Ideas de series nuevas (originales): "En mi pueblo la Luna se apaga si alguien miente", "Encontré un mando que pausa a la gente", "Compré una casa y el sótano tiene otra casa dentro".
+- Retos hechos hoy (para 12-31/01-01): F1 de noche (nivel 2), tarta nivel difícil (×1,3), hamburguesa a velocidad real.
