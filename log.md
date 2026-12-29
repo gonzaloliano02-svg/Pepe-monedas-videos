@@ -551,3 +551,19 @@
 - Mañana (12-29): escribir P3 de ambas series siguiendo el VOTO (leer comentarios TikTok de P2 del 12-30… aún no publicadas → P3 se escribe el 12-30 tras ver votos; el 12-29 escribir reto nuevo + adelantar NUEVA serie P1 si hay créditos, o esperar).
 - PLAN VOTOS: las P2 salen en TikTok el 12-30 (09/11Z). Los votos se leen en el run del 12-31 → P3 de ambas series se escriben el 12-31 y salen el 01-01 09/11Z. Huecos TikTok 12-31 09/11Z: rellenar con zanahorias (upload 670e47d4-84f7-4be2-aae1-04db750138aa, ya hecho) + un reto nuevo; 12-31 17Z otro reto. Run 12-29: hacer 1–2 retos nuevos (F1 versión 2, ideas en research/virales.md) para 12-31 y publicar YouTube 3 pendientes.
 - f1noche uploadId 8f07d5b9-c7e3-4994-8994-2c55b60471e4 → TikTok postId d5bdb63d-a5c9-4660-9191-cb647e8a36a1 **programado 12-31 11:00Z**
+
+## 2026-12-29 run diario
+- Ayer: F1 TikTok completado https://www.tiktok.com/@pepe.monedass/video/7724401902196100391 (824 vistas, 11 comentarios). Arcoíris (16ddb3fd…) y uñas (a2b4ad85…) 12-28: vidIQ "reconciliationRequired / TikTok is still processing" y NO aparecen en el perfil → el dueño debe revisar la app de TikTok (borradores/bandeja). No republicar.
+- Créditos: +20 → 118; −5 analítica −5 outliers −14 voz = ~94.
+- Voz: f1noche + tarta2 + burger2 (9 líneas, 602 car., 14 cr.). tarta2 reconstruida (tarta casi invisible → rosa y más grande).
+- YouTube (cuota 12-29, 3/3) COMPLETADOS: palomas2 https://www.youtube.com/watch?v=Lx9AFXEBxNk (11:00Z) · numero2 https://www.youtube.com/watch?v=64mXx3pyOpM (13:00Z) · reto móvil https://www.youtube.com/watch?v=cRPoPaATGCY (15:00Z).
+- TikTok programados nuevos: zanahorias postId c9d1bad1-ce23-404d-9464-844b896de0c4 12-31 09:00Z · f1noche (upload 8f07d5b9-c7e3-4994-8994-2c55b60471e4) d5bdb63d-a5c9-4660-9191-cb647e8a36a1 12-31 11:00Z · tarta2 (upload 77c76e03-5c6a-4ea4-89a8-b079dd56df4a) aaf56532-7bb4-48db-b454-d279cf556092 12-31 17:00Z · burger2 (upload 3f976fb8-21ef-4134-8306-12b8056ddee0) 59e343f7-a3f4-444b-9b29-bb13d846131a 01-01 17:00Z.
+### TikTok programados
+- 12-29: palomas1 09Z · numero1 11Z · reto móvil 17Z
+- 12-30: palomas2 09Z · numero2 11Z · reto ensalada 17Z
+- 12-31: zanahorias 09Z · F1 noche 11Z · tarta difícil 17Z
+- 01-01: **palomas3 09Z · numero3 11Z (escribir en run 12-31 según votos de comentarios YouTube+TikTok)** · burger velocidad real 17Z
+### YouTube pendientes (historias en orden, luego RETO, luego backlog)
+- 12-30: reto ensalada 4ad9f02f-8122-4c96-bb2a-ff5b2d4ce420 · F1 noche 8f07d5b9-c7e3-4994-8994-2c55b60471e4 · tarta2 77c76e03-5c6a-4ea4-89a8-b079dd56df4a
+- después: burger2 3f976fb8… · pizza 703e69d8… · botella 90f96c66… · zanahorias 670e47d4… · plátanos d2a56a33… · café 55627f3d… · mosquito 3de6c2bb…
+- Run 12-30: votos aún frescos en YouTube (P2 publicadas 12-29). Se puede escribir P3 el 12-30 con votos de YouTube y adelantar; si 0 votos → opción A (CAJA / ABUELA).

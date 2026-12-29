@@ -32,7 +32,7 @@ k=[["tarta","difícil.","rápido.","salvas?"],["pausa","escape","mano."],["cent�
 for i,s in enumerate(t['scenes']):
     s['narration']=n[i]; s['keys']=k[i]
     s['lp']['set']='kitchen'; s['lp']['time']='morning'
-    for o in s['lp'].get('objects',[]): o['color']='#ffd6a5'
+    for o in s['lp'].get('objects',[]): o['color']='#ff7eb6'; o['scale']=0.28
 t['scenes'][1]['lp']['objects'][0]['drop'][1]=1.3
 t['scenes'][1]['lp']['overlays'][1]['slow']=1.3
 t['scenes'][0]['lp']['overlays'].append({"kind":"tag","text":"NIVEL DIFÍCIL","at":0.2,"y":1300,"color":"#ff4d5e","tilt":-3})
