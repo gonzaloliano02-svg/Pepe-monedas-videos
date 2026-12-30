@@ -3,6 +3,7 @@ import * as THREE from "three";
 import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import { ThreeCanvas } from "@remotion/three";
 import { RealPerson } from "./RealPerson";
+import { Blocky } from "./Blocky";
 import { Studio } from "./Studio";
 import { Badge, Cam, Gauge, Ground, Lights, Person, Stamp, Track, Train, Trees, blinkAt, flat } from "./LowPoly";
 import { FONT_DISPLAY } from "../theme";
@@ -34,6 +35,16 @@ export type LpCast = {
   lie?: "left" | "right"; // lying in bed (set "bed")
   scale?: number;
   color?: string; // shirt
+  // blocky motion (2026-12-29): walk along waypoints during `move`, run, fly, several jumps…
+  path?: [number, number][]; // waypoints after pos, walked in order during move
+  run?: boolean;
+  fly?: [number, number]; // airborne between these times
+  flyH?: number; // flying height (default 2.2)
+  jumps?: number[]; // several jump times
+  cheer?: [number, number]; // both arms up
+  fall?: number; // falls on the back at this time
+  spin?: number; // full turn at this time
+  dancer?: boolean; // allow dance on any blocky character
 };
 export type LpObject = {
   kind: "train" | "car" | "box" | "coin" | "ball" | "rock" | "pizza" | "burger" | "cake" | "phone" | "money" | "bottle" | "tv" | "bag" | "tree" | "house" | "meteor" | "cube" | "moon" | "earth" | "bolt" | "balance" | "tape" | "sign" | "table" | "chair" | "lighthouse" | "hippo" | "plate" | "f1" | "calc";
@@ -79,11 +90,12 @@ export type LpSpec = {
   time?: TimeOfDay; // mundo look: sky + light palette (default per set, see Sets.tsx DEFAULT_TIME)
   cam?: { from?: V3; to?: V3; look?: V3; fov?: number; shake?: [number, number, number] };
   // hard cuts inside one narration line: each shot holds from `at` (s) until the next one
-  shots?: { at: number; from: V3; to?: V3; look?: V3; fov?: number }[];
+  shots?: { at: number; from: V3; to?: V3; look?: V3; fov?: number; follow?: number }[]; // follow: cast index, from/look become offsets from that actor
   cast?: LpCast[];
   objects?: LpObject[];
   overlays?: LpOverlay[];
   moon?: boolean;
+  blocky?: boolean; // everyone (Pepe too) as blocky animated characters
 };
 
 const LOOKS: Record<string, { skin: string; shirt: string; pants: string; glasses: boolean; hair: string | null }> = {
@@ -369,31 +381,71 @@ const Meteor: React.FC<{ dir: V3 }> = ({ dir }) => {
 };
 
 // ---------- cast ----------
+// Where an actor is at time t (shared with the follow camera).
+export const actorAt = (c: LpCast, t: number) => {
+  const start = c.pos ?? [0, 0];
+  const pts: [number, number][] = c.path ? [start, ...c.path] : c.to ? [start, c.to] : [start];
+  const m0 = c.move?.[0] ?? 0, m1 = c.move?.[1] ?? 2;
+  let x = start[0], z = start[1], dir = 0, moving = false;
+  if (pts.length > 1) {
+    const segs = pts.slice(1).map((p, i) => Math.hypot(p[0] - pts[i][0], p[1] - pts[i][1]));
+    const L = segs.reduce((a, b) => a + b, 0) || 1;
+    // linear progress (constant walking speed) with soft start/stop only for single segment
+    const raw = Math.max(0, Math.min(1, (t - m0) / (m1 - m0)));
+    const k = pts.length === 2 ? ease(t, m0, m1) : raw;
+    let d = k * L, i = 0;
+    while (i < segs.length - 1 && d > segs[i]) { d -= segs[i]; i++; }
+    const a = pts[i], b = pts[i + 1], u = segs[i] ? Math.min(1, d / segs[i]) : 1;
+    x = a[0] + (b[0] - a[0]) * u; z = a[1] + (b[1] - a[1]) * u;
+    dir = Math.atan2(b[0] - a[0], b[1] - a[1]);
+    moving = t > m0 && t < m1;
+  }
+  let y = 0;
+  const fl = c.fly ? ease(t, c.fly[0], c.fly[0] + 0.6) * (1 - ease(t, c.fly[1] - 0.6, c.fly[1])) : 0;
+  y += fl * (c.flyH ?? 2.2);
+  const js = [...(c.jumps ?? []), ...(c.jump !== undefined ? [c.jump] : [])];
+  let jumpK = 0;
+  for (const j of js) if (t > j && t < j + 0.6) { jumpK = (t - j) / 0.6; y += Math.sin(jumpK * Math.PI) * 0.9; }
+  return { x, y, z, dir, moving, fl, jumpK };
+};
 const inRanges = (t: number, r: [number, number][]) => r.some(([a, b]) => t >= a && t <= b);
 
-const Actor: React.FC<{ c: LpCast; t: number; f: number; speaking: boolean; i: number }> = ({ c, t, f, speaking, i }) => {
+const Actor: React.FC<{ c: LpCast; t: number; f: number; speaking: boolean; i: number; blocky?: boolean }> = ({ c, t, f, speaking, i, blocky }) => {
   const look = LOOKS[c.who ?? "pepe"];
   const talking = Array.isArray(c.talk) ? inRanges(t, c.talk) : c.talk ? speaking : false;
   const mouth = talking ? Math.abs(Math.sin(f / 2.6 + i)) * 0.8 : 0;
-  const start = c.pos ?? [0, 0];
-  const k = c.to ? ease(t, c.move?.[0] ?? 0, c.move?.[1] ?? 2) : 0;
-  const walking = c.to && t > (c.move?.[0] ?? 0) && t < (c.move?.[1] ?? 2);
-  const x = start[0] + ((c.to?.[0] ?? start[0]) - start[0]) * k;
-  const z = start[1] + ((c.to?.[1] ?? start[1]) - start[1]) * k;
-  const rot = c.rot ?? (walking ? Math.atan2((c.to![0] - start[0]), (c.to![1] - start[1])) : 0);
+  const A = actorAt(c, t);
+  const walking = A.moving;
+  const x = A.x, z = A.z;
+  const spinK = c.spin !== undefined ? ease(t, c.spin, c.spin + 0.7) * Math.PI * 2 : 0;
+  const rot = (walking ? A.dir : c.rot ?? 0) + spinK;
   const wave = c.wave ? ease(t, c.wave[0], c.wave[0] + 0.3) * (1 - ease(t, c.wave[1] - 0.3, c.wave[1])) : (c.armUp ?? 0);
-  const jumpY = c.jump !== undefined && t > c.jump && t < c.jump + 0.6 ? Math.sin(((t - c.jump) / 0.6) * Math.PI) * 0.8 : 0;
+  const jumpY = A.y;
   const scared = c.scared !== undefined && t > c.scared;
   const scaredK = scared ? Math.min(1, (t - c.scared!) * 5) : 0;
   const lookV: [number, number] = c.look ?? (talking ? [Math.sin(f / 30 + i) * 0.3, 0] : [Math.sin(f / 22 + i * 2) * 0.6, 0]);
-  const Fig = (c.who ?? "pepe") === "pepe" && !c.lie ? RealPerson : Person;
   const danceK = c.dance ? ease(t, c.dance[0], c.dance[0] + 0.35) * (1 - ease(t, c.dance[1] - 0.3, c.dance[1])) : 0;
   const dance = danceK > 0 ? { k: danceK, t: t - c.dance![0], style: c.danceStyle ?? 0 } : undefined;
-  const p = (
-    <Fig {...look} shirt={c.color ?? look.shirt} blink={blinkAt(f, 50 + i * 13, i * 17)} look={lookV}
-      brows={scared ? 1 : c.brows ?? 0.2} mouth={scared ? 0.9 : mouth} walk={walking ? t * 9 : undefined}
-      wave={dance ? 0 : wave} dance={dance} headYaw={talking && !dance ? Math.sin(f / 14) * 0.12 : 0} bodyless={!!c.lie} />
-  );
+  let p: React.ReactNode;
+  if (blocky) {
+    const who = c.who ?? "pepe";
+    const cheer = c.cheer ? ease(t, c.cheer[0], c.cheer[0] + 0.3) * (1 - ease(t, c.cheer[1] - 0.3, c.cheer[1])) : 0;
+    const fall = c.fall !== undefined ? ease(t, c.fall, c.fall + 0.45) : 0;
+    p = (
+      <Blocky {...look} shirt={c.color ?? look.shirt} blink={blinkAt(f, 50 + i * 13, i * 17)} look={lookV}
+        brows={scared ? 1 : c.brows ?? 0.2} mouth={scared ? 0.9 : mouth} headYaw={talking && !dance ? Math.sin(f / 14) * 0.12 : 0}
+        bodyless={!!c.lie} longHair={who === "novia" || who === "woman"} bun={who === "granny"}
+        pose={{ t, seed: i * 1.9, walk: walking ? t * (c.run ? 15 : 9) : undefined, run: c.run, fly: A.fl, flyMove: A.fl > 0 && walking,
+          jump: A.jumpK, cheer, wave: dance ? 0 : c.wave ? wave : 0, armUp: c.wave ? 0 : c.armUp ?? 0, scared: scaredK, talk: talking, dance, fall }} />
+    );
+  } else {
+    const Fig = (c.who ?? "pepe") === "pepe" && !c.lie ? RealPerson : Person;
+    p = (
+      <Fig {...look} shirt={c.color ?? look.shirt} blink={blinkAt(f, 50 + i * 13, i * 17)} look={lookV}
+        brows={scared ? 1 : c.brows ?? 0.2} mouth={scared ? 0.9 : mouth} walk={walking ? t * 9 : undefined}
+        wave={dance ? 0 : wave} dance={dance} headYaw={talking && !dance ? Math.sin(f / 14) * 0.12 : 0} bodyless={!!c.lie} />
+    );
+  }
   if (c.lie) {
     const sx = c.lie === "left" ? -0.52 : 0.52;
     return (
@@ -659,6 +711,14 @@ export const LpSceneView: React.FC<{ spec: LpSpec; words?: { w: string; t: numbe
     pos = lerp3(sh.from, sh.to ?? sh.from, ease(t, sh.at, end));
     look = sh.look ?? look;
     fov = sh.fov ?? fov;
+    const fc = sh.follow !== undefined ? spec.cast?.[sh.follow] : undefined;
+    if (fc) {
+      const A = actorAt(fc, t);
+      const ly = A.y * 0.8;
+      pos = [pos[0] + A.x, pos[1] + ly, pos[2] + A.z];
+      const lk = sh.look ?? [0, 1.5, 0];
+      look = [lk[0] + A.x, lk[1] + ly, lk[2] + A.z];
+    }
   }
   const mundo = useMundo();
   const time: TimeOfDay = spec.time ?? DEFAULT_TIME[set] ?? "golden";
@@ -679,7 +739,7 @@ export const LpSceneView: React.FC<{ spec: LpSpec; words?: { w: string; t: numbe
         ) : <Lights />}
         <Set set={set} moon={spec.moon} night={time === "night" || time === "dusk"} />
         {(spec.objects ?? []).map((o, i) => <Obj key={i} o={o} t={t} />)}
-        {(spec.cast ?? []).map((c, i) => <Actor key={i} c={c} t={t} f={f} speaking={speaking} i={i} />)}
+        {(spec.cast ?? []).map((c, i) => <Actor key={i} c={c} t={t} f={f} speaking={speaking} i={i} blocky={spec.blocky} />)}
         {mundo ? <ShadowAll /> : null}
       </ThreeCanvas>
       <Overlays list={spec.overlays ?? []} />
